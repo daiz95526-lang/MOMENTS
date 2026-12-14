@@ -1,0 +1,55 @@
+{
+	admin off
+	skip_install_trust
+	auto_https disable_redirects
+	persist_config off
+	servers {
+		protocols h1 h2
+		timeouts {
+			read_header 10s
+			read_body 10s
+			idle 30s
+		}
+	}
+}
+
+# MOMENTS Public Edition: static Sample-mode build only.
+# No reverse_proxy, no archive mount, no private API or media.
+{$MOMENTS_PUBLIC_SITE:https://localhost:8444} {
+	bind {$MOMENTS_PUBLIC_BIND:0.0.0.0}
+	tls internal
+	encode zstd gzip
+	header {
+		-Server
+		X-Content-Type-Options nosniff
+		X-Frame-Options DENY
+		Referrer-Policy no-referrer
+		X-Robots-Tag "noindex, nofollow"
+	}
+
+	@write not method GET HEAD
+	handle @write {
+		respond 405
+	}
+
+	@private path /api /api/* /media/originals/* /media/derivatives/* /media/audio/* /studio/api/*
+	handle @private {
+		respond 404
+	}
+
+	root * /srv/public
+	@hashed path /assets/*
+	header @hashed Cache-Control "public, max-age=31536000, immutable"
+	@media path /media/* /textures/* /audio/* /favicon.svg
+	header @media Cache-Control "public, max-age=604800"
+
+	@static path /assets/* /media/* /textures/* /audio/* /favicon.svg
+	handle @static {
+		file_server
+	}
+	handle {
+		header Cache-Control no-cache
+		try_files {path} /index.html
+		file_server
+	}
+}

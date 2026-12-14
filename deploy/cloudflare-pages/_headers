@@ -1,0 +1,27 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  X-Robots-Tag: noindex, nofollow
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/media/*
+  ! Cache-Control
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/textures/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/audio/*
+  ! Cache-Control
+  Cache-Control: public, max-age=2592000
+
+/favicon.svg
+  ! Cache-Control
+  Cache-Control: public, max-age=2592000

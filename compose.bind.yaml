@@ -1,0 +1,16 @@
+# Optional Compose overlay: store the private archive on a dedicated host bind-mount directory
+# instead of the default named Docker volume (`moments-data`).
+#
+# Prerequisites (Linux host):
+#   sudo install -d -m 0700 -o 1000 -g 1000 /srv/moments-data
+#
+# Usage:
+#   MOMENTS_STATE_DIR=/srv/moments-data docker compose -f compose.yaml -f compose.bind.yaml up -d --build
+services:
+  api:
+    volumes: !override
+      - type: bind
+        source: ${MOMENTS_STATE_DIR:?set an existing host state directory owned by UID 1000}
+        target: /state
+        bind:
+          create_host_path: false

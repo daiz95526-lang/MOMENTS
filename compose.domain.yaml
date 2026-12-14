@@ -1,0 +1,28 @@
+# Optional Compose overlay: expose MOMENTS Private Edition over public HTTPS using your own domain
+# with automatic Let's Encrypt TLS certificates via Caddy.
+#
+# Prerequisites:
+#   - DNS A/AAAA record pointing MOMENTS_DOMAIN to your server
+#   - Firewall/security group allows TCP 80 and TCP 443
+#
+# Usage:
+#   MOMENTS_DOMAIN=moments.example.com docker compose -f compose.yaml -f compose.domain.yaml up -d --build
+services:
+  proxy:
+    environment:
+      MOMENTS_DOMAIN: ${MOMENTS_DOMAIN:?set your public domain name, e.g. moments.example.com}
+    ports: !override
+      - '80:8080/tcp'
+      - '443:8443/tcp'
+    volumes:
+      - caddy-data:/data
+      - type: bind
+        source: ./deploy/Caddyfile.domain
+        target: /etc/caddy/Caddyfile
+        read_only: true
+    healthcheck:
+      test: [CMD, wget, -q, -O, /dev/null, 'http://127.0.0.1:8081/healthz']
+      interval: 30s
+      timeout: 4s
+      retries: 3
+      start_period: 15s

@@ -1,0 +1,151 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-ubuntu:
+    name: Ubuntu — Typecheck, Lint, Test & Dual-Mode Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Typecheck (frontend + backend)
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Unit & integration tests
+        run: npm test
+
+      - name: Media URL contract guard
+        run: npm run test:media-contract
+
+      - name: Build Private (API) bundle & verify sample isolation
+        run: |
+          npm run build:api
+          test -f dist/index.html
+          test ! -e dist/media
+
+      - name: Export & audit Public Demo (Sample) bundle
+        run: npm run export:public -- --out .moments-tmp/public-pages
+
+  verify-windows:
+    name: Windows — Path, Junction & Storage Regression
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Typecheck (frontend + backend)
+        run: npm run typecheck
+
+      - name: Unit & integration tests (incl. Windows junction & path guards)
+        run: npm test
+
+      - name: Media URL contract guard
+        run: npm run test:media-contract
+
+  docker-smoke:
+    name: Docker Compose — Build, HTTPS, Persistence & Demo Smoke
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      COMPOSE_PROJECT: moments-ci-smoke
+      SMOKE_STATE_FILE: /tmp/moments-ci-smoke-state.json
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24 (for smoke assertions only)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Check Docker & Compose versions
+        run: |
+          docker --version
+          docker compose version
+
+      - name: Validate Compose configurations (default + overlays)
+        run: |
+          docker compose -p "$COMPOSE_PROJECT" config --quiet
+          docker compose -p "$COMPOSE_PROJECT" --profile demo config --quiet
+          MOMENTS_STATE_DIR=/tmp/moments-ci-bind-check docker compose -p "$COMPOSE_PROJECT" -f compose.yaml -f compose.bind.yaml config --quiet
+          MOMENTS_DOMAIN=moments.example.com docker compose -p "$COMPOSE_PROJECT" -f compose.yaml -f compose.domain.yaml config --quiet
+          MOMENTS_PUBLIC_IP=203.0.113.10 docker compose -p "$COMPOSE_PROJECT" -f compose.yaml -f compose.private-ip.yaml config --quiet
+
+      - name: Build Private & Demo Docker images (linux/amd64)
+        run: |
+          docker compose -p "$COMPOSE_PROJECT" --profile demo build --progress plain
+
+      - name: Start Private Edition & wait for healthchecks
+        run: |
+          docker compose -p "$COMPOSE_PROJECT" up -d --wait --wait-timeout 90
+          docker compose -p "$COMPOSE_PROJECT" ps
+
+      - name: Verify HTTPS, zero default password, owner setup, synthetic import & private ACL
+        run: |
+          node deploy/ci-docker-smoke.mjs --phase=initial --state-file="$SMOKE_STATE_FILE"
+
+      - name: Stop & recreate containers (keeping named volume) to verify real data persistence
+        run: |
+          docker compose -p "$COMPOSE_PROJECT" down
+          docker compose -p "$COMPOSE_PROJECT" up -d --wait --wait-timeout 90
+          docker compose -p "$COMPOSE_PROJECT" ps
+          node deploy/ci-docker-smoke.mjs --phase=after-restart --state-file="$SMOKE_STATE_FILE"
+
+      - name: Start & verify isolated Public Demo container (--profile demo)
+        run: |
+          docker compose -p "$COMPOSE_PROJECT" --profile demo up -d --wait --wait-timeout 60 demo
+          docker compose -p "$COMPOSE_PROJECT" --profile demo ps
+          node deploy/ci-docker-smoke.mjs --phase=demo
+
+      - name: Collect container status & logs for diagnostics
+        if: always()
+        run: |
+          docker compose -p "$COMPOSE_PROJECT" --profile demo ps || true
+          echo "=== API LOGS ==="
+          docker compose -p "$COMPOSE_PROJECT" logs --tail=60 api || true
+          echo "=== PROXY LOGS ==="
+          docker compose -p "$COMPOSE_PROJECT" logs --tail=40 proxy || true
+          echo "=== DEMO LOGS ==="
+          docker compose -p "$COMPOSE_PROJECT" --profile demo logs --tail=30 demo || true
+
+      - name: Clean up strictly isolated CI smoke project & volumes
+        if: always()
+        run: |
+          rm -f "$SMOKE_STATE_FILE"
+          if [ "$COMPOSE_PROJECT" = "moments-ci-smoke" ]; then
+            docker compose -p "$COMPOSE_PROJECT" --profile demo down -v --remove-orphans || true
+          fi

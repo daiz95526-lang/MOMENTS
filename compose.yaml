@@ -1,0 +1,116 @@
+name: moments
+
+x-runtime: &runtime
+  init: true
+  restart: unless-stopped
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  logging:
+    driver: local
+    options:
+      max-size: '5m'
+      max-file: '3'
+
+services:
+  api:
+    <<: *runtime
+    image: moments-api:${MOMENTS_IMAGE_TAG:-local}
+    build:
+      context: .
+      target: api
+    environment:
+      MOMENTS_DATA_DIR: /state/archive
+      MOMENTS_HOST: 0.0.0.0
+      MOMENTS_PORT: '3001'
+      MOMENTS_COOKIE_SECURE: 'true'
+      MOMENTS_PRIVATE_DEPLOYMENT: 'true'
+      MOMENTS_MIN_FREE_BYTES: ${MOMENTS_MIN_FREE_BYTES:-268435456}
+      MOMENTS_SESSION_TTL_HOURS: ${MOMENTS_SESSION_TTL_HOURS:-336}
+      NODE_OPTIONS: --max-old-space-size=384
+      UV_THREADPOOL_SIZE: '2'
+      VIPS_CONCURRENCY: '1'
+      MALLOC_ARENA_MAX: '2'
+    volumes:
+      - moments-data:/state
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,mode=0700,uid=1000,gid=1000,size=256m
+    networks: [backend]
+    mem_limit: 1200m
+    memswap_limit: 1200m
+    cpus: 1.5
+    pids_limit: 100
+    stop_grace_period: 35s
+    healthcheck:
+      test: [CMD, node, -e, "fetch('http://127.0.0.1:3001/api/v1/health').then(async r => { if (!r.ok || !(await r.json()).ok) process.exitCode = 1 }).catch(() => { process.exitCode = 1 })"]
+      interval: 30s
+      timeout: 4s
+      retries: 3
+      start_period: 20s
+
+  proxy:
+    <<: *runtime
+    image: moments-proxy:${MOMENTS_IMAGE_TAG:-local}
+    build:
+      context: .
+      target: proxy
+    ports:
+      - '127.0.0.1:${MOMENTS_PROXY_PORT:-8443}:8443/tcp'
+    depends_on:
+      api:
+        condition: service_healthy
+    volumes:
+      - caddy-data:/data
+    tmpfs:
+      - /config:rw,noexec,nosuid,nodev,mode=0700,uid=1000,gid=1000,size=16m
+      - /tmp:rw,noexec,nosuid,nodev,mode=0700,uid=1000,gid=1000,size=16m
+    networks: [edge, backend]
+    mem_limit: 128m
+    memswap_limit: 128m
+    cpus: 0.35
+    pids_limit: 48
+    healthcheck:
+      test: [CMD, wget, -q, --no-check-certificate, -O, /dev/null, 'https://localhost:8443/api/v1/health']
+      interval: 30s
+      timeout: 4s
+      retries: 3
+      start_period: 10s
+
+  # Optional: Static Public Demo Edition (zero backend, zero private archive mount).
+  # Launch with: docker compose --profile demo up -d --build
+  demo:
+    <<: *runtime
+    profiles: [demo]
+    image: moments-public:${MOMENTS_IMAGE_TAG:-local}
+    build:
+      context: .
+      target: public
+    ports:
+      - '127.0.0.1:8444:8444/tcp'
+    volumes:
+      - public-caddy-data:/data
+    tmpfs:
+      - /config:rw,noexec,nosuid,nodev,mode=0700,uid=1000,gid=1000,size=16m
+      - /tmp:rw,noexec,nosuid,nodev,mode=0700,uid=1000,gid=1000,size=16m
+    networks: [public-edge]
+    mem_limit: 96m
+    memswap_limit: 96m
+    cpus: 0.5
+    pids_limit: 48
+    healthcheck:
+      test: [CMD, wget, -q, --no-check-certificate, -O, /dev/null, 'https://localhost:8444/']
+      interval: 30s
+      timeout: 4s
+      retries: 3
+      start_period: 10s
+
+networks:
+  edge:
+  backend:
+    internal: true
+  public-edge:
+
+volumes:
+  moments-data:
+  caddy-data:
+  public-caddy-data:

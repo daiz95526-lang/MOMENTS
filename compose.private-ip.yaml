@@ -1,0 +1,23 @@
+# Optional advanced Compose overlay: direct public IPv4 HTTPS via Let's Encrypt short-lived IP certificate
+# (for servers without a domain name). Requires TCP 443 reachable from the public Internet.
+#
+# Usage:
+#   MOMENTS_PUBLIC_IP=203.0.113.10 docker compose -f compose.yaml -f compose.private-ip.yaml up -d --build
+services:
+  proxy:
+    environment:
+      MOMENTS_PUBLIC_IP: ${MOMENTS_PUBLIC_IP:?set your server public IPv4 address}
+    ports: !override
+      - '443:8443/tcp'
+    volumes:
+      - caddy-data:/data
+      - type: bind
+        source: ./deploy/Caddyfile.private-ip
+        target: /etc/caddy/Caddyfile
+        read_only: true
+    healthcheck:
+      test: [CMD, wget, -q, -O, /dev/null, 'http://127.0.0.1:8080/healthz']
+      interval: 30s
+      timeout: 4s
+      retries: 3
+      start_period: 15s
