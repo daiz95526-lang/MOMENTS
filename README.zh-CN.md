@@ -6,48 +6,23 @@
 
 *完全开源免费 · 运行在自己的电脑上 · 无需云服务器、域名或会员订阅*
 
-<br />
+> [English](./README.md) · [**简体中文**](./README.zh-CN.md) · [**零基础 Windows 完整图文教程**](./docs/BEGINNER-GUIDE.zh-CN.md) · [**立即免费在线体验**](https://moments-public.pages.dev)
 
-[English](./README.md) · [**简体中文**](./README.zh-CN.md) · [**零基础 Windows 图文教程**](./docs/BEGINNER-GUIDE.zh-CN.md)
-
-[立即免费在线体验](https://moments-public.pages.dev) · [真实界面一览](#真实界面一览) · [快速开始](#快速开始) · [文档导航](#文档导航) · [技术与安全架构](#技术与安全架构) · [素材署名与许可](./CREDITS.md)
+[真实界面一览](#真实界面一览) · [快速开始](#快速开始) · [文档导航](#文档导航) · [技术与安全架构](#技术与安全架构) · [素材署名与许可](./CREDITS.md)
 
 </div>
-
-<br />
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <strong>① 先逛逛：立即在线体验</strong><br />
-      <sub>免注册 · 免安装 · 点开即看</sub><br /><br />
-      👉 <a href="https://moments-public.pages.dev"><strong>打开在线公开体验版</strong></a><br /><br />
-      立刻体验首页光场、艺术画墙、时光长卷、离线 3D 地球与私人放映厅。<br />
-      <sub><em>说明：公开体验版使用示例摄影，不用于保存你的私人照片。</em></sub>
-    </td>
-    <td width="34%" valign="top">
-      <strong>② 放自己的照片：本地私人运行</strong><br />
-      <sub>零基础友好 · 数据 100% 留在本地</sub><br /><br />
-      👉 <a href="./docs/BEGINNER-GUIDE.zh-CN.md"><strong>零基础 Windows 完整图文教程</strong></a><br /><br />
-      <strong>不需要买云服务器，不需要买域名，也不需要付费。</strong>跟着 12 步图文教程，10 分钟在自己的电脑上建好私人空间。
-    </td>
-    <td width="33%" valign="top">
-      <strong>③ 高级自托管：Docker / 服务器</strong><br />
-      <sub>适合熟悉 Linux / Docker 的用户</sub><br /><br />
-      👉 <a href="./docs/DEPLOYMENT.md"><strong>服务器与 Docker 部署指南</strong></a><br />
-      👉 <a href="./docs/CONFIGURATION.md"><strong>完整环境变量与安全配置</strong></a><br /><br />
-      支持 Docker Compose、自有域名自动 HTTPS 与目录挂载。
-    </td>
-  </tr>
-</table>
 
 <p align="center">
   <img src="./docs/assets/00-launch-cover.webp" alt="MOMENTS. 此刻 — 地球与胶片环主视觉封面" width="100%" />
 </p>
 
-<p align="center">
-  <sub>如果 MOMENTS 打动了你，欢迎在页面右上角顺手点一颗 ⭐ <strong>Star</strong> 让更多人看到它（完全自愿，不点 Star 也可以完整使用全部功能）。</sub>
-</p>
+### 选择你的开始方式
+
+- **① 先逛逛 · 立即在线体验（免注册、免安装）：** 👉 [**打开在线公开体验版**](https://moments-public.pages.dev) — 立刻体验首页光场、艺术画墙、时光长卷、离线 3D 地球与私人放映厅。*（公开体验版仅使用示例摄影，不用于保存你的私人照片。）*
+- **② 放自己的照片 · 零基础本地运行（推荐普通用户）：** 👉 [**零基础 Windows 完整图文教程（不会编程也能装）**](./docs/BEGINNER-GUIDE.zh-CN.md) — **不需要买云服务器，不需要买域名，也不需要付费。** 跟着 12 步图文教程，10 分钟在自己电脑上建好私人空间。
+- **③ 高级自托管 · Docker / Linux 服务器：** 👉 [**服务器与 Docker 部署指南**](./docs/DEPLOYMENT.md) ｜ [**环境变量与安全配置**](./docs/CONFIGURATION.md) — 支持 Docker Compose、自有域名自动 HTTPS 与目录挂载。
+
+> 如果 MOMENTS 打动了你，欢迎在页面右上角顺手点一颗 ⭐ **Star** 让更多人看到它*（完全自愿，不点 Star 也可以完整使用全部功能）*。
 
 ---
 

@@ -4,53 +4,25 @@
 
 **Turn your photographs into a private gallery, an offline 3D Earth, a life timeline, and a personal cinema — running free on your own computer.**
 
-*把散落在手机与硬盘里的照片，变成一座属于你自己的摄影艺术馆、离线 3D 地球、人生时光长卷与私人电影放映厅。*
+*把照片变成属于自己的摄影艺术馆、离线 3D 地球、人生时光长卷与私人电影放映厅。*
 
-<br />
+> **中文观众入口：** [**简体中文主页**](./README.zh-CN.md) · [**零基础 Windows 图文教程**](./docs/BEGINNER-GUIDE.zh-CN.md) · [**免费在线体验**](https://moments-public.pages.dev)
 
-> **中文观众请从这里开始：** [**简体中文主页**](./README.zh-CN.md) ｜ [**零基础 Windows 完整图文教程（不会编程也能装）**](./docs/BEGINNER-GUIDE.zh-CN.md) ｜ [**立即免费在线体验**](https://moments-public.pages.dev)
-
-<br />
-
-[Live Public Demo](https://moments-public.pages.dev) · [Visual Tour](#visual-tour) · [Quick Start](#quick-start) · [Documentation](#documentation) · [Technical Overview](#technical-overview) · [Credits & Licenses](./CREDITS.md)
+[Live Public Demo](https://moments-public.pages.dev) · [Visual Tour](#visual-tour) · [Quick Start](#quick-start) · [Documentation](#documentation) · [Technical Overview](#technical-overview) · [Credits](./CREDITS.md)
 
 </div>
-
-<br />
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <strong>1. Try It Right Now</strong><br />
-      <sub>No signup · No install · Free</sub><br /><br />
-      👉 <a href="https://moments-public.pages.dev"><strong>Open Live Public Demo</strong></a><br /><br />
-      Explore Home, Gallery, Timeline, 3D Earth, and Memory Cinema instantly.<br />
-      <sub><em>Uses public sample photos only — not for saving your own private photos.</em></sub>
-    </td>
-    <td width="34%" valign="top">
-      <strong>2. Create Your Own MOMENTS</strong><br />
-      <sub>Private · Runs on your own PC</sub><br /><br />
-      👉 <a href="./docs/BEGINNER-GUIDE.zh-CN.md"><strong>零基础中文图文教程 (Windows)</strong></a><br />
-      👉 <a href="#quick-start"><strong>Local Quick Start (EN)</strong></a><br /><br />
-      <strong>No cloud server, no domain name, and no paid subscription required.</strong> Your photos stay 100% on your own drive.
-    </td>
-    <td width="33%" valign="top">
-      <strong>3. Advanced Self-Hosting</strong><br />
-      <sub>Docker · Linux · Own Domain</sub><br /><br />
-      👉 <a href="./docs/DEPLOYMENT.md"><strong>Deployment Guide</strong></a><br />
-      👉 <a href="./docs/CONFIGURATION.md"><strong>Configuration Reference</strong></a><br /><br />
-      Run hardened Docker Compose with automatic HTTPS on a home NAS or Linux server.
-    </td>
-  </tr>
-</table>
 
 <p align="center">
   <img src="./docs/assets/00-launch-cover.webp" alt="MOMENTS. 此刻 — Earth and Filmstrip Orbital Launch Visual" width="100%" />
 </p>
 
-<p align="center">
-  <sub>If MOMENTS resonates with you, a ⭐ <strong>Star</strong> in the top-right corner helps more people discover it (completely optional — never required to use).</sub>
-</p>
+### Choose How You Want to Start
+
+- **1. Try It Right Now (Free · No Signup · No Install):** 👉 [**Open Live Public Demo**](https://moments-public.pages.dev) — Explore Home, Gallery, Timeline, offline 3D Earth, and Memory Cinema instantly. *(Uses licensed public sample photos only — not for saving your own private photos.)*
+- **2. Create Your Own Private MOMENTS (Windows Beginners):** 👉 [**零基础中文图文教程 (Windows)**](./docs/BEGINNER-GUIDE.zh-CN.md) ｜ [**Local Quick Start (EN)**](#quick-start) — **No cloud server, no domain name, and no paid subscription required.** Your photos stay 100% on your own hard drive.
+- **3. Advanced Self-Hosting (Docker / Linux / Own Domain):** 👉 [**Deployment Guide**](./docs/DEPLOYMENT.md) ｜ [**Configuration Reference**](./docs/CONFIGURATION.md) — Hardened Docker Compose with automatic HTTPS on a home NAS or Linux VPS.
+
+> If MOMENTS resonates with you, a ⭐ **Star** in the top-right corner helps more people discover it *(completely optional — never required to use)*.
 
 ---
 
