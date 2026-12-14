@@ -62,7 +62,7 @@
 > 2. **为什么推荐下载 `main.zip` 而不是右侧 Releases 里的 `v1.0.0` 旧快照？**  
 >    `v1.0.0` 标签保留了首发时的历史快照（其中的文档和 Node.js 版本声明未包含本轮新增的中文新手教程与修正）；下载 **`main.zip`** 可以确保你拿到的代码、启动提示和本教程完全一致。
 
-**判断成功：** 浏览器的「下载」列表中出现 `MOMENTS-main.zip`（约 130 MB 左右，含离线 3D 地球高清纹理、字体与原创配乐）并显示下载完成。
+**判断成功：** 浏览器的「下载」列表中出现 `MOMENTS-main.zip`（约 **143 MB** 左右，含离线 3D 地球高清纹理、字体与原创配乐）并显示下载完成。
 
 **如果下载很慢或中断：** 更换网络环境或稍后重试下载链接即可；确保文件完整下载完再解压（如果压缩包只有几十 KB 或解压报错，说明未下载完整，请删除后重新下载）。
 
@@ -139,15 +139,16 @@ PS C:\Users\你的用户名\Documents\MOMENTS-main>
 在刚刚打开的终端窗口里，**复制下面整行命令**，在终端窗口里点鼠标右键（或按 `Ctrl + V`）粘贴，然后按 **回车键（Enter）**：
 
 ```powershell
-npm.cmd ci
+npm.cmd ci --no-audit --no-fund
 ```
 
-> **为什么这里写 `npm.cmd` 而不是 `npm`？**  
-> Windows 默认的 PowerShell 安全策略常常会拦截 `npm` 脚本（报错提示「禁止运行脚本」）。直接使用 Windows 自带的 `npm.cmd` 可以**完全绕开该报错，且不需要你修改或降低系统安全策略**。
+> **为什么这样写？**
+> - 使用 **`npm.cmd`**（而不是 `npm`）可以安全绕开 Windows PowerShell 默认的「禁止运行脚本」限制，**不需要你修改或降低系统安全策略**。
+> - 加上 `--no-audit --no-fund` 可以隐藏与本地使用无关的赞助/审计提示，避免误导新手去执行会破坏版本锁定的 `npm audit fix --force`。
 
 **你会看到什么：**
 - 第一次安装需要下载 MOMENTS 运行所需的组件（大约 260 多个小包），通常需要等待 **30 秒～3 分钟**（取决于你的网速）。
-- 期间可能会看到几行黄色的 `npm warn deprecated ...` 提示，**这是正常的，不是报错**，耐心等它跑完即可。
+- 期间可能会看到几行黄色的 `npm warn deprecated ...` 提示，**这是正常的，不是报错**，耐心等它跑完即可（如果漏写了 `--no-audit` 看到 `vulnerabilities` 提示，也**切勿**运行 `npm audit fix --force`）。
 
 **判断成功：** 最后出现类似下面这行，并且重新出现 `PS ...>` 光标提示符：
 ```text
@@ -157,7 +158,7 @@ added 268 packages in 30s
 **如果失败怎么办（国内网络常见）：**
 - **报错 `ETIMEDOUT` / `ECONNRESET` / 卡住很久不动**：可能是访问官方 npm 源网络不畅。可以安全地使用国内镜像源重新运行（仅本次命令生效，不修改系统安全设置）：
   ```powershell
-  npm.cmd ci --registry=https://registry.npmmirror.com
+  npm.cmd ci --no-audit --no-fund --registry=https://registry.npmmirror.com
   ```
 - **报错 `ENOENT: no such file or directory, open '...package.json'`**：说明终端打开的文件夹层级不对，没有在包含 `package.json` 的目录里。请回到第 3～4 步重新进入看到 `package.json` 的那一层再打开终端。
 
@@ -171,6 +172,8 @@ added 268 packages in 30s
 ```powershell
 npm.cmd run build:api
 ```
+*(构建过程中可能会刷出两段关于 `node_modules/zod/...` 注释的白色提示，这是打包工具的正常信息，不影响结果。)*
+
 **判断成功：** 最后出现：
 ```text
 [build:api] Done. Built isolated API frontend in dist/ (zero sample media).
