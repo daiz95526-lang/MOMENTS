@@ -1,0 +1,114 @@
+/* ==========================================================================
+   MOMENTS. 此刻 — Design tokens
+   Ambient Spatial Archive. Dark theme is the Phase 06 target; every color is a
+   variable so a light theme can be introduced later via [data-theme="light"].
+   ========================================================================== */
+:root {
+  /* — Base palette — */
+  --c-base: #101216;
+  --c-surface: #1b1e25;
+  --c-surface-2: #2c313a;
+  --c-text: #f5f5f7;
+  --c-text-2: rgba(235, 237, 245, 0.72);
+  --c-text-3: rgba(225, 228, 238, 0.52);
+  --c-line: rgba(255, 255, 255, 0.12);
+  --c-line-strong: rgba(255, 255, 255, 0.22);
+  --c-accent: #f2c38f; /* warm dusk highlight, used sparingly */
+
+  /* — Ambient (driven at runtime by the unified AmbientVisualEngine) — */
+  --ambient: 38 44 62;          /* r g b of the dominant ambient color */
+  --ambient-2: 14 16 23;        /* deep grounded shadow companion */
+  --ambient-glow: 210 150 120;  /* luminous highlight from the photograph */
+  --amb-primary: 38 44 62;
+  --amb-rich: 64 82 118;
+  --amb-secondary: 52 46 68;
+  --amb-highlight: 210 176 142;
+  --amb-shadow: 13 15 22;
+  --amb-strength: 1.08;
+  --amb-scene-field-scale: 1;
+  --amb-halo-strength: 0.94;
+  --amb-spread: 88%;
+  --amb-sat: 1.38;
+  --amb-dur: 760ms;
+  --amb-halo-inset: -24px;
+  --amb-halo-blur: 36px;
+  --amb-glass-rim-alpha: 0.22;
+
+  /* — Materials — */
+  --glass-bg: rgba(28, 31, 40, 0.38);
+  --glass-bg-strong: rgba(22, 24, 31, 0.62);
+  --glass-border: rgba(255, 255, 255, 0.16);
+  --glass-highlight: rgba(255, 255, 255, 0.22);
+  --glass-blur: 18px;
+  --glass-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.55);
+  --nav-tint: 0.34; /* adaptive: raised over bright photographs */
+
+  /* — Typography — */
+  --font-sans: 'Inter Variable', 'Inter Fallback', -apple-system, BlinkMacSystemFont,
+    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei UI', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif;
+  --font-serif: 'Noto Serif SC', 'Noto Serif SC Fallback', 'Songti SC', 'STSong', 'SimSun', serif;
+  --fs-display: clamp(2.4rem, 3.7vw, 4rem);
+  --fs-h1: clamp(1.9rem, 2.7vw, 2.75rem);
+  --fs-h2: clamp(1.25rem, 1.55vw, 1.6rem);
+  --fs-h3: 1.0625rem;
+  --fs-body: 0.9375rem;
+  --fs-small: 0.8125rem;
+  --fs-micro: 0.6875rem;
+
+  /* — Radius — */
+  --r-xs: 8px;
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  /* — Spacing — */
+  --page-x: clamp(20px, 6vw, 96px);
+  --nav-h: 44px;
+  --nav-top: 18px;
+
+  /* — Motion — (see src/motion/tokens.ts for JS mirror) */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.36, 0.64, 1);
+  --t-press: 130ms;
+  --t-hover: 190ms;
+  --t-expand: 300ms;
+  --t-focus: 450ms;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --page-x-left: max(var(--page-x), calc(16px + var(--safe-left)));
+  --page-x-right: max(var(--page-x), calc(16px + var(--safe-right)));
+}
+
+@media (max-width: 760px) {
+  :root {
+    --nav-top: 10px;
+    --nav-h: 40px;
+    --glass-blur: 14px;
+  }
+}
+
+@media (pointer: coarse) and (min-width: 901px) {
+  :root {
+    --nav-h: 52px;
+  }
+}
+
+@media (pointer: coarse) and (max-width: 760px) {
+  :root {
+    --nav-h: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --t-hover: 1ms;
+    --t-expand: 1ms;
+    --t-focus: 1ms;
+  }
+}

@@ -1,0 +1,108 @@
+/* ==========================================================================
+   MOMENTS. 此刻 — Global Double-Buffered Ambient Stage (Phase 08.5.2)
+   Single root-mounted atmospheric field ("Light follows memory").
+   ========================================================================== */
+
+.amb-stage {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  background: var(--c-base);
+  contain: strict;
+}
+
+.amb-stage__buf {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  will-change: opacity;
+  transition: opacity var(--amb-dur, 760ms) var(--ease-out);
+  background-color: transparent;
+}
+
+.amb-stage.is-enabled .amb-stage__buf.is-active {
+  opacity: 1;
+}
+
+.amb-stage.is-off .amb-stage__buf {
+  opacity: 0 !important;
+  transition: opacity 320ms var(--ease-out);
+}
+
+/* Pre-downscaled 48px WebP atmospheric wash rasterized once at 32% box size and scaled 3.8x
+   so GPU blur cost stays minimal and never recalculates per frame. */
+.amb-stage__wash {
+  position: absolute;
+  left: -14%;
+  top: -14%;
+  width: 34%;
+  height: 34%;
+  transform-origin: 0 0;
+  transform: scale(3.85);
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  mix-blend-mode: screen;
+  transition: opacity 420ms var(--ease-out);
+}
+
+/* Balanced & Reduced performance tiers skip blurred wash layer completely */
+.amb-stage--tier-balanced .amb-stage__wash,
+.amb-stage--tier-reduced .amb-stage__wash {
+  display: none;
+}
+
+.amb-stage--tier-reduced .amb-stage__buf {
+  transition-duration: 140ms;
+}
+
+/* Sub-perceptual static micro-dither layer (High / Ultra only): breaks up 8-bit radial banding
+   in dark ambient fields with zero per-frame GPU/JS cost and zero artistic hue shift. */
+.amb-stage__dither {
+  display: none;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.022;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='128' height='128' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 128px 128px;
+}
+
+html[data-optical-dither='true'] .amb-stage.is-enabled .amb-stage__dither {
+  display: block;
+}
+
+/* Contrast protection vignette: preserves crisp foreground typography across all scenes */
+.amb-stage__vignette {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(9, 11, 16, var(--amb-vig-top, 0.24)) 0%,
+    rgba(9, 11, 16, 0.04) 36%,
+    rgba(9, 11, 16, var(--amb-vig-bottom, 0.46)) 100%
+  );
+  transition: opacity 420ms var(--ease-out);
+}
+
+.amb-stage.is-off .amb-stage__vignette {
+  opacity: 0.45;
+}
+
+/* Pause GPU transitions cleanly when tab is hidden or reduced motion is requested */
+html[data-ambient-paused='true'] .amb-stage__buf {
+  transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .amb-stage__buf,
+  .amb-stage__wash {
+    transition-duration: 1ms !important;
+  }
+  .amb-stage__wash {
+    display: none;
+  }
+}

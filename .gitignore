@@ -1,0 +1,29 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-public/
+dist-api/
+dist-sample/
+*.tsbuildinfo
+
+# Local secrets & environment files
+.env
+.env.*
+!.env.example
+
+# Temporary & runtime files
+.moments-tmp/
+.wrangler/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Never commit personal databases, backups, or private media inside the repo
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.pem
+*.key

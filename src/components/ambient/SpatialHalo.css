@@ -1,0 +1,89 @@
+/* ==========================================================================
+   MOMENTS. 此刻 — Localized Spatial Subject Halo (Phase 08.5.2)
+   Soft, natural photographic spill light behind hero & focused works.
+   ========================================================================== */
+
+.spatial-halo {
+  position: absolute;
+  inset: var(--amb-halo-inset, -22px);
+  z-index: 0;
+  border-radius: 28px;
+  pointer-events: none;
+  opacity: 0;
+  transform: scale(0.985);
+  filter: blur(var(--amb-halo-blur, 34px)) saturate(var(--amb-sat, 1.38));
+  background:
+    radial-gradient(
+      ellipse 74% 70% at var(--halo-bx, 28%) var(--halo-by, 26%),
+      rgb(var(--halo-hi, 234 196 156) / 0.56) 0%,
+      rgb(var(--halo-hi, 234 196 156) / 0.24) 36%,
+      transparent 70%
+    ),
+    radial-gradient(
+      ellipse 88% 82% at 50% 50%,
+      rgb(var(--halo-rich, 84 102 142) / 0.68) 0%,
+      rgb(var(--halo-sec, 62 72 104) / 0.44) 44%,
+      rgb(var(--halo-sec, 62 72 104) / 0.14) 68%,
+      transparent 84%
+    );
+  transition:
+    opacity var(--amb-dur, 760ms) var(--ease-out),
+    transform 0.55s var(--ease-out);
+  will-change: opacity, transform;
+}
+
+.spatial-halo.is-active {
+  opacity: clamp(0, calc(var(--amb-halo-strength, 0.94) * 0.86), 0.94);
+  transform: scale(1.02);
+}
+
+/* Variant tuning */
+.spatial-halo--hero.is-active {
+  opacity: clamp(0, calc(var(--amb-halo-strength, 0.94) * 0.92), 0.96);
+  border-radius: 32px;
+}
+
+.spatial-halo--curated {
+  opacity: clamp(0, calc(var(--amb-halo-strength, 0.94) * 0.42), 0.54);
+}
+
+.spatial-halo--curated.is-active {
+  opacity: clamp(0, calc(var(--amb-halo-strength, 0.94) * 0.84), 0.92);
+}
+
+.spatial-halo--showcase.is-active {
+  opacity: clamp(0, calc(var(--amb-halo-strength, 0.94) * 0.96), 0.98);
+  border-radius: 34px;
+}
+
+.spatial-halo--lightbox {
+  inset: -44px;
+  border-radius: 44%;
+  filter: blur(calc(var(--amb-halo-blur, 36px) * 1.95)) saturate(var(--amb-sat, 1.38));
+}
+
+.spatial-halo--lightbox.is-active {
+  opacity: clamp(0, calc(var(--amb-halo-strength, 0.94) * 0.95), 0.96);
+  transform: scale(1.04);
+}
+
+.spatial-halo--preview {
+  inset: -26px;
+  border-radius: 26px;
+  filter: blur(calc(var(--amb-halo-blur, 34px) * 1.15)) saturate(var(--amb-sat, 1.38));
+}
+
+.spatial-halo--preview.is-active {
+  opacity: clamp(0, calc(var(--amb-halo-strength, 0.94) * 0.68), 0.72);
+}
+
+html[data-ambient-enabled='false'] .spatial-halo,
+html[data-ambient-tier='reduced'] .spatial-halo {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spatial-halo {
+    display: none !important;
+  }
+}

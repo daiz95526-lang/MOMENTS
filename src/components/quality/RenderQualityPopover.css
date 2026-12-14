@@ -1,0 +1,337 @@
+/* ==========================================================================
+   MOMENTS. 此刻 — Unified Render Quality Control Popover (Phase 09.1-C Track C)
+   Compact utility control in TopNav right utility bar (zero new main nav items).
+   ========================================================================== */
+
+.rq-ctrl-wrap {
+  position: relative;
+}
+
+.rq-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: var(--r-pill);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: rgba(245, 246, 250, 0.9);
+  background: var(--nav-adaptive-bg, rgba(24, 27, 36, 0.44));
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  backdrop-filter: blur(18px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 8px 24px -10px rgba(0, 0, 0, 0.55);
+  transition:
+    background-color var(--t-hover),
+    border-color var(--t-hover),
+    transform var(--t-press);
+  white-space: nowrap;
+}
+
+.rq-trigger:hover,
+.rq-trigger.is-open {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(242, 195, 143, 0.5);
+  color: #fff;
+}
+
+.rq-trigger:active {
+  transform: scale(0.95);
+}
+
+.rq-trigger__icon {
+  color: rgba(242, 195, 143, 0.9);
+  flex-shrink: 0;
+}
+
+.rq-trigger--eco .rq-trigger__icon {
+  color: rgba(163, 217, 184, 0.85);
+}
+
+.rq-trigger--ultra .rq-trigger__icon {
+  color: #f6d3a5;
+}
+
+.rq-trigger__state {
+  font-size: 0.71rem;
+  color: rgba(235, 238, 246, 0.68);
+  padding-left: 5px;
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.rq-panel {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: min(344px, calc(100vw - 24px));
+  max-height: calc(100svh - 92px);
+  overflow-y: auto;
+  padding: 16px;
+  border-radius: var(--r-md);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 80;
+  animation: pop-in 0.22s var(--ease-out) both;
+}
+
+.rq-panel__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.rq-panel__title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.rq-panel__title-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rq-panel__icon {
+  color: var(--c-accent);
+  flex-shrink: 0;
+}
+
+.rq-panel__title {
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: rgba(250, 250, 253, 0.98);
+}
+
+.rq-tier-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 18px;
+  padding: 0 7px;
+  border-radius: var(--r-pill);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  color: #f6d3a5;
+  background: rgba(242, 195, 143, 0.16);
+  border: 1px solid rgba(242, 195, 143, 0.35);
+}
+
+.rq-panel__subtitle {
+  font-size: 0.7rem;
+  color: var(--c-text-3);
+}
+
+.rq-panel__close {
+  width: 28px;
+  height: 28px;
+  color: var(--c-text-2);
+  flex-shrink: 0;
+}
+
+.rq-panel__close:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.rq-options {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 5px;
+}
+
+.rq-option-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 4px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(235, 238, 246, 0.78);
+  transition:
+    background-color var(--t-hover),
+    border-color var(--t-hover),
+    color var(--t-hover);
+}
+
+.rq-option-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.rq-option-btn.is-active {
+  background: rgba(242, 195, 143, 0.18);
+  border-color: rgba(242, 195, 143, 0.56);
+  color: #fff;
+}
+
+.rq-option-btn__top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.rq-option-btn__zh {
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.rq-option-btn__en {
+  font-size: 0.6rem;
+  letter-spacing: 0.03em;
+  opacity: 0.65;
+}
+
+.rq-desc {
+  margin: 0;
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: var(--c-text-2);
+}
+
+.rq-telemetry {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(10, 12, 18, 0.48);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.rq-telemetry__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.7rem;
+}
+
+.rq-telemetry__k {
+  color: var(--c-text-3);
+  flex-shrink: 0;
+}
+
+.rq-telemetry__v {
+  color: rgba(242, 244, 250, 0.9);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.rq-safety-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  font-size: 0.69rem;
+  line-height: 1.4;
+  color: rgba(186, 224, 202, 0.92);
+  background: rgba(120, 186, 152, 0.12);
+  border: 1px solid rgba(140, 204, 168, 0.28);
+}
+
+.rq-safety-note svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.rq-panel__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--c-line);
+}
+
+.rq-panel__scope {
+  font-size: 0.68rem;
+  color: var(--c-text-3);
+}
+
+.rq-reset-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: var(--r-pill);
+  font-size: 0.72rem;
+  color: rgba(242, 244, 250, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.05);
+  transition: background-color var(--t-hover), border-color var(--t-hover), opacity var(--t-hover);
+}
+
+.rq-reset-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.28);
+  color: #fff;
+}
+
+.rq-reset-btn:disabled {
+  opacity: 0.42;
+  cursor: default;
+}
+
+@media (max-width: 1080px) {
+  .rq-trigger__state {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .rq-trigger {
+    padding: 0 11px;
+    gap: 0;
+  }
+
+  .rq-trigger__label,
+  .rq-trigger__state {
+    display: none;
+  }
+
+  .rq-panel {
+    position: fixed;
+    top: calc(var(--nav-top) + var(--nav-h) + var(--safe-top) + 10px);
+    left: max(12px, var(--safe-left));
+    right: max(12px, var(--safe-right));
+    width: auto;
+    max-height: calc(100svh - 104px);
+  }
+}
+
+@media (pointer: coarse) {
+  .rq-trigger {
+    min-width: 44px;
+    min-height: 44px;
+    height: 44px;
+    justify-content: center;
+  }
+
+  .rq-panel__close {
+    width: 44px;
+    height: 44px;
+  }
+
+  .rq-option-btn {
+    min-height: 44px;
+  }
+
+  .rq-reset-btn {
+    min-height: 44px;
+    height: 44px;
+    padding: 0 14px;
+  }
+}

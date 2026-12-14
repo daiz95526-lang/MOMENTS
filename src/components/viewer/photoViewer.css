@@ -1,0 +1,373 @@
+/* ==========================================================================
+   MOMENTS PhotoSwipe 5 Theme — Ambient Spatial Archive (UI-07)
+   ========================================================================== */
+
+.moments-pswp {
+  --pswp-bg: #0c0e13;
+  --pswp-ambient: rgb(26 32 46);
+  --pswp-icon-color: rgba(245, 245, 247, 0.92);
+  --pswp-icon-color-secondary: rgba(16, 18, 24, 0.7);
+}
+
+.moments-pswp .pswp__bg {
+  background:
+    radial-gradient(
+      ellipse 72% 62% at 24% 26%,
+      rgb(var(--pswp-rich, 64 82 118) / calc(0.36 * var(--amb-strength, 1.08))),
+      transparent 72%
+    ),
+    radial-gradient(
+      ellipse 70% 62% at 78% 76%,
+      rgb(var(--pswp-secondary, 52 46 68) / calc(0.28 * var(--amb-strength, 1.08))),
+      transparent 72%
+    ),
+    radial-gradient(
+      ellipse 78% 68% at 50% 44%,
+      rgb(var(--pswp-highlight, 210 176 142) / calc(0.14 * var(--amb-halo-strength, 0.94))),
+      #080a0f 82%
+    );
+  transition: background var(--amb-dur, 760ms) var(--ease-out);
+}
+
+html[data-ambient-enabled='false'] .moments-pswp .pswp__bg {
+  background: #080a0f;
+}
+
+.moments-pswp[data-viewer-state='closing'] .pswp__bg {
+  transition-property: opacity;
+}
+
+/* Top bar */
+.moments-pswp .pswp__top-bar {
+  height: 64px;
+  padding: calc(10px + var(--safe-top)) clamp(14px, 3vw, 32px) 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(180deg, rgba(10, 12, 16, 0.58) 0%, transparent 100%);
+  transition: opacity 0.28s var(--ease-out), transform 0.28s var(--ease-out);
+}
+
+.moments-pswp .pswp__counter {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: rgba(245, 245, 247, 0.84);
+  text-shadow: none;
+  margin-right: auto;
+  height: 38px;
+  line-height: 38px;
+  padding: 0 12px;
+  border-radius: var(--r-pill);
+  background: rgba(20, 23, 31, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-variant-numeric: tabular-nums;
+}
+
+.moments-pswp .pswp__button {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: inline-grid;
+  place-items: center;
+  color: rgba(245, 245, 247, 0.92);
+  background: rgba(20, 23, 31, 0.74);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  transition: background-color 0.2s, transform 0.14s, opacity 0.28s;
+}
+
+.moments-pswp .pswp__button .pswp__icn {
+  position: static;
+  top: auto;
+  left: auto;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+}
+
+.moments-pswp .pswp__button:hover,
+.moments-pswp .pswp__button.is-active {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.moments-pswp .pswp__button--arrow {
+  width: 44px;
+  height: 44px;
+  margin: 0 16px;
+}
+
+.moments-pswp .pswp__button--arrow .pswp__icn {
+  width: 22px;
+  height: 22px;
+}
+
+/* Floating Focus Mode restore pill (discoverable mouse & keyboard exit when chrome is hidden) */
+.moments-pswp .mp-focus-restore {
+  position: absolute;
+  top: calc(13px + var(--safe-top));
+  right: clamp(14px, 3vw, 32px);
+  z-index: 32;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: var(--r-pill);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: rgba(245, 246, 250, 0.88);
+  background: rgba(18, 21, 29, 0.62);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate3d(0, -6px, 0);
+  transition: opacity 0.24s var(--ease-out), transform 0.24s var(--ease-out), background-color 0.2s, visibility 0s linear 0.24s;
+}
+
+.moments-pswp--focus .mp-focus-restore {
+  opacity: 0.76;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate3d(0, 0, 0);
+  transition: opacity 0.24s var(--ease-out), transform 0.24s var(--ease-out), background-color 0.2s, visibility 0s;
+}
+
+.moments-pswp--focus .mp-focus-restore:hover,
+.moments-pswp--focus .mp-focus-restore:focus-visible {
+  opacity: 1;
+  background: rgba(30, 35, 48, 0.86);
+  border-color: rgba(255, 255, 255, 0.32);
+}
+
+/* Localized error message card (UX-006) */
+.moments-pswp .mp-error {
+  max-width: 320px;
+  padding: 18px 22px;
+  border-radius: var(--r-md);
+  background: rgba(20, 23, 32, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  text-align: center;
+  color: rgba(245, 246, 250, 0.92);
+}
+
+.mp-error__title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.mp-error__desc {
+  margin-top: 6px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: rgba(226, 230, 240, 0.72);
+}
+
+/* Bottom Thumbnail Filmstrip */
+.mp-strip {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(18px + var(--safe-bottom));
+  z-index: 25;
+  display: flex;
+  justify-content: center;
+  padding: 0 16px;
+  pointer-events: none;
+  transition: opacity 0.28s var(--ease-out), transform 0.28s var(--ease-out);
+}
+
+.mp-strip__track {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: min(740px, calc(100vw - 32px));
+  padding: 7px 10px;
+  border-radius: 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  background: rgba(18, 21, 28, 0.68);
+}
+
+.mp-strip__track::-webkit-scrollbar {
+  display: none;
+}
+
+.mp-strip__item {
+  flex: 0 0 auto;
+  width: 56px;
+  height: 38px;
+  border-radius: 8px;
+  overflow: hidden;
+  opacity: 0.52;
+  border: 1.5px solid transparent;
+  transition: opacity 0.22s, transform 0.22s var(--ease-out), border-color 0.22s;
+}
+
+.mp-strip__item:hover {
+  opacity: 0.85;
+}
+
+.mp-strip__item.is-active {
+  opacity: 1;
+  border-color: rgba(255, 255, 255, 0.9);
+  transform: scale(1.08);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+.mp-strip__item.is-pending {
+  opacity: 0.92;
+  border-color: rgba(242, 195, 143, 0.9);
+  transform: scale(1.04);
+}
+
+/* Immediate visual feedback when user triggers early close during OPENING (BUG-001) */
+.moments-pswp.moments-pswp--closing-pending {
+  pointer-events: none !important;
+  opacity: 0 !important;
+  transition: opacity 0.14s var(--ease-out) !important;
+}
+
+.moments-pswp.moments-pswp--closing-pending .pswp__top-bar,
+.moments-pswp.moments-pswp--closing-pending .mp-strip,
+.moments-pswp.moments-pswp--closing-pending .pswp__button--arrow,
+.moments-pswp.moments-pswp--closing-pending .mp-info,
+.moments-pswp.moments-pswp--closing-pending .mp-focus-restore {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: opacity 0.09s var(--ease-out) !important;
+}
+
+.mp-strip__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Info Panel */
+.moments-pswp .mp-info {
+  position: absolute;
+  top: calc(74px + var(--safe-top));
+  right: clamp(14px, 3vw, 32px);
+  z-index: 30;
+  width: min(320px, calc(100vw - 28px));
+  padding: 18px;
+  border-radius: var(--r-md);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate3d(0, -8px, 0);
+  pointer-events: none;
+  transition: opacity 0.25s var(--ease-out), transform 0.25s var(--ease-out), visibility 0.25s;
+}
+
+.moments-pswp .mp-info:not(.is-open) {
+  opacity: 0 !important;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.moments-pswp .mp-info.is-open {
+  opacity: 1 !important;
+  visibility: visible;
+  transform: translate3d(0, 0, 0);
+  pointer-events: auto;
+}
+
+.mp-info__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.8125rem;
+  color: var(--c-text-2);
+}
+
+.mp-info__event {
+  font-weight: 600;
+  color: #fff;
+}
+
+.mp-info__idx {
+  font-variant-numeric: tabular-nums;
+}
+
+.mp-info__caption {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: rgba(248, 249, 252, 0.94);
+}
+
+.mp-info__list {
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--c-line);
+  display: grid;
+  gap: 8px;
+  font-size: 0.78rem;
+}
+
+.mp-info__list > div {
+  display: grid;
+  grid-template-columns: 68px 1fr;
+  gap: 10px;
+}
+
+.mp-info__list dt {
+  color: var(--c-text-3);
+}
+
+.mp-info__list dd {
+  margin: 0;
+  color: var(--c-text-2);
+  word-break: break-word;
+}
+
+.mp-info__list a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Focus mode (hides main chrome visually & excludes it from keyboard focus via `inert` + `visibility`) */
+.moments-pswp .pswp__top-bar,
+.moments-pswp .mp-strip,
+.moments-pswp .pswp__button--arrow {
+  visibility: visible;
+}
+
+.moments-pswp--focus .pswp__top-bar {
+  opacity: 0;
+  visibility: hidden;
+  transform: translate3d(0, -10px, 0);
+  pointer-events: none;
+  transition: opacity 0.24s var(--ease-out), transform 0.24s var(--ease-out), visibility 0s linear 0.24s;
+}
+
+.moments-pswp--focus .pswp__button--arrow {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.24s var(--ease-out), visibility 0s linear 0.24s;
+}
+
+.moments-pswp--focus .mp-strip {
+  opacity: 0;
+  visibility: hidden;
+  transform: translate3d(0, 14px, 0);
+  pointer-events: none;
+  transition: opacity 0.24s var(--ease-out), transform 0.24s var(--ease-out), visibility 0s linear 0.24s;
+}
+
+@media (max-width: 768px) {
+  .moments-pswp .pswp__button--arrow {
+    display: none;
+  }
+
+  .mp-strip__item {
+    width: 46px;
+    height: 32px;
+  }
+}

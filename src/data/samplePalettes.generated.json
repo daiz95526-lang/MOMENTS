@@ -1,0 +1,1221 @@
+{
+  "daily-01": {
+    "primary": [
+      72,
+      56,
+      38
+    ],
+    "secondary": [
+      33,
+      55,
+      26
+    ],
+    "highlight": [
+      213,
+      162,
+      102
+    ],
+    "shadow": [
+      17,
+      14,
+      11
+    ],
+    "warmth": "warm"
+  },
+  "daily-02": {
+    "primary": [
+      46,
+      41,
+      34
+    ],
+    "secondary": [
+      71,
+      88,
+      102
+    ],
+    "highlight": [
+      159,
+      176,
+      188
+    ],
+    "shadow": [
+      29,
+      27,
+      24
+    ],
+    "warmth": "neutral"
+  },
+  "daily-03": {
+    "primary": [
+      41,
+      41,
+      41
+    ],
+    "secondary": [
+      51,
+      51,
+      51
+    ],
+    "highlight": [
+      160,
+      165,
+      177
+    ],
+    "shadow": [
+      22,
+      22,
+      22
+    ],
+    "warmth": "neutral"
+  },
+  "daily-04": {
+    "primary": [
+      52,
+      56,
+      71
+    ],
+    "secondary": [
+      81,
+      66,
+      56
+    ],
+    "highlight": [
+      142,
+      160,
+      205
+    ],
+    "shadow": [
+      23,
+      24,
+      28
+    ],
+    "warmth": "cool"
+  },
+  "daily-05": {
+    "primary": [
+      57,
+      45,
+      32
+    ],
+    "secondary": [
+      87,
+      77,
+      63
+    ],
+    "highlight": [
+      206,
+      183,
+      141
+    ],
+    "shadow": [
+      25,
+      21,
+      17
+    ],
+    "warmth": "warm"
+  },
+  "daily-06": {
+    "primary": [
+      40,
+      39,
+      38
+    ],
+    "secondary": [
+      49,
+      49,
+      48
+    ],
+    "highlight": [
+      179,
+      158,
+      159
+    ],
+    "shadow": [
+      21,
+      21,
+      20
+    ],
+    "warmth": "neutral"
+  },
+  "daily-07": {
+    "primary": [
+      43,
+      34,
+      32
+    ],
+    "secondary": [
+      92,
+      85,
+      64
+    ],
+    "highlight": [
+      188,
+      178,
+      159
+    ],
+    "shadow": [
+      20,
+      17,
+      17
+    ],
+    "warmth": "warm"
+  },
+  "daily-08": {
+    "primary": [
+      38,
+      52,
+      64
+    ],
+    "secondary": [
+      100,
+      82,
+      66
+    ],
+    "highlight": [
+      137,
+      168,
+      185
+    ],
+    "shadow": [
+      16,
+      20,
+      23
+    ],
+    "warmth": "cool"
+  },
+  "flight-01": {
+    "primary": [
+      83,
+      61,
+      39
+    ],
+    "secondary": [
+      34,
+      37,
+      49
+    ],
+    "highlight": [
+      217,
+      179,
+      128
+    ],
+    "shadow": [
+      23,
+      18,
+      14
+    ],
+    "warmth": "warm"
+  },
+  "flight-02": {
+    "primary": [
+      75,
+      49,
+      42
+    ],
+    "secondary": [
+      130,
+      108,
+      43
+    ],
+    "highlight": [
+      223,
+      178,
+      118
+    ],
+    "shadow": [
+      29,
+      22,
+      20
+    ],
+    "warmth": "warm"
+  },
+  "flight-03": {
+    "primary": [
+      45,
+      52,
+      59
+    ],
+    "secondary": [
+      39,
+      46,
+      54
+    ],
+    "highlight": [
+      159,
+      177,
+      188
+    ],
+    "shadow": [
+      23,
+      26,
+      28
+    ],
+    "warmth": "cool"
+  },
+  "flight-04": {
+    "primary": [
+      39,
+      39,
+      37
+    ],
+    "secondary": [
+      48,
+      48,
+      46
+    ],
+    "highlight": [
+      179,
+      171,
+      158
+    ],
+    "shadow": [
+      21,
+      21,
+      20
+    ],
+    "warmth": "neutral"
+  },
+  "flight-05": {
+    "primary": [
+      47,
+      53,
+      62
+    ],
+    "secondary": [
+      100,
+      87,
+      70
+    ],
+    "highlight": [
+      192,
+      179,
+      155
+    ],
+    "shadow": [
+      22,
+      24,
+      27
+    ],
+    "warmth": "neutral"
+  },
+  "flight-06": {
+    "primary": [
+      21,
+      34,
+      66
+    ],
+    "secondary": [
+      54,
+      43,
+      39
+    ],
+    "highlight": [
+      87,
+      111,
+      168
+    ],
+    "shadow": [
+      10,
+      13,
+      20
+    ],
+    "warmth": "cool"
+  },
+  "flight-07": {
+    "primary": [
+      62,
+      54,
+      47
+    ],
+    "secondary": [
+      48,
+      58,
+      70
+    ],
+    "highlight": [
+      191,
+      170,
+      156
+    ],
+    "shadow": [
+      21,
+      19,
+      17
+    ],
+    "warmth": "warm"
+  },
+  "flight-08": {
+    "primary": [
+      19,
+      33,
+      47
+    ],
+    "secondary": [
+      120,
+      68,
+      53
+    ],
+    "highlight": [
+      224,
+      162,
+      123
+    ],
+    "shadow": [
+      11,
+      16,
+      20
+    ],
+    "warmth": "warm"
+  },
+  "guangzhou-01": {
+    "primary": [
+      30,
+      43,
+      52
+    ],
+    "secondary": [
+      80,
+      51,
+      46
+    ],
+    "highlight": [
+      98,
+      133,
+      141
+    ],
+    "shadow": [
+      11,
+      14,
+      17
+    ],
+    "warmth": "cool"
+  },
+  "guangzhou-02": {
+    "primary": [
+      33,
+      40,
+      49
+    ],
+    "secondary": [
+      31,
+      37,
+      46
+    ],
+    "highlight": [
+      116,
+      113,
+      157
+    ],
+    "shadow": [
+      12,
+      14,
+      16
+    ],
+    "warmth": "cool"
+  },
+  "guangzhou-03": {
+    "primary": [
+      28,
+      30,
+      54
+    ],
+    "secondary": [
+      48,
+      36,
+      33
+    ],
+    "highlight": [
+      110,
+      96,
+      138
+    ],
+    "shadow": [
+      11,
+      11,
+      17
+    ],
+    "warmth": "neutral"
+  },
+  "guangzhou-04": {
+    "primary": [
+      37,
+      64,
+      84
+    ],
+    "secondary": [
+      71,
+      67,
+      49
+    ],
+    "highlight": [
+      45,
+      134,
+      192
+    ],
+    "shadow": [
+      16,
+      23,
+      28
+    ],
+    "warmth": "cool"
+  },
+  "guangzhou-05": {
+    "primary": [
+      35,
+      61,
+      87
+    ],
+    "secondary": [
+      69,
+      86,
+      95
+    ],
+    "highlight": [
+      131,
+      174,
+      216
+    ],
+    "shadow": [
+      16,
+      22,
+      29
+    ],
+    "warmth": "cool"
+  },
+  "guangzhou-06": {
+    "primary": [
+      34,
+      37,
+      47
+    ],
+    "secondary": [
+      59,
+      54,
+      40
+    ],
+    "highlight": [
+      142,
+      128,
+      99
+    ],
+    "shadow": [
+      12,
+      13,
+      16
+    ],
+    "warmth": "neutral"
+  },
+  "hangzhou-01": {
+    "primary": [
+      70,
+      63,
+      53
+    ],
+    "secondary": [
+      44,
+      41,
+      32
+    ],
+    "highlight": [
+      197,
+      180,
+      150
+    ],
+    "shadow": [
+      27,
+      25,
+      22
+    ],
+    "warmth": "warm"
+  },
+  "hangzhou-02": {
+    "primary": [
+      53,
+      61,
+      70
+    ],
+    "secondary": [
+      57,
+      64,
+      39
+    ],
+    "highlight": [
+      159,
+      172,
+      188
+    ],
+    "shadow": [
+      24,
+      27,
+      29
+    ],
+    "warmth": "neutral"
+  },
+  "hangzhou-03": {
+    "primary": [
+      53,
+      66,
+      70
+    ],
+    "secondary": [
+      32,
+      49,
+      41
+    ],
+    "highlight": [
+      133,
+      187,
+      214
+    ],
+    "shadow": [
+      22,
+      26,
+      27
+    ],
+    "warmth": "cool"
+  },
+  "hangzhou-04": {
+    "primary": [
+      43,
+      44,
+      44
+    ],
+    "secondary": [
+      53,
+      54,
+      54
+    ],
+    "highlight": [
+      158,
+      173,
+      179
+    ],
+    "shadow": [
+      23,
+      23,
+      23
+    ],
+    "warmth": "neutral"
+  },
+  "hangzhou-05": {
+    "primary": [
+      42,
+      69,
+      36
+    ],
+    "secondary": [
+      57,
+      82,
+      76
+    ],
+    "highlight": [
+      152,
+      203,
+      113
+    ],
+    "shadow": [
+      20,
+      28,
+      18
+    ],
+    "warmth": "warm"
+  },
+  "hangzhou-06": {
+    "primary": [
+      43,
+      46,
+      57
+    ],
+    "secondary": [
+      100,
+      85,
+      70
+    ],
+    "highlight": [
+      183,
+      177,
+      151
+    ],
+    "shadow": [
+      19,
+      20,
+      23
+    ],
+    "warmth": "neutral"
+  },
+  "hangzhou-07": {
+    "primary": [
+      62,
+      53,
+      40
+    ],
+    "secondary": [
+      89,
+      81,
+      65
+    ],
+    "highlight": [
+      194,
+      178,
+      141
+    ],
+    "shadow": [
+      25,
+      23,
+      19
+    ],
+    "warmth": "warm"
+  },
+  "hk-01": {
+    "primary": [
+      66,
+      44,
+      41
+    ],
+    "secondary": [
+      46,
+      33,
+      31
+    ],
+    "highlight": [
+      211,
+      138,
+      118
+    ],
+    "shadow": [
+      22,
+      17,
+      16
+    ],
+    "warmth": "warm"
+  },
+  "hk-02": {
+    "primary": [
+      37,
+      48,
+      63
+    ],
+    "secondary": [
+      80,
+      65,
+      52
+    ],
+    "highlight": [
+      142,
+      149,
+      176
+    ],
+    "shadow": [
+      14,
+      16,
+      20
+    ],
+    "warmth": "cool"
+  },
+  "hk-03": {
+    "primary": [
+      52,
+      45,
+      39
+    ],
+    "secondary": [
+      64,
+      77,
+      92
+    ],
+    "highlight": [
+      188,
+      166,
+      159
+    ],
+    "shadow": [
+      21,
+      19,
+      17
+    ],
+    "warmth": "neutral"
+  },
+  "hk-04": {
+    "primary": [
+      29,
+      28,
+      27
+    ],
+    "secondary": [
+      42,
+      42,
+      40
+    ],
+    "highlight": [
+      178,
+      171,
+      159
+    ],
+    "shadow": [
+      14,
+      14,
+      14
+    ],
+    "warmth": "neutral"
+  },
+  "hk-05": {
+    "primary": [
+      45,
+      25,
+      21
+    ],
+    "secondary": [
+      29,
+      62,
+      86
+    ],
+    "highlight": [
+      142,
+      98,
+      114
+    ],
+    "shadow": [
+      17,
+      12,
+      11
+    ],
+    "warmth": "warm"
+  },
+  "hk-06": {
+    "primary": [
+      51,
+      22,
+      16
+    ],
+    "secondary": [
+      84,
+      74,
+      38
+    ],
+    "highlight": [
+      217,
+      162,
+      93
+    ],
+    "shadow": [
+      20,
+      12,
+      10
+    ],
+    "warmth": "warm"
+  },
+  "hk-07": {
+    "primary": [
+      28,
+      29,
+      28
+    ],
+    "secondary": [
+      40,
+      41,
+      41
+    ],
+    "highlight": [
+      136,
+      139,
+      135
+    ],
+    "shadow": [
+      14,
+      14,
+      14
+    ],
+    "warmth": "neutral"
+  },
+  "hk-08": {
+    "primary": [
+      49,
+      33,
+      30
+    ],
+    "secondary": [
+      71,
+      88,
+      102
+    ],
+    "highlight": [
+      187,
+      170,
+      156
+    ],
+    "shadow": [
+      22,
+      17,
+      16
+    ],
+    "warmth": "neutral"
+  },
+  "hk-09": {
+    "primary": [
+      30,
+      29,
+      27
+    ],
+    "secondary": [
+      42,
+      42,
+      39
+    ],
+    "highlight": [
+      126,
+      126,
+      119
+    ],
+    "shadow": [
+      14,
+      14,
+      14
+    ],
+    "warmth": "neutral"
+  },
+  "macau-01": {
+    "primary": [
+      60,
+      42,
+      22
+    ],
+    "secondary": [
+      44,
+      32,
+      41
+    ],
+    "highlight": [
+      162,
+      147,
+      121
+    ],
+    "shadow": [
+      18,
+      14,
+      10
+    ],
+    "warmth": "warm"
+  },
+  "macau-02": {
+    "primary": [
+      50,
+      30,
+      16
+    ],
+    "secondary": [
+      27,
+      58,
+      80
+    ],
+    "highlight": [
+      141,
+      124,
+      98
+    ],
+    "shadow": [
+      19,
+      13,
+      10
+    ],
+    "warmth": "neutral"
+  },
+  "macau-03": {
+    "primary": [
+      51,
+      39,
+      26
+    ],
+    "secondary": [
+      71,
+      56,
+      40
+    ],
+    "highlight": [
+      210,
+      173,
+      109
+    ],
+    "shadow": [
+      17,
+      14,
+      11
+    ],
+    "warmth": "warm"
+  },
+  "macau-04": {
+    "primary": [
+      41,
+      61,
+      81
+    ],
+    "secondary": [
+      94,
+      80,
+      66
+    ],
+    "highlight": [
+      159,
+      181,
+      188
+    ],
+    "shadow": [
+      19,
+      24,
+      29
+    ],
+    "warmth": "neutral"
+  },
+  "macau-05": {
+    "primary": [
+      43,
+      27,
+      29
+    ],
+    "secondary": [
+      69,
+      57,
+      48
+    ],
+    "highlight": [
+      188,
+      171,
+      159
+    ],
+    "shadow": [
+      19,
+      14,
+      15
+    ],
+    "warmth": "warm"
+  },
+  "macau-06": {
+    "primary": [
+      62,
+      43,
+      20
+    ],
+    "secondary": [
+      84,
+      52,
+      55
+    ],
+    "highlight": [
+      190,
+      130,
+      45
+    ],
+    "shadow": [
+      25,
+      20,
+      13
+    ],
+    "warmth": "warm"
+  },
+  "macau-07": {
+    "primary": [
+      59,
+      43,
+      23
+    ],
+    "secondary": [
+      42,
+      24,
+      58
+    ],
+    "highlight": [
+      165,
+      122,
+      70
+    ],
+    "shadow": [
+      18,
+      14,
+      10
+    ],
+    "warmth": "warm"
+  },
+  "macau-08": {
+    "primary": [
+      20,
+      46,
+      62
+    ],
+    "secondary": [
+      21,
+      42,
+      56
+    ],
+    "highlight": [
+      69,
+      135,
+      165
+    ],
+    "shadow": [
+      10,
+      15,
+      19
+    ],
+    "warmth": "cool"
+  },
+  "macau-09": {
+    "primary": [
+      43,
+      42,
+      41
+    ],
+    "secondary": [
+      53,
+      53,
+      51
+    ],
+    "highlight": [
+      164,
+      158,
+      149
+    ],
+    "shadow": [
+      23,
+      22,
+      22
+    ],
+    "warmth": "neutral"
+  },
+  "songshan-01": {
+    "primary": [
+      34,
+      42,
+      24
+    ],
+    "secondary": [
+      69,
+      95,
+      89
+    ],
+    "highlight": [
+      149,
+      161,
+      120
+    ],
+    "shadow": [
+      19,
+      22,
+      15
+    ],
+    "warmth": "neutral"
+  },
+  "songshan-02": {
+    "primary": [
+      45,
+      38,
+      30
+    ],
+    "secondary": [
+      47,
+      43,
+      34
+    ],
+    "highlight": [
+      159,
+      175,
+      188
+    ],
+    "shadow": [
+      28,
+      25,
+      21
+    ],
+    "warmth": "neutral"
+  },
+  "songshan-03": {
+    "primary": [
+      59,
+      52,
+      45
+    ],
+    "secondary": [
+      66,
+      82,
+      108
+    ],
+    "highlight": [
+      149,
+      164,
+      198
+    ],
+    "shadow": [
+      29,
+      27,
+      24
+    ],
+    "warmth": "neutral"
+  },
+  "songshan-04": {
+    "primary": [
+      39,
+      40,
+      39
+    ],
+    "secondary": [
+      48,
+      49,
+      48
+    ],
+    "highlight": [
+      169,
+      169,
+      167
+    ],
+    "shadow": [
+      21,
+      21,
+      21
+    ],
+    "warmth": "neutral"
+  },
+  "songshan-05": {
+    "primary": [
+      43,
+      32,
+      23
+    ],
+    "secondary": [
+      71,
+      87,
+      102
+    ],
+    "highlight": [
+      186,
+      188,
+      159
+    ],
+    "shadow": [
+      26,
+      21,
+      17
+    ],
+    "warmth": "warm"
+  },
+  "songshan-06": {
+    "primary": [
+      34,
+      41,
+      26
+    ],
+    "secondary": [
+      85,
+      95,
+      69
+    ],
+    "highlight": [
+      143,
+      155,
+      111
+    ],
+    "shadow": [
+      26,
+      30,
+      22
+    ],
+    "warmth": "warm"
+  }
+}

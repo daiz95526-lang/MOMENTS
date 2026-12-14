@@ -1,0 +1,2429 @@
+/* ==========================================================================
+   MOMENTS. 此刻 — Timeline Life Atlas (Phase 08.5.1-B-R1)
+   3 Distinct Temporal Scales:
+     1. Life Overview (人生全貌) — Annual Chapter Panorama / Multi-Year Horizon
+     2. Annual Orbit (年度轨道)  — 12-Month Curved Arc + Multi-Event Fan & Expansion
+     3. Memory Journey (事件长卷) — Frameless Showcase + Curved Event Rail + Minimap
+   ========================================================================== */
+
+.timeline {
+  min-height: 100svh;
+  padding-top: calc(var(--nav-top) + var(--nav-h) + var(--safe-top) + 20px);
+  padding-bottom: calc(52px + var(--safe-bottom));
+  display: flex;
+  flex-direction: column;
+  overflow-x: clip;
+}
+
+.timeline .btn--accent {
+  background: rgba(242, 195, 143, 0.18);
+  border: 1px solid rgba(242, 195, 143, 0.46);
+  color: #fce7c6;
+  box-shadow: inset 0 1px 0 rgba(255, 240, 214, 0.2);
+}
+
+.timeline .btn--accent:hover {
+  background: rgba(242, 195, 143, 0.28);
+  border-color: rgba(242, 195, 143, 0.68);
+  color: #fff;
+}
+
+/* ==========================================================================
+   TOP TEMPORAL HUD
+   ========================================================================== */
+
+.tl-hud {
+  position: relative;
+  z-index: 30;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+  padding: 0 var(--page-x-right) 16px var(--page-x-left);
+}
+
+.tl-hud__left {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.tl-hud__eyebrow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(242, 195, 143, 0.84);
+}
+
+.tl-back-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 10px;
+  border-radius: var(--r-pill);
+  font-size: 0.73rem;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: rgba(245, 245, 247, 0.86);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.tl-back-pill:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.tl-hud__title-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.tl-hud__title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 2.7vw, 2.55rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.1;
+  color: rgba(250, 250, 253, 0.98);
+}
+
+.tl-hud__summary {
+  font-size: 0.84rem;
+  color: var(--c-text-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-hud__controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tl-zoom-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px;
+  border-radius: var(--r-pill);
+  background: rgba(18, 21, 29, 0.64);
+}
+
+.tl-zoom-step {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: rgba(245, 245, 247, 0.84);
+}
+
+.tl-zoom-step:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+
+.tl-zoom-step:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.tl-zoom-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.tl-zoom-tab {
+  height: 30px;
+  padding: 0 13px;
+  border-radius: var(--r-pill);
+  font-size: 0.79rem;
+  font-weight: 500;
+  color: rgba(235, 238, 246, 0.7);
+  white-space: nowrap;
+  border: 1px solid transparent;
+  transition: background-color var(--t-hover), color var(--t-hover);
+}
+
+.tl-zoom-tab:hover {
+  color: #fff;
+}
+
+.tl-zoom-tab.is-active {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.tl-hud__aux {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tl-aux-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 13px;
+  border-radius: var(--r-pill);
+  font-size: 0.79rem;
+  color: rgba(235, 238, 246, 0.82);
+  white-space: nowrap;
+}
+
+.tl-aux-btn:hover,
+.tl-aux-btn.is-active {
+  color: #fff;
+  background: rgba(242, 195, 143, 0.16);
+  border-color: rgba(242, 195, 143, 0.42);
+}
+
+/* Date Range Popover */
+.tl-popover {
+  position: absolute;
+  right: var(--page-x);
+  top: calc(100% + 4px);
+  z-index: 60;
+  width: min(360px, calc(100vw - 32px));
+  padding: 16px;
+  border-radius: var(--r-md);
+  background: rgba(18, 21, 29, 0.94);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tl-popover__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.tl-popover__close {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--c-text-3);
+}
+
+.tl-popover__close:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.tl-popover__fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.tl-popover__fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.74rem;
+  color: var(--c-text-3);
+}
+
+.tl-popover__fields input {
+  height: 34px;
+  padding: 0 10px;
+  border-radius: var(--r-xs);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  font-size: 0.8rem;
+}
+
+.tl-popover__sort {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.76rem;
+  color: var(--c-text-3);
+}
+
+.tl-popover__sort-btns {
+  display: flex;
+  gap: 6px;
+}
+
+.tl-popover__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* ==========================================================================
+   META NAVIGATION RAIL (YEAR TELEPORT + LIFE STAGES + MILESTONES + ON THIS DAY)
+   ========================================================================== */
+
+.tl-meta-rail {
+  position: relative;
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  padding: 0 var(--page-x-right) 14px var(--page-x-left);
+}
+
+.tl-rail-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tl-rail-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: var(--c-text-3);
+  margin-right: 2px;
+}
+
+.tl-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 11px;
+  border-radius: var(--r-pill);
+  font-size: 0.76rem;
+  color: rgba(235, 238, 246, 0.78);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-variant-numeric: tabular-nums;
+  transition: background-color var(--t-hover), color var(--t-hover), border-color var(--t-hover);
+}
+
+.tl-chip:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.tl-chip.is-active {
+  color: #fff;
+  background: rgba(242, 195, 143, 0.2);
+  border-color: rgba(242, 195, 143, 0.48);
+}
+
+.tl-chip__n {
+  font-size: 0.68rem;
+  opacity: 0.66;
+}
+
+.tl-chip--milestone {
+  color: #f6d39c;
+  border-color: rgba(242, 195, 143, 0.28);
+}
+
+.tl-chip--otd {
+  color: #f8dfb7;
+  background: rgba(242, 195, 143, 0.12);
+  border-color: rgba(242, 195, 143, 0.34);
+}
+
+.tl-chip--clear {
+  color: rgba(242, 195, 143, 0.9);
+  border-color: rgba(242, 195, 143, 0.24);
+}
+
+/* On This Day Drawer */
+.tl-otd-drawer {
+  position: relative;
+  z-index: 26;
+  margin: 0 var(--page-x) 16px;
+  padding: 16px 18px;
+  border-radius: var(--r-md);
+  background: rgba(18, 21, 29, 0.84);
+}
+
+.tl-otd-drawer__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.tl-otd-drawer__kicker {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  color: rgba(242, 195, 143, 0.82);
+}
+
+.tl-otd-drawer__head h3 {
+  margin-top: 3px;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.tl-otd-drawer__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 10px;
+}
+
+.tl-otd-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+  border-radius: var(--r-sm);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: left;
+}
+
+.tl-otd-card:hover {
+  background: rgba(255, 255, 255, 0.11);
+  border-color: rgba(242, 195, 143, 0.4);
+}
+
+.tl-otd-card__thumb {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.tl-otd-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tl-otd-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.tl-otd-card__date {
+  font-size: 0.72rem;
+  color: #f2c38f;
+}
+
+.tl-otd-card__title {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #fff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tl-otd-card__meta {
+  font-size: 0.74rem;
+  color: var(--c-text-3);
+}
+
+/* ==========================================================================
+   MAIN STAGE & ZOOM TRANSITIONS
+   ========================================================================== */
+
+.tl-stage {
+  position: relative;
+  z-index: 10;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.tl-stage--zoom-in {
+  animation: tl-zoom-in 0.32s var(--ease-out) both;
+}
+
+.tl-stage--zoom-out {
+  animation: tl-zoom-out 0.32s var(--ease-out) both;
+}
+
+@keyframes tl-zoom-in {
+  from {
+    opacity: 0.35;
+    transform: scale(0.968);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes tl-zoom-out {
+  from {
+    opacity: 0.35;
+    transform: scale(1.028);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ==========================================================================
+   SCALE 1 (SINGLE YEAR): LIFE OVERVIEW ATLAS (人生全貌 · 年度记忆总览)
+   Monumental editorial chapter portrait + zero-occlusion photo constellation
+   ========================================================================== */
+
+.tl-life-overview {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 10px var(--page-x) 24px;
+}
+
+.tl-life-overview__grid {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.92fr) minmax(0, 1.32fr);
+  gap: clamp(28px, 4vw, 56px);
+  align-items: center;
+}
+
+.tl-life-anchor {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tl-life-anchor__kicker,
+.tl-life-subkicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(242, 195, 143, 0.82);
+}
+
+.tl-life-anchor__year-row {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+}
+
+.tl-life-anchor__year {
+  font-family: var(--font-serif);
+  font-size: clamp(4.2rem, 7.2vw, 6.4rem);
+  font-weight: 600;
+  line-height: 0.92;
+  letter-spacing: 0.04em;
+  color: rgba(252, 252, 255, 0.98);
+  text-shadow: 0 18px 60px rgba(242, 195, 143, 0.22);
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-life-anchor__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 22px;
+  padding-bottom: 6px;
+}
+
+.tl-life-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tl-life-stat strong {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: #f6d5a4;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-life-stat span {
+  font-size: 0.74rem;
+  color: var(--c-text-3);
+}
+
+.tl-life-months-strip {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 6px;
+  padding: 12px 14px;
+  border-radius: var(--r-md);
+  background: rgba(18, 21, 29, 0.44);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.tl-life-month-pip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.tl-life-month-pip__bar {
+  width: 100%;
+  height: 4px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.tl-life-month-pip.has-data .tl-life-month-pip__bar {
+  height: 6px;
+  background: #f2c38f;
+  box-shadow: 0 0 12px rgba(242, 195, 143, 0.55);
+}
+
+.tl-life-month-pip__label {
+  font-size: 0.66rem;
+  color: rgba(235, 238, 246, 0.38);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tl-life-month-pip.has-data .tl-life-month-pip__label {
+  color: rgba(250, 250, 253, 0.92);
+  font-weight: 500;
+}
+
+.tl-life-stages-card {
+  padding: 14px 16px;
+  border-radius: var(--r-md);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tl-life-stages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tl-life-stage-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.84rem;
+}
+
+.tl-life-stage-row strong {
+  color: #fff;
+  font-weight: 500;
+}
+
+.tl-life-stage-period {
+  margin-left: 8px;
+  font-size: 0.74rem;
+  color: rgba(242, 195, 143, 0.8);
+}
+
+.tl-life-stage-meta {
+  font-size: 0.76rem;
+  color: var(--c-text-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-life-milestones {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tl-life-milestone-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tl-life-milestone-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: var(--r-pill);
+  font-size: 0.78rem;
+  color: #fae0b4;
+  background: rgba(242, 195, 143, 0.14);
+  border: 1px solid rgba(242, 195, 143, 0.34);
+}
+
+.tl-life-milestone-chip:hover {
+  background: rgba(242, 195, 143, 0.24);
+  color: #fff;
+}
+
+.tl-life-anchor__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tl-life-undated {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: var(--r-md);
+  text-align: left;
+  transition: border-color var(--t-hover), background-color var(--t-hover);
+}
+
+.tl-life-undated:hover {
+  border-color: rgba(242, 195, 143, 0.42);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.tl-life-undated__thumb {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--c-text-3);
+}
+
+.tl-life-undated__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tl-life-undated__copy {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tl-life-undated__kicker {
+  font-size: 0.68rem;
+  color: rgba(242, 195, 143, 0.78);
+}
+
+.tl-life-undated__copy strong {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: rgba(248, 249, 252, 0.94);
+}
+
+.tl-life-undated__arrow {
+  color: var(--c-text-3);
+  flex-shrink: 0;
+}
+
+/* Right Photographic Constellation */
+.tl-life-constellation-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.tl-life-constellation__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tl-life-constellation__hint {
+  font-size: 0.76rem;
+  color: var(--c-text-3);
+}
+
+.tl-life-constellation {
+  display: grid;
+  gap: 16px;
+}
+
+.tl-life-constellation--solo {
+  grid-template-columns: 1fr;
+}
+
+.tl-life-constellation--pair {
+  grid-template-columns: 1.25fr 1fr;
+}
+
+.tl-life-constellation--quad {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.tl-life-constellation--gallery {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.tl-constellation-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(18, 21, 29, 0.72);
+  box-shadow: 0 24px 58px -24px rgba(0, 0, 0, 0.86);
+  transition: transform 0.3s var(--ease-out), border-color 0.25s;
+}
+
+.tl-constellation-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(242, 195, 143, 0.48);
+}
+
+.tl-constellation-card__main {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0;
+  cursor: pointer;
+}
+
+.tl-constellation-card__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10.6;
+  overflow: hidden;
+  background: #141720;
+}
+
+.tl-life-constellation--solo .tl-constellation-card__media {
+  aspect-ratio: 16 / 9.8;
+}
+
+.tl-constellation-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease-out);
+}
+
+.tl-constellation-card:hover .tl-constellation-card__img {
+  transform: scale(1.04);
+}
+
+.tl-constellation-card__placeholder {
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.tl-constellation-card__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 10, 16, 0.06) 0%,
+    transparent 42%,
+    rgba(8, 10, 16, 0.68) 78%,
+    rgba(8, 10, 16, 0.92) 100%
+  );
+  pointer-events: none;
+}
+
+.tl-constellation-card__star {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #f6ce8e;
+  background: rgba(12, 14, 20, 0.78);
+  border: 1px solid rgba(242, 195, 143, 0.48);
+}
+
+.tl-constellation-card__body {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  pointer-events: none;
+}
+
+.tl-constellation-card__date {
+  font-size: 0.71rem;
+  color: #f2c38f;
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-constellation-card__title {
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 1.3vw, 1.18rem);
+  font-weight: 500;
+  color: rgba(252, 252, 255, 0.98);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tl-constellation-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.73rem;
+  color: rgba(226, 230, 240, 0.78);
+}
+
+.tl-constellation-card__place,
+.tl-constellation-card__count {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tl-constellation-card__direct {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 3;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: rgba(248, 249, 252, 0.9);
+  opacity: 0.82;
+  transition: opacity var(--t-hover), background-color var(--t-hover);
+}
+
+.tl-constellation-card__direct:hover {
+  opacity: 1;
+  background: rgba(242, 195, 143, 0.28);
+  color: #fff;
+}
+
+/* ==========================================================================
+   SCALE 2: ANNUAL ORBIT (年度轨道 · 12月弧形发光轨道 + 多事件空间展开)
+   Zero internal vertical scrollbar!
+   ========================================================================== */
+
+.tl-orbital {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 6px var(--page-x) 24px;
+}
+
+.tl-orbital__hint {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 0.8rem;
+  color: var(--c-text-3);
+  margin-bottom: 18px;
+}
+
+.tl-orbital__milestone-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #f2c38f;
+}
+
+.tl-orbital__tip {
+  color: rgba(235, 238, 246, 0.56);
+}
+
+.tl-orbital__stage {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+}
+
+.tl-orbital__watermark {
+  position: absolute;
+  left: 50%;
+  top: 240px;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-serif);
+  font-size: clamp(7.5rem, 20vw, 18rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.032);
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+  z-index: 0;
+}
+
+/* Strictly overflow-y: hidden with generous explicit rail height so NO nested vertical scrollbar ever renders */
+.tl-orbital__scroll {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+}
+
+.tl-orbital__rail {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(92px, 1fr));
+  align-items: center;
+  min-width: 1060px;
+  height: 580px;
+  padding: 20px 16px;
+}
+
+.tl-orbital--dense .tl-orbital__rail {
+  min-width: 1320px;
+  height: 540px;
+}
+
+.tl-orbital__arc-svg {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  width: 100%;
+  height: 120px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  filter: drop-shadow(0 0 14px rgba(242, 195, 143, 0.34));
+}
+
+.tl-orbital__slot {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.tl-orbital__dot {
+  position: absolute;
+  top: calc(50% + var(--arc-y, 0px));
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.tl-orbital__slot.is-active .tl-orbital__dot {
+  width: 13px;
+  height: 13px;
+  background: #f2c38f;
+  box-shadow: 0 0 0 5px rgba(242, 195, 143, 0.22), 0 0 18px rgba(242, 195, 143, 0.85);
+}
+
+.tl-orbital__tick-label {
+  position: absolute;
+  top: calc(50% + var(--arc-y, 0px) + 18px);
+  font-size: 0.72rem;
+  color: rgba(235, 238, 246, 0.42);
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+.tl-orbital__slot.is-active.is-bottom .tl-orbital__tick-label {
+  top: calc(50% + var(--arc-y, 0px) - 32px);
+}
+
+.tl-orbital__slot.is-active .tl-orbital__tick-label {
+  color: rgba(248, 249, 252, 0.9);
+  font-weight: 500;
+}
+
+.tl-orbital__stem {
+  display: none;
+}
+
+.tl-orbital__slot.is-active .tl-orbital__stem {
+  display: block;
+  position: absolute;
+  left: 50%;
+  width: 1px;
+  height: 30px;
+  transform: translateX(-50%);
+  background: linear-gradient(180deg, rgba(242, 195, 143, 0.78), rgba(242, 195, 143, 0.14));
+}
+
+.tl-orbital__slot.is-active.is-top .tl-orbital__stem {
+  bottom: calc(50% - var(--arc-y, 0px));
+}
+
+.tl-orbital__slot.is-active.is-bottom .tl-orbital__stem {
+  top: calc(50% + var(--arc-y, 0px));
+  background: linear-gradient(0deg, rgba(242, 195, 143, 0.78), rgba(242, 195, 143, 0.14));
+}
+
+/* Active Month Photographic Node (adaptive sizing by archive density) */
+.tl-orbital__node {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 240px;
+  padding: 6px;
+  cursor: pointer;
+  z-index: 4;
+  transition: transform 0.28s var(--ease-out);
+}
+
+.tl-orbital--sparse .tl-orbital__node {
+  width: 278px;
+}
+
+.tl-orbital--dense .tl-orbital__node {
+  width: 196px;
+}
+
+.tl-orbital__slot.is-top .tl-orbital__node {
+  bottom: calc(50% - var(--arc-y, 0px) + 28px);
+}
+
+.tl-orbital__slot.is-bottom .tl-orbital__node {
+  top: calc(50% + var(--arc-y, 0px) + 28px);
+  flex-direction: column-reverse;
+}
+
+.tl-orbital__node:hover,
+.tl-orbital__slot.is-expanded .tl-orbital__node {
+  transform: translateX(-50%) translateY(-4px);
+  z-index: 12;
+}
+
+/* Single-Event Hero Plate */
+.tl-orbital__single-plate {
+  position: relative;
+  width: 100%;
+  height: 152px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 22px 48px -20px rgba(0, 0, 0, 0.88);
+  background: #171a22;
+}
+
+.tl-orbital--sparse .tl-orbital__single-plate {
+  height: 170px;
+}
+
+.tl-orbital--dense .tl-orbital__single-plate {
+  height: 124px;
+}
+
+/* 2-4 Event Distinguishable Multi-Tile Fan (every event visibly readable, zero hidden occlusion!) */
+.tl-orbital__fan {
+  display: grid;
+  gap: 5px;
+  width: 100%;
+  height: 156px;
+  padding: 5px;
+  border-radius: 15px;
+  background: rgba(18, 21, 29, 0.72);
+  border: 1px solid rgba(242, 195, 143, 0.28);
+  box-shadow: 0 22px 50px -20px rgba(0, 0, 0, 0.9);
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.tl-orbital--sparse .tl-orbital__fan {
+  height: 172px;
+}
+
+.tl-orbital--dense .tl-orbital__fan {
+  height: 130px;
+}
+
+.tl-orbital__slot.is-expanded .tl-orbital__fan,
+.tl-orbital__node:hover .tl-orbital__fan {
+  border-color: rgba(242, 195, 143, 0.65);
+  box-shadow: 0 26px 56px -18px rgba(0, 0, 0, 0.92), 0 0 24px rgba(242, 195, 143, 0.22);
+}
+
+.tl-orbital__fan--n2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.tl-orbital__fan--n3 {
+  grid-template-columns: 1.15fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.tl-orbital__fan--n3 .tl-orbital__fan-tile:first-child {
+  grid-row: 1 / span 2;
+}
+
+.tl-orbital__fan--n4 {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.tl-orbital__fan-tile {
+  position: relative;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #171a22;
+}
+
+.tl-orbital__fan-tag {
+  position: absolute;
+  left: 5px;
+  bottom: 4px;
+  max-width: calc(100% - 10px);
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 0.64rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.96);
+  background: rgba(10, 12, 18, 0.74);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 5+ Events Dense Cluster Node */
+.tl-orbital__cluster-card {
+  position: relative;
+  width: 100%;
+  height: 152px;
+  padding: 5px;
+  border-radius: 15px;
+  background: rgba(18, 21, 29, 0.78);
+  border: 1px solid rgba(242, 195, 143, 0.34);
+  box-shadow: 0 22px 50px -20px rgba(0, 0, 0, 0.9);
+}
+
+.tl-orbital--dense .tl-orbital__cluster-card {
+  height: 126px;
+}
+
+.tl-orbital__cluster-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 4px;
+  width: 100%;
+  height: 100%;
+}
+
+.tl-orbital__cluster-cell {
+  border-radius: 8px;
+  overflow: hidden;
+  background: #171a22;
+}
+
+.tl-orbital__cluster-badge {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: var(--r-pill);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #fce7c6;
+  background: rgba(12, 14, 22, 0.86);
+  border: 1px solid rgba(242, 195, 143, 0.56);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65);
+  white-space: nowrap;
+}
+
+.tl-orbital__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tl-orbital__star {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 5;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #f6ce8e;
+  background: rgba(14, 16, 22, 0.78);
+  border: 1px solid rgba(242, 195, 143, 0.45);
+}
+
+.tl-orbital__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  text-align: center;
+  max-width: 100%;
+}
+
+.tl-orbital__meta-top {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+}
+
+.tl-orbital__month-code {
+  font-family: var(--font-serif);
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.tl-orbital__counts {
+  font-size: 0.73rem;
+  color: var(--c-text-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-orbital__semantic-label,
+.tl-orbital__places-line {
+  max-width: 256px;
+  font-size: 0.75rem;
+  color: rgba(242, 195, 143, 0.92);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tl-orbital__expand-cue {
+  font-size: 0.68rem;
+  color: rgba(226, 230, 240, 0.58);
+}
+
+/* On-Demand Spatial Multi-Event Expansion Panel */
+.tl-month-expand {
+  position: relative;
+  z-index: 15;
+  scroll-margin-top: calc(var(--nav-top) + var(--nav-h) + var(--safe-top) + 22px);
+  padding: 18px 20px 20px;
+  border-radius: var(--r-lg);
+  background: rgba(16, 19, 27, 0.84);
+  border: 1px solid rgba(242, 195, 143, 0.28);
+  box-shadow: 0 28px 72px -26px rgba(0, 0, 0, 0.85);
+  animation: tl-zoom-in 0.26s var(--ease-out) both;
+}
+
+.tl-month-expand__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.tl-month-expand__kicker {
+  display: block;
+  font-size: 0.69rem;
+  letter-spacing: 0.14em;
+  color: rgba(242, 195, 143, 0.84);
+}
+
+.tl-month-expand__title-wrap h3 {
+  margin-top: 3px;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.tl-month-expand__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tl-month-expand__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.tl-month-expand__grid.is-dense {
+  grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+  gap: 12px;
+}
+
+.tl-expand-card {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: transform 0.24s var(--ease-out), border-color 0.24s, background-color 0.24s;
+}
+
+.tl-expand-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(242, 195, 143, 0.5);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.tl-expand-card__main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.tl-expand-card__thumb {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #141720;
+}
+
+.tl-expand-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s var(--ease-out);
+}
+
+.tl-expand-card:hover .tl-expand-card__img {
+  transform: scale(1.04);
+}
+
+.tl-expand-card__placeholder {
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.tl-expand-card__star {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #f6ce8e;
+  background: rgba(12, 14, 20, 0.8);
+}
+
+.tl-expand-card__body {
+  padding: 11px 13px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tl-expand-card__date {
+  font-size: 0.71rem;
+  color: #f2c38f;
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-expand-card__title {
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: rgba(252, 252, 255, 0.96);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tl-expand-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.73rem;
+  color: var(--c-text-3);
+}
+
+.tl-expand-card__place,
+.tl-expand-card__count {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tl-expand-card__direct {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 3;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: rgba(248, 249, 252, 0.9);
+}
+
+.tl-expand-card__direct:hover {
+  background: rgba(242, 195, 143, 0.28);
+  color: #fff;
+}
+
+.tl-orbital__year-only {
+  display: flex;
+  justify-content: center;
+  margin-top: 6px;
+}
+
+.tl-year-only-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 16px;
+  border-radius: var(--r-pill);
+  font-size: 0.8rem;
+  color: #f5d8b2;
+}
+
+/* ==========================================================================
+   SCALE 1 (MULTI-YEAR): HORIZONTAL SPATIAL ERA & YEAR HORIZON
+   Zero internal vertical scrollbar!
+   ========================================================================== */
+
+.tl-horizon {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-bottom: 18px;
+}
+
+.tl-horizon__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 var(--page-x);
+}
+
+.tl-horizon__summary {
+  font-size: 0.82rem;
+  color: var(--c-text-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-horizon__step-btns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tl-circle-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: rgba(245, 245, 247, 0.88);
+}
+
+.tl-circle-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.tl-horizon__scroller {
+  position: relative;
+  flex: 1;
+  overflow-x: auto;
+  overflow-y: hidden;
+  cursor: grab;
+  padding: 18px var(--page-x) 24px;
+  scrollbar-width: thin;
+}
+
+.tl-horizon__scroller:active {
+  cursor: grabbing;
+}
+
+.tl-horizon__track {
+  position: relative;
+  display: inline-flex;
+  align-items: flex-end;
+  gap: clamp(28px, 3.8vw, 56px);
+  min-width: 100%;
+  height: 430px;
+  padding: 0 24px 36px;
+}
+
+.tl-horizon__spine {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 24px;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(242, 195, 143, 0.52) 50%,
+    rgba(255, 255, 255, 0.14) 100%
+  );
+  box-shadow: 0 0 22px rgba(242, 195, 143, 0.25);
+  pointer-events: none;
+}
+
+.tl-year-pillar {
+  position: relative;
+  flex-shrink: 0;
+  width: 266px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 18px;
+}
+
+.tl-year-pillar.is-elevated {
+  margin-bottom: 34px;
+}
+
+.tl-year-pillar__btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 8px;
+  text-align: center;
+  transition: transform 0.3s var(--ease-out);
+}
+
+.tl-year-pillar__btn:hover {
+  transform: translateY(-6px);
+}
+
+.tl-year-pillar__stage {
+  padding: 3px 10px;
+  border-radius: var(--r-pill);
+  font-size: 0.72rem;
+  color: #f6d39c;
+  background: rgba(242, 195, 143, 0.12);
+  border: 1px solid rgba(242, 195, 143, 0.28);
+}
+
+.tl-year-pillar__stack {
+  position: relative;
+  width: 232px;
+  height: 158px;
+}
+
+.tl-year-pillar__plate {
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 24px 54px -22px rgba(0, 0, 0, 0.86);
+  background: #171a22;
+  transition: transform 0.38s var(--ease-out);
+}
+
+.tl-year-pillar__plate--0 {
+  z-index: 3;
+}
+
+.tl-year-pillar__plate--1 {
+  z-index: 2;
+  transform: translate3d(-15px, 8px, 0) rotate(-4.5deg) scale(0.92);
+  opacity: 0.8;
+}
+
+.tl-year-pillar__plate--2 {
+  z-index: 1;
+  transform: translate3d(17px, 10px, 0) rotate(5deg) scale(0.88);
+  opacity: 0.72;
+}
+
+.tl-year-pillar.is-active .tl-year-pillar__plate--0 {
+  border-color: rgba(242, 195, 143, 0.56);
+  box-shadow: 0 28px 66px -20px rgba(0, 0, 0, 0.9), 0 0 24px rgba(242, 195, 143, 0.2);
+}
+
+.tl-year-pillar__btn:hover .tl-year-pillar__plate--1 {
+  transform: translate3d(-24px, 4px, 0) rotate(-7deg) scale(0.94);
+}
+
+.tl-year-pillar__btn:hover .tl-year-pillar__plate--2 {
+  transform: translate3d(26px, 6px, 0) rotate(7.5deg) scale(0.9);
+}
+
+.tl-year-pillar__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tl-year-pillar__milestone {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 8px;
+  border-radius: var(--r-pill);
+  font-size: 0.7rem;
+  color: #f6ce8e;
+  background: rgba(14, 16, 22, 0.8);
+  border: 1px solid rgba(242, 195, 143, 0.45);
+}
+
+.tl-year-pillar__undated-icon {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  border: 1px dashed rgba(255, 255, 255, 0.24);
+  color: var(--c-text-3);
+}
+
+.tl-year-pillar__body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.tl-year-pillar__num {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+  color: rgba(250, 250, 253, 0.96);
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-year-pillar__num--sm {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1.25rem;
+}
+
+.tl-year-pillar__stats {
+  font-size: 0.78rem;
+  color: var(--c-text-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-year-pillar__months {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.tl-year-pillar__m-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.tl-year-pillar__m-dot.has-data {
+  background: #f2c38f;
+}
+
+.tl-year-pillar__stem {
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  width: 1px;
+  height: 30px;
+  transform: translateX(-50%);
+  background: linear-gradient(180deg, rgba(242, 195, 143, 0.6), rgba(242, 195, 143, 0.14));
+}
+
+.tl-year-pillar.is-elevated .tl-year-pillar__stem {
+  bottom: -46px;
+  height: 64px;
+}
+
+.tl-year-pillar__anchor {
+  position: absolute;
+  bottom: -17px;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.tl-year-pillar.is-elevated .tl-year-pillar__anchor {
+  bottom: -51px;
+}
+
+.tl-year-pillar.is-active .tl-year-pillar__anchor {
+  width: 13px;
+  height: 13px;
+  background: #f2c38f;
+  box-shadow: 0 0 0 5px rgba(242, 195, 143, 0.24), 0 0 18px rgba(242, 195, 143, 0.8);
+}
+
+/* ==========================================================================
+   SCALE 3: FRAMELESS SPATIAL FOCAL SHOWCASE + CURVED HORIZONTAL EVENT RAIL
+   ========================================================================== */
+
+.tl-event-atlas {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 4px var(--page-x) 0;
+}
+
+.tl-focal {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.15fr);
+  gap: clamp(20px, 3vw, 48px);
+  align-items: center;
+  min-height: 255px;
+}
+
+.tl-focal__info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.tl-focal__coord-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tl-focal__date {
+  font-family: var(--font-serif);
+  font-size: clamp(1.02rem, 1.4vw, 1.25rem);
+  letter-spacing: 0.06em;
+  color: #f2c38f;
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 9px;
+  border-radius: var(--r-pill);
+  font-size: 0.71rem;
+}
+
+.tl-badge--milestone {
+  color: #fce2b7;
+  background: rgba(242, 195, 143, 0.18);
+  border: 1px solid rgba(242, 195, 143, 0.44);
+}
+
+.tl-badge--stage {
+  color: rgba(235, 238, 246, 0.88);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.tl-badge--precision {
+  color: var(--c-text-3);
+  border: 1px dashed rgba(255, 255, 255, 0.22);
+}
+
+.tl-focal__title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.22;
+  color: rgba(252, 252, 255, 0.98);
+}
+
+.tl-focal__meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: var(--c-text-2);
+}
+
+.tl-focal__meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.tl-focal__summary {
+  font-size: 0.9rem;
+  line-height: 1.62;
+  color: rgba(235, 238, 246, 0.76);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  max-width: 560px;
+}
+
+.tl-focal__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+/* Frameless 3-Plate Composition */
+.tl-focal__plates-wrap {
+  position: relative;
+  isolation: isolate;
+}
+
+.tl-focal__plates {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 12px;
+  align-items: stretch;
+  height: clamp(210px, 30svh, 290px);
+}
+
+.tl-focal__plates--n1 {
+  grid-template-columns: 1fr;
+}
+
+.tl-focal__plates--n2 {
+  grid-template-columns: 1.45fr 1fr;
+}
+
+.tl-focal__plates--n3 {
+  grid-template-columns: 1.5fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+
+.tl-focal__plates--n3 .tl-focal__plate--0 {
+  grid-row: 1 / span 2;
+}
+
+.tl-focal__plate {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 24px 62px -24px rgba(0, 0, 0, 0.85);
+  background: rgba(16, 18, 26, 0.8);
+  padding: 0;
+  cursor: pointer;
+}
+
+.tl-focal__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s var(--ease-out);
+}
+
+.tl-focal__plate:hover .tl-focal__img {
+  transform: scale(1.035);
+}
+
+/* Curved Horizontal Spatial Event Rail */
+.tl-rail {
+  position: relative;
+  height: 224px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.tl-rail__arc-line {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  top: 145px;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(242, 195, 143, 0.25) 20%,
+    rgba(242, 195, 143, 0.62) 50%,
+    rgba(242, 195, 143, 0.25) 80%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+.tl-rail__stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.tl-rail__node {
+  position: absolute;
+  left: 50%;
+  top: 12px;
+  width: 174px;
+  margin-left: -87px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.36s var(--ease-out), opacity 0.32s var(--ease-out);
+  will-change: transform, opacity;
+}
+
+.tl-rail__thumb {
+  position: relative;
+  width: 164px;
+  height: 106px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: #171a22;
+  box-shadow: 0 18px 42px -18px rgba(0, 0, 0, 0.85);
+}
+
+.tl-rail__node.is-focused .tl-rail__thumb {
+  border-color: rgba(242, 195, 143, 0.78);
+  box-shadow: 0 24px 56px -18px rgba(0, 0, 0, 0.9), 0 0 22px rgba(242, 195, 143, 0.26);
+}
+
+.tl-rail__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tl-rail__img--placeholder {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.tl-rail__star {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #f6ce8e;
+  background: rgba(14, 16, 22, 0.78);
+}
+
+.tl-rail__stem {
+  width: 1px;
+  height: 22px;
+  background: linear-gradient(180deg, rgba(242, 195, 143, 0.6), rgba(242, 195, 143, 0.15));
+}
+
+.tl-rail__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.45);
+  margin-bottom: 6px;
+}
+
+.tl-rail__node.is-focused .tl-rail__dot {
+  width: 11px;
+  height: 11px;
+  background: #f2c38f;
+  box-shadow: 0 0 0 4px rgba(242, 195, 143, 0.24);
+}
+
+.tl-rail__date {
+  font-size: 0.7rem;
+  color: rgba(242, 195, 143, 0.84);
+  font-variant-numeric: tabular-nums;
+}
+
+.tl-rail__title {
+  margin-top: 2px;
+  max-width: 164px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: rgba(248, 249, 252, 0.92);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tl-rail__arrow {
+  position: absolute;
+  top: 62px;
+  z-index: 40;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: rgba(245, 245, 247, 0.9);
+}
+
+.tl-rail__arrow--prev {
+  left: 4px;
+}
+
+.tl-rail__arrow--next {
+  right: 4px;
+}
+
+.tl-rail__arrow:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+/* Global Temporal Density Minimap Dock */
+.tl-minimap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 9px 16px;
+  border-radius: var(--r-pill);
+  background: rgba(18, 21, 29, 0.66);
+}
+
+.tl-minimap__pos,
+.tl-minimap__hint {
+  font-size: 0.74rem;
+  color: var(--c-text-3);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tl-minimap__bars {
+  flex: 1;
+  min-width: 0;
+  height: 26px;
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+}
+
+.tl-minimap__bar {
+  flex: 1;
+  min-width: 3px;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  padding: 0;
+  cursor: pointer;
+}
+
+.tl-minimap__fill {
+  width: 100%;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.24);
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.tl-minimap__bar.is-milestone .tl-minimap__fill {
+  background: rgba(242, 195, 143, 0.56);
+}
+
+.tl-minimap__bar:hover .tl-minimap__fill,
+.tl-minimap__bar.is-active .tl-minimap__fill {
+  background: #f2c38f;
+  box-shadow: 0 0 10px rgba(242, 195, 143, 0.65);
+}
+
+/* Empty State */
+.tl-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 64px var(--page-x);
+  gap: 12px;
+}
+
+.tl-empty__icon {
+  color: rgba(242, 195, 143, 0.76);
+}
+
+.tl-empty__title {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: rgba(248, 249, 252, 0.94);
+}
+
+.tl-empty__desc {
+  font-size: 0.86rem;
+  color: var(--c-text-3);
+  max-width: 460px;
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   RESPONSIVE (TABLET & MOBILE 390x844)
+   ========================================================================== */
+
+@media (max-width: 1040px) {
+  .tl-life-overview__grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .tl-focal {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .tl-focal__plates {
+    height: 220px;
+  }
+}
+
+@media (max-width: 900px) {
+  .timeline {
+    padding-bottom: calc(98px + var(--safe-bottom));
+  }
+}
+
+@media (max-width: 640px) {
+  .tl-hud {
+    padding-bottom: 12px;
+  }
+
+  .tl-hud__controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .tl-zoom-bar {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .tl-zoom-tabs {
+    flex: 1;
+    justify-content: space-around;
+  }
+
+  .tl-zoom-tab {
+    padding: 0 10px;
+    font-size: 0.76rem;
+  }
+
+  .tl-life-constellation--pair,
+  .tl-life-constellation--quad,
+  .tl-life-constellation--gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .tl-life-months-strip {
+    gap: 3px;
+    padding: 10px 8px;
+  }
+
+  .tl-life-month-pip__label {
+    font-size: 0.56rem;
+  }
+
+  .tl-orbital__hint {
+    margin-bottom: 10px;
+  }
+
+  .tl-orbital__rail {
+    min-width: 880px;
+    height: 490px;
+  }
+
+  .tl-orbital__node,
+  .tl-orbital--sparse .tl-orbital__node {
+    width: 214px;
+  }
+
+  .tl-orbital__single-plate,
+  .tl-orbital--sparse .tl-orbital__single-plate,
+  .tl-orbital__fan,
+  .tl-orbital--sparse .tl-orbital__fan,
+  .tl-orbital__cluster-card {
+    height: 132px;
+  }
+
+  /* Touch-friendly horizontal swipe rail for expanded multi-event months on mobile */
+  .tl-month-expand {
+    padding: 14px;
+  }
+
+  .tl-month-expand__grid {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    gap: 12px;
+    padding-bottom: 6px;
+  }
+
+  .tl-expand-card {
+    flex: 0 0 76vw;
+    max-width: 290px;
+    scroll-snap-align: start;
+  }
+
+  .tl-year-pillar {
+    width: 224px;
+  }
+
+  .tl-year-pillar__stack {
+    width: 198px;
+    height: 136px;
+  }
+
+  .tl-rail {
+    height: 204px;
+  }
+
+  .tl-rail__arc-line {
+    top: 131px;
+  }
+
+  .tl-rail__node {
+    width: 146px;
+    margin-left: -73px;
+  }
+
+  .tl-rail__thumb {
+    width: 138px;
+    height: 92px;
+  }
+
+  .tl-minimap__hint {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-stage--zoom-in,
+  .tl-stage--zoom-out,
+  .tl-month-expand {
+    animation: none !important;
+  }
+
+  .tl-rail__node,
+  .tl-constellation-card,
+  .tl-constellation-card__img,
+  .tl-expand-card,
+  .tl-expand-card__img,
+  .tl-year-pillar__plate,
+  .tl-focal__img {
+    transition: none !important;
+  }
+}
+
+/* Phase 08.5.3 Cross-module interactive place link */
+.tl-focal__place-link {
+  padding: 2px 9px;
+  border-radius: var(--r-pill);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(245, 246, 252, 0.9);
+  transition: background-color var(--t-hover), border-color var(--t-hover), color var(--t-hover);
+}
+
+.tl-focal__place-link:hover {
+  color: #fff;
+  background: rgba(242, 195, 143, 0.16);
+  border-color: rgba(242, 195, 143, 0.4);
+}
+
+@media (pointer: coarse) {
+  .tl-zoom-step,
+  .tl-circle-btn {
+    width: 44px;
+    height: 44px;
+  }
+
+  .tl-zoom-tab {
+    min-height: 44px;
+    height: 44px;
+    min-width: 44px;
+  }
+
+  .tl-aux-btn {
+    min-height: 44px;
+    height: 44px;
+    min-width: 44px;
+  }
+
+  .tl-back-pill {
+    min-height: 44px;
+    padding: 0 12px;
+  }
+
+  .tl-chip {
+    min-height: 44px;
+    height: 44px;
+    min-width: 44px;
+  }
+
+  .tl-popover__close {
+    width: 44px;
+    height: 44px;
+  }
+
+  .tl-focal__place-link {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0 12px;
+  }
+}

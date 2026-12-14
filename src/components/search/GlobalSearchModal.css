@@ -1,0 +1,319 @@
+.gsearch-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(56px, 10vh, 112px) 16px 24px;
+  background: rgba(8, 10, 14, 0.64);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  animation: gsearch-fade 0.2s var(--ease-out) both;
+}
+
+@keyframes gsearch-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.gsearch {
+  width: min(640px, 100%);
+  max-height: min(74vh, 620px);
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 28px 80px -18px rgba(0, 0, 0, 0.85);
+  animation: gsearch-rise 0.24s var(--ease-out) both;
+}
+
+html[data-ambient-glass-tint='true'] .gsearch {
+  border-color: color-mix(
+    in srgb,
+    rgb(var(--amb-highlight, 210 176 142)) 24%,
+    rgba(255, 255, 255, 0.16)
+  );
+}
+
+@keyframes gsearch-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -10px, 0) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.gsearch__input-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--c-line);
+}
+
+.gsearch__input-icon {
+  flex: none;
+  color: var(--c-text-3);
+}
+
+.gsearch__input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--c-text);
+  font-size: 0.96rem;
+  letter-spacing: 0.01em;
+}
+
+.gsearch__input::placeholder {
+  color: var(--c-text-3);
+}
+
+.gsearch__input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+
+.gsearch__clear {
+  width: 26px;
+  height: 26px;
+  color: var(--c-text-2);
+}
+
+.gsearch__clear:hover {
+  background: rgba(255, 255, 255, 0.09);
+  color: var(--c-text);
+}
+
+.gsearch__esc-btn {
+  flex: none;
+  padding: 4px 8px;
+  border-radius: 7px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--c-text-2);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid var(--c-line);
+  transition: background-color var(--t-hover), color var(--t-hover);
+}
+
+.gsearch__esc-btn:hover {
+  background: rgba(255, 255, 255, 0.13);
+  color: var(--c-text);
+}
+
+.gsearch__body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 10px 10px 12px;
+}
+
+.gsearch__section + .gsearch__section {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.gsearch__section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 10px 6px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--c-text-3);
+}
+
+.gsearch__hint {
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.gsearch__count {
+  font-variant-numeric: tabular-nums;
+  color: var(--c-text-3);
+}
+
+.gsearch__item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 10px;
+  border-radius: 12px;
+  text-align: left;
+  color: var(--c-text);
+  background: transparent;
+  border: 1px solid transparent;
+  transition: background-color 0.16s var(--ease-out), border-color 0.16s var(--ease-out);
+}
+
+.gsearch__item.is-active,
+.gsearch__item:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.gsearch__icon-box {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--c-text-2);
+  overflow: hidden;
+}
+
+.gsearch__icon-box.has-thumb {
+  padding: 0;
+}
+
+.gsearch__thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gsearch__text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.gsearch__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--c-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gsearch__milestone {
+  flex: none;
+  color: var(--c-accent);
+  fill: rgba(242, 195, 143, 0.35);
+}
+
+.gsearch__sub {
+  font-size: 0.77rem;
+  color: var(--c-text-2);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gsearch__meta {
+  font-size: 0.73rem;
+  color: var(--c-text-3);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gsearch__arrow {
+  flex: none;
+  color: var(--c-text-3);
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity 0.16s var(--ease-out), transform 0.16s var(--ease-out);
+}
+
+.gsearch__item.is-active .gsearch__arrow,
+.gsearch__item:hover .gsearch__arrow {
+  opacity: 0.9;
+  transform: translateX(0);
+}
+
+.gsearch__state {
+  padding: 36px 20px;
+  text-align: center;
+  color: var(--c-text-2);
+  font-size: 0.88rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.gsearch__state-sub {
+  font-size: 0.78rem;
+  color: var(--c-text-3);
+}
+
+.gsearch__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  border-top: 1px solid var(--c-line);
+  background: rgba(10, 12, 17, 0.36);
+  font-size: 0.73rem;
+  color: var(--c-text-3);
+}
+
+.gsearch__keys {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.gsearch__keys kbd {
+  font-family: inherit;
+  font-size: 0.69rem;
+  padding: 1px 5px;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--c-text-2);
+}
+
+@media (max-width: 640px) {
+  .gsearch-backdrop {
+    padding: calc(16px + var(--safe-top)) 10px 16px;
+  }
+
+  .gsearch {
+    max-height: 82vh;
+  }
+
+  .gsearch__hint,
+  .gsearch__keys {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gsearch-backdrop,
+  .gsearch {
+    animation: none;
+  }
+}

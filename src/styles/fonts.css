@@ -1,0 +1,3 @@
+/* Auto-generated compatibility entry; main.tsx loads fonts-core.css (blocking) + fonts-extended.css (async) */
+@import './fonts-core.css';
+@import './fonts-extended.css';

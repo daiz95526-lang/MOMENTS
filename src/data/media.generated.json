@@ -1,0 +1,2785 @@
+{
+ "media": {
+  "daily-01": {
+   "id": "daily-01",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/daily-01/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/daily-01/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/daily-01/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/daily-01/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/daily-01/original.jpg"
+    }
+   ],
+   "thumb": "/media/daily-01/480.webp",
+   "ambientSrc": "/media/daily-01/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABwBACdASoUAA0APtFUo0uoJKMhsAgBABoJQBOmUGMAaQSyYBUvZ1EYWkUpAAD+7sNfT6CIOiiDrFG7RaY16d1gqf+wqjkKn5rWRgU5iVSrzlyIBMbgbs/0PTZQdjy5PSCAfNYh16ExWoGIBZhA4NzT4Yp57jNRacYCLx/Dwammg8Tdet9yz6dGaE/znnwhSZbn3R+Zw8xubqAA",
+   "ambient": [
+    30,
+    29,
+    24
+   ],
+   "glow": [
+    218,
+    176,
+    129
+   ],
+   "topLuma": 0.075,
+   "credit": {
+    "author": "Abdulrohmatt",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cup_of_coffee_with_latte_art_2016.jpg",
+    "title": "Cup of coffee with latte art 2016.jpg"
+   }
+  },
+  "daily-02": {
+   "id": "daily-02",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/daily-02/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/daily-02/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/daily-02/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/daily-02/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/daily-02/original.jpg"
+    }
+   ],
+   "thumb": "/media/daily-02/480.webp",
+   "ambientSrc": "/media/daily-02/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoUAA0APtFUo0uoJKMhsAgBABoJZwDImB4kIH23DjyepTs/gAD+aPb4U6TMIeApjPsWgmtPS0VqMKRXmeLlg89qZU/QUjLaqaJXibMuGTI+nAyP8A/hyMAJGeP4ZJzMsDeh4ZEAAAA=",
+   "ambient": [
+    51,
+    51,
+    51
+   ],
+   "glow": [
+    166,
+    174,
+    181
+   ],
+   "topLuma": 0.669,
+   "credit": {
+    "author": "Uoaei1",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moni_Preveli_Cat_01.JPG",
+    "title": "Moni Preveli Cat 01.JPG"
+   }
+  },
+  "daily-03": {
+   "id": "daily-03",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/daily-03/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/daily-03/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/daily-03/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/daily-03/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/daily-03/original.jpg"
+    }
+   ],
+   "thumb": "/media/daily-03/480.webp",
+   "ambientSrc": "/media/daily-03/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAQBACdASoUAA0APtFUo0uoJKMhsAgBABoJYwDCgYvg7YZwIvFODVM78AD+z39m7acbjPVfE4u0zYYs82kMFTUf5dSbuie8K9sNQldC3Qf586HiwlF51dJYF27uC790z7lqnZQt5fght4t25eJRXXGr/UfqAOI1ezr/FpzGph+z3/uj52HvKq7GLbi+RJBNuyzx+kjoTU5Y3QWuleuUuAAA",
+   "ambient": [
+    51,
+    51,
+    51
+   ],
+   "glow": [
+    159,
+    169,
+    188
+   ],
+   "topLuma": 0.249,
+   "credit": {
+    "author": "Petro Stelte",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black-White-Cat-Sitia-Crete-2.jpg",
+    "title": "Black-White-Cat-Sitia-Crete-2.jpg"
+   }
+  },
+  "daily-04": {
+   "id": "daily-04",
+   "width": 3840,
+   "height": 2645,
+   "variants": [
+    {
+     "w": 480,
+     "h": 331,
+     "src": "/media/daily-04/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 661,
+     "src": "/media/daily-04/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1102,
+     "src": "/media/daily-04/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1763,
+     "src": "/media/daily-04/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2645,
+     "src": "/media/daily-04/original.jpg"
+    }
+   ],
+   "thumb": "/media/daily-04/480.webp",
+   "ambientSrc": "/media/daily-04/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABQBACdASoUAA4APtFUo0uoJKMhsAgBABoJZQC7ACIhLYvqyK5wzjUCmF6AAP6ZciF6iG9E2UL1V+k8weRTJfl2kQyMcfDtaxYnESc4Waiw6VXKYqbLrhhemLCQjv90dE7y87wmuGCfIg0nX3352KFmcyx820n0092jiZ+5HXsPeJKAAAA=",
+   "ambient": [
+    51,
+    50,
+    52
+   ],
+   "glow": [
+    141,
+    160,
+    206
+   ],
+   "topLuma": 0.672,
+   "credit": {
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kali_July_2026-5_filtered.jpg",
+    "title": "Kali July 2026-5 filtered.jpg"
+   }
+  },
+  "daily-05": {
+   "id": "daily-05",
+   "width": 3840,
+   "height": 2880,
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "src": "/media/daily-05/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "src": "/media/daily-05/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1200,
+     "src": "/media/daily-05/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1920,
+     "src": "/media/daily-05/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2880,
+     "src": "/media/daily-05/original.jpg"
+    }
+   ],
+   "thumb": "/media/daily-05/480.webp",
+   "ambientSrc": "/media/daily-05/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBACdASoUAA8APtFUo0uoJKMhsAgBABoJZgCdMoADQAktFRp5kj5kczgA/rYfKwWdIc4Jl3RXdXMXN9JyPLPvMcmdOPxzdBP98XCBw1aOLOuebJ+dlytWAJPN70Scu5Ke3x5SjWCNKZEeBUBfJ7uxqKA00Vkx2en8a79lk3FIEtLFvW4+aNvP7R+Kxwm6kInVsoNceBFOAAAA",
+   "ambient": [
+    57,
+    48,
+    39
+   ],
+   "glow": [
+    206,
+    184,
+    141
+   ],
+   "topLuma": 0.627,
+   "credit": {
+    "author": "Nick-D",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_New_Edition_Bookshop_September_2025.jpg",
+    "title": "Interior of New Edition Bookshop September 2025.jpg"
+   }
+  },
+  "daily-06": {
+   "id": "daily-06",
+   "width": 3834,
+   "height": 2554,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/daily-06/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 639,
+     "src": "/media/daily-06/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1066,
+     "src": "/media/daily-06/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1705,
+     "src": "/media/daily-06/2560.webp"
+    },
+    {
+     "w": 3834,
+     "h": 2554,
+     "src": "/media/daily-06/original.jpg"
+    }
+   ],
+   "thumb": "/media/daily-06/480.webp",
+   "ambientSrc": "/media/daily-06/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAwCdASoUAA0APtFWpEuoJKOhsAgBABoJZQAAW9QCty/faHBAAP7DUAeAkxzRHKQT2kLqZJjKk/oIbvL/bqXXxve5vG7RnPY47yp18nkKgGTDGz8rxM5F8wwFAAAA",
+   "ambient": [
+    50,
+    48,
+    47
+   ],
+   "glow": [
+    195,
+    152,
+    155
+   ],
+   "topLuma": 0.714,
+   "credit": {
+    "author": "mattbuck (category)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thirsk_MMB_01_A170_Sutton_Road.jpg",
+    "title": "Thirsk MMB 01 A170 Sutton Road.jpg"
+   }
+  },
+  "daily-07": {
+   "id": "daily-07",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/daily-07/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/daily-07/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/daily-07/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/daily-07/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/daily-07/original.jpg"
+    }
+   ],
+   "thumb": "/media/daily-07/480.webp",
+   "ambientSrc": "/media/daily-07/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoUAA0APtFUo0uoJKMhsAgBABoJYwCdMoADKGNLM3VmgpqA94AA/s1XNtCsk/jquMcIFmDeFJL89y6WxLP1AonKAxQNWhbXaANUd94SHLSIE9tCQZeaLIx0VZkQpfuo7fjTzBQIbJo5x0KPEJpryLYrWZfRqCpx3FklDPzQAAA=",
+   "ambient": [
+    48,
+    42,
+    39
+   ],
+   "glow": [
+    186,
+    178,
+    161
+   ],
+   "topLuma": 0.355,
+   "credit": {
+    "author": "Acabashi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bacon_butty_and_mug_of_tea_at_Copsale_Hall,_Nuthurst,_West_Sussex,_England.jpg",
+    "title": "Bacon butty and mug of tea at Copsale Hall, Nuthurst, West Sussex, England.jpg"
+   }
+  },
+  "daily-08": {
+   "id": "daily-08",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/daily-08/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/daily-08/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/daily-08/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/daily-08/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/daily-08/original.jpg"
+    }
+   ],
+   "thumb": "/media/daily-08/480.webp",
+   "ambientSrc": "/media/daily-08/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABQBACdASoUAA0APtFWo0uoJKMhsAgBABoJYgCdMoR10sBxf4Dx8JAB0lRgAN4xo5A2FhtbmCsP9oCUrqAJ11LXRPjozvWu4X7/lm3GXHRWcbG4X35nmZxr8tTjvCDHsig/uaqrn5H1OfjeAGig3jXPyq/PD5voviE9FuFvx9tAAA==",
+   "ambient": [
+    40,
+    46,
+    51
+   ],
+   "glow": [
+    162,
+    177,
+    184
+   ],
+   "topLuma": 0.5,
+   "credit": {
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Aasee,_Restaurants_--_2019_--_3464-8.jpg",
+    "title": "Münster, Aasee, Restaurants -- 2019 -- 3464-8.jpg"
+   }
+  },
+  "flight-01": {
+   "id": "flight-01",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/flight-01/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/flight-01/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/flight-01/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/flight-01/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/flight-01/original.jpg"
+    }
+   ],
+   "thumb": "/media/flight-01/480.webp",
+   "ambientSrc": "/media/flight-01/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoUAA0APtFWpEuoJKOhsAgBABoJYgCdH8ADAz8UG5clcteAAP6sV9E91bo0FH/RkqV5AOHkICyVrH2MvJt8zCEKQeqCMiwqN/YWe3CQN06Ms4dPEbvIfIkmkfzlzQY8UHsQAAAA",
+   "ambient": [
+    48,
+    41,
+    38
+   ],
+   "glow": [
+    217,
+    184,
+    129
+   ],
+   "topLuma": 0.415,
+   "credit": {
+    "author": "Jacky Lo hclojacky",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_on_plane_(Unsplash).jpg",
+    "title": "Sunset on plane (Unsplash).jpg"
+   }
+  },
+  "flight-02": {
+   "id": "flight-02",
+   "width": 3840,
+   "height": 2557,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/flight-02/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 639,
+     "src": "/media/flight-02/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1065,
+     "src": "/media/flight-02/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1705,
+     "src": "/media/flight-02/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2557,
+     "src": "/media/flight-02/original.jpg"
+    }
+   ],
+   "thumb": "/media/flight-02/480.webp",
+   "ambientSrc": "/media/flight-02/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQBACdASoUAA0APtFWo0uoJKMhsAgBABoJaACdMoR3ACn0iRm6OfpNj24AAP7gCHXOtYRA4tQbzsQK0cTThGcalv7blSCKZj6P92X+gEoPjBfhq0SiPtfD0+egeEkFjZw+JhNifT3zCOAA",
+   "ambient": [
+    68,
+    45,
+    34
+   ],
+   "glow": [
+    218,
+    184,
+    129
+   ],
+   "topLuma": 0.528,
+   "credit": {
+    "author": "Paul-Vincent Roll paviro",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_from_a_plane_(Unsplash).jpg",
+    "title": "Sunset from a plane (Unsplash).jpg"
+   }
+  },
+  "flight-03": {
+   "id": "flight-03",
+   "width": 3840,
+   "height": 2160,
+   "variants": [
+    {
+     "w": 480,
+     "h": 270,
+     "src": "/media/flight-03/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 540,
+     "src": "/media/flight-03/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 900,
+     "src": "/media/flight-03/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1440,
+     "src": "/media/flight-03/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2160,
+     "src": "/media/flight-03/original.jpg"
+    }
+   ],
+   "thumb": "/media/flight-03/480.webp",
+   "ambientSrc": "/media/flight-03/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAwCdASoUAAsAPtFUo0uoJKMhsAgBABoJZQCdMoADT5Q6clUh8soQAP7F3UFBkT5hyMht9N1eL/Ad/85p5TzM3mzs9QGPUGWkPQWPg6dQaOodE6YAAA==",
+   "ambient": [
+    47,
+    50,
+    55
+   ],
+   "glow": [
+    170,
+    174,
+    176
+   ],
+   "topLuma": 0.795,
+   "credit": {
+    "author": "Արման Բարսեղյան",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_the_airplane_window.jpg",
+    "title": "View from the airplane window.jpg"
+   }
+  },
+  "flight-04": {
+   "id": "flight-04",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/flight-04/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/flight-04/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/flight-04/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/flight-04/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/flight-04/original.jpg"
+    }
+   ],
+   "thumb": "/media/flight-04/480.webp",
+   "ambientSrc": "/media/flight-04/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAwCdASoUAA0APtFWpEuoJKOhsAgBABoJZQC7ACB0lOwwT3MBcX0AAP7Je4P8aPuk+WM5QmXS44yD1G1dLWX6DaEptBm+A5w1dfJj+O+CrvFk1QEwTKAA",
+   "ambient": [
+    49,
+    48,
+    46
+   ],
+   "glow": [
+    207,
+    181,
+    140
+   ],
+   "topLuma": 0.736,
+   "credit": {
+    "author": "PierreSelim",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embraer_190_-_Wing_and_winglet_at_sunset.jpg",
+    "title": "Embraer 190 - Wing and winglet at sunset.jpg"
+   }
+  },
+  "flight-05": {
+   "id": "flight-05",
+   "width": 2268,
+   "height": 4032,
+   "variants": [
+    {
+     "w": 480,
+     "h": 853,
+     "src": "/media/flight-05/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 1707,
+     "src": "/media/flight-05/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 2844,
+     "src": "/media/flight-05/1600.webp"
+    },
+    {
+     "w": 2268,
+     "h": 4032,
+     "src": "/media/flight-05/original.jpg"
+    }
+   ],
+   "thumb": "/media/flight-05/480.webp",
+   "ambientSrc": "/media/flight-05/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAACwBQCdASoUACQAPtFiqU8oJaOiKrgIAQAaCWMAsOwgyvCE8edwAagQLvogNHSMoEUWjinffNAA/hOIvlLRKaZ+KWWLeItFWw4v4iiZDDcB16eL/ZuyxsYj1oI+bzcQBMjZfnFCYBfjNtGMZfRuqKE7Huiwz8QMGEWVeE9i17/zXTF3k82KfCVoCp4y/6dNwxgINWW/KCNZx0bJMm/KdAVNzUQH8eIwpVNu6TZteLlPIEUNrTKwcmGqtl+AAA==",
+   "ambient": [
+    50,
+    51,
+    52
+   ],
+   "glow": [
+    193,
+    179,
+    154
+   ],
+   "topLuma": 0.523,
+   "credit": {
+    "author": "JaneDubrov",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clouds_from_Airplane_window.jpg",
+    "title": "Clouds from Airplane window.jpg"
+   }
+  },
+  "flight-06": {
+   "id": "flight-06",
+   "width": 2750,
+   "height": 1633,
+   "variants": [
+    {
+     "w": 480,
+     "h": 285,
+     "src": "/media/flight-06/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 570,
+     "src": "/media/flight-06/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 950,
+     "src": "/media/flight-06/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1520,
+     "src": "/media/flight-06/2560.webp"
+    },
+    {
+     "w": 2750,
+     "h": 1633,
+     "src": "/media/flight-06/original.jpg"
+    }
+   ],
+   "thumb": "/media/flight-06/480.webp",
+   "ambientSrc": "/media/flight-06/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABQBACdASoUAAwAPtFUo0uoJKMhsAgBABoJagCdL11s/wHkJo1zy4wpgJ44AP7YwFASU59a60xzTZVy58c3ZTXSWfegVbDVYTxrRr7ic98HLXjnbC96Sgr/scSntcwjC4eK0qfc0yiuh86fXHHAAA==",
+   "ambient": [
+    23,
+    31,
+    49
+   ],
+   "glow": [
+    134,
+    148,
+    161
+   ],
+   "topLuma": 0.26,
+   "credit": {
+    "author": "Joe Ravi (Shutterstock iStock Dreamstime)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washington_Dulles_International_Airport_at_Dusk.jpg",
+    "title": "Washington Dulles International Airport at Dusk.jpg"
+   }
+  },
+  "flight-07": {
+   "id": "flight-07",
+   "width": 3840,
+   "height": 2880,
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "src": "/media/flight-07/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "src": "/media/flight-07/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1200,
+     "src": "/media/flight-07/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1920,
+     "src": "/media/flight-07/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2880,
+     "src": "/media/flight-07/original.jpg"
+    }
+   ],
+   "thumb": "/media/flight-07/480.webp",
+   "ambientSrc": "/media/flight-07/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABQBACdASoUAA8APtFUo0uoJKMhsAgBABoJYwCdMoM20EtcvI5R43Wov3XiAP6pTWPsmanmufIs+nBijiG/9tPIzHX9in/mvTqLi7S1IRi+Vmi//7Hb6N7adUa2fvqVNEm8KID0npFBoIvHpkHMFL7HaPp+DVRuq4ObdesQsUAN8AAA",
+   "ambient": [
+    47,
+    43,
+    41
+   ],
+   "glow": [
+    190,
+    170,
+    156
+   ],
+   "topLuma": 0.482,
+   "credit": {
+    "author": "Grendelkhan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suvarnabhumi_Airport_Terminal_E_interior_at_dusk.jpg",
+    "title": "Suvarnabhumi Airport Terminal E interior at dusk.jpg"
+   }
+  },
+  "flight-08": {
+   "id": "flight-08",
+   "width": 3840,
+   "height": 970,
+   "variants": [
+    {
+     "w": 480,
+     "h": 121,
+     "src": "/media/flight-08/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 242,
+     "src": "/media/flight-08/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 404,
+     "src": "/media/flight-08/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 647,
+     "src": "/media/flight-08/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 970,
+     "src": "/media/flight-08/original.jpg"
+    }
+   ],
+   "thumb": "/media/flight-08/480.webp",
+   "ambientSrc": "/media/flight-08/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoUAAUAAsBMJYwCdAEO94pnmf/8AP7vqMSS8dEPe4/SG9U/n4ge6QlgYO3cR1b+z+4HcnuoH6nT/OA9CP7St6AA",
+   "ambient": [
+    36,
+    34,
+    39
+   ],
+   "glow": [
+    218,
+    165,
+    129
+   ],
+   "topLuma": 0.281,
+   "credit": {
+    "author": "Tomas Forgac",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_above_Chiang_Mai.jpg",
+    "title": "Sunrise above Chiang Mai.jpg"
+   }
+  },
+  "guangzhou-01": {
+   "id": "guangzhou-01",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/guangzhou-01/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/guangzhou-01/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/guangzhou-01/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/guangzhou-01/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/guangzhou-01/original.jpg"
+    }
+   ],
+   "thumb": "/media/guangzhou-01/480.webp",
+   "ambientSrc": "/media/guangzhou-01/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoUAA0APtFWpEuoJKOhsAgBABoJQAALeX9ARViNaqUA6AAA/vKhfwc6XSGy/XnKrYVmbkdggd3L/j9vjS3W55hKy11wHC1Uzuz3PsyVItEc2HX+yD1Ik/ic5Dmm4fiozHL35zab7e1CQYAA",
+   "ambient": [
+    22,
+    27,
+    29
+   ],
+   "glow": [
+    116,
+    127,
+    128
+   ],
+   "topLuma": 0.118,
+   "credit": {
+    "author": "Dairui Chen tallnut",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou_at_night_-_2017.jpg",
+    "title": "Guangzhou at night - 2017.jpg"
+   }
+  },
+  "guangzhou-02": {
+   "id": "guangzhou-02",
+   "width": 3840,
+   "height": 3865,
+   "variants": [
+    {
+     "w": 480,
+     "h": 483,
+     "src": "/media/guangzhou-02/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 966,
+     "src": "/media/guangzhou-02/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1610,
+     "src": "/media/guangzhou-02/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 2577,
+     "src": "/media/guangzhou-02/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 3865,
+     "src": "/media/guangzhou-02/original.jpg"
+    }
+   ],
+   "thumb": "/media/guangzhou-02/480.webp",
+   "ambientSrc": "/media/guangzhou-02/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBQCdASoUABQAPtFcpEyoJSOiMBgIAQAaCWUAtOgQ74kW/1C205BJaEcnTEMdrpgAAP70I4PA42+xGJOqb1lgHx8NvLSB0zyFahvMcfx5QGrJ9gx9QdH9HCq7+JxsOFnSYx7s88ley0+Ql202GK7a6CxQHiYOAAA=",
+   "ambient": [
+    22,
+    25,
+    29
+   ],
+   "glow": [
+    133,
+    132,
+    142
+   ],
+   "topLuma": 0.119,
+   "credit": {
+    "author": "Daniel Lu (User:dllu)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canton_Tower_at_night_Guangzhou_2024_dllu.jpg",
+    "title": "Canton Tower at night Guangzhou 2024 dllu.jpg"
+   }
+  },
+  "guangzhou-03": {
+   "id": "guangzhou-03",
+   "width": 3840,
+   "height": 1540,
+   "variants": [
+    {
+     "w": 480,
+     "h": 192,
+     "src": "/media/guangzhou-03/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 385,
+     "src": "/media/guangzhou-03/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 642,
+     "src": "/media/guangzhou-03/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1027,
+     "src": "/media/guangzhou-03/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 1540,
+     "src": "/media/guangzhou-03/original.jpg"
+    }
+   ],
+   "thumb": "/media/guangzhou-03/480.webp",
+   "ambientSrc": "/media/guangzhou-03/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQBACdASoUAAgAPtFUo0uoJKMhsAgBABoJYwC7ACIKHQta2isqLCZcAAD+8YB3FLnyN2gZwLtk3iWzohy0J46H/ueqQT9g/xQClqzcRqq50OspugAAAA==",
+   "ambient": [
+    26,
+    23,
+    28
+   ],
+   "glow": [
+    116,
+    113,
+    117
+   ],
+   "topLuma": 0.133,
+   "credit": {
+    "author": "User:Pulsarwind",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guangzhou-Huadu_Plain_and_Mount_Baiyun_Aerial_View_from_Tianhe.jpg",
+    "title": "Guangzhou-Huadu Plain and Mount Baiyun Aerial View from Tianhe.jpg"
+   }
+  },
+  "guangzhou-04": {
+   "id": "guangzhou-04",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/guangzhou-04/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/guangzhou-04/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/guangzhou-04/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/guangzhou-04/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/guangzhou-04/original.jpg"
+    }
+   ],
+   "thumb": "/media/guangzhou-04/480.webp",
+   "ambientSrc": "/media/guangzhou-04/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACwAwCdASoUAA0APtFWo0uoJKMhsAgBABoJaACdH8ACGwxw8exOBADd9KCHOnUzunRfTc8ACHEz/jcN632/+Tes/L/B8oXssvue966EiB9gEK/CX3n+wrY/PPj0PS+WacPqjB8UwAA=",
+   "ambient": [
+    43,
+    53,
+    58
+   ],
+   "glow": [
+    54,
+    134,
+    187
+   ],
+   "topLuma": 0.551,
+   "credit": {
+    "author": "Tim Wu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jinshazhou_Pearl_River_Bridge,_Guangzhou_20220710-B.jpg",
+    "title": "Jinshazhou Pearl River Bridge, Guangzhou 20220710-B.jpg"
+   }
+  },
+  "guangzhou-05": {
+   "id": "guangzhou-05",
+   "width": 3840,
+   "height": 1262,
+   "variants": [
+    {
+     "w": 480,
+     "h": 158,
+     "src": "/media/guangzhou-05/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 316,
+     "src": "/media/guangzhou-05/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 526,
+     "src": "/media/guangzhou-05/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 841,
+     "src": "/media/guangzhou-05/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 1262,
+     "src": "/media/guangzhou-05/original.jpg"
+    }
+   ],
+   "thumb": "/media/guangzhou-05/480.webp",
+   "ambientSrc": "/media/guangzhou-05/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQBACdASoUAAcAPtFUpEuoJKOhsAgBABoJYwCxC8ADMBq5gimwR/MwAAD9wgT24XoAR6ZjDeEK2qHquwwERGWOWZR5sAZc/qKu4Ijh5bh+RCk5RmMtnEcI+9l9tnxvsXZqgAAA",
+   "ambient": [
+    47,
+    52,
+    55
+   ],
+   "glow": [
+    136,
+    178,
+    211
+   ],
+   "topLuma": 0.679,
+   "credit": {
+    "author": "Fredlyfish4",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sun_Yat-sen_Memorial_Hall_view.JPG",
+    "title": "Sun Yat-sen Memorial Hall view.JPG"
+   }
+  },
+  "guangzhou-06": {
+   "id": "guangzhou-06",
+   "width": 1681,
+   "height": 2048,
+   "variants": [
+    {
+     "w": 480,
+     "h": 585,
+     "src": "/media/guangzhou-06/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 1170,
+     "src": "/media/guangzhou-06/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1949,
+     "src": "/media/guangzhou-06/1600.webp"
+    },
+    {
+     "w": 1681,
+     "h": 2048,
+     "src": "/media/guangzhou-06/original.jpg"
+    }
+   ],
+   "thumb": "/media/guangzhou-06/480.webp",
+   "ambientSrc": "/media/guangzhou-06/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADQBACdASoUABgAPtFep0+oJKMiKAgBABoJZwDOPagAyBKPwPPwkI+6FLSmaKgDZAD+71wxLQ8TAfFaBdqRyci2IUVs/QkNGFzKw5UKdJUr8d6zzXnI/fQAD9CSVk9NcHswx9lKuELSI85ga70TdL1l2H5JDJYtJMLL+MaMUIJP9W0rGoYjCBiUd4Sn5HzpaV2Xk2H2BGmr7kuaLWAH0AED4AA=",
+   "ambient": [
+    24,
+    25,
+    27
+   ],
+   "glow": [
+    132,
+    127,
+    117
+   ],
+   "topLuma": 0.194,
+   "credit": {
+    "author": "Kehan Chen",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Office_Building_(239626041).jpeg",
+    "title": "An Office Building (239626041).jpeg"
+   }
+  },
+  "hangzhou-01": {
+   "id": "hangzhou-01",
+   "width": 2892,
+   "height": 1922,
+   "variants": [
+    {
+     "w": 480,
+     "h": 319,
+     "src": "/media/hangzhou-01/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 638,
+     "src": "/media/hangzhou-01/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1063,
+     "src": "/media/hangzhou-01/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1701,
+     "src": "/media/hangzhou-01/2560.webp"
+    },
+    {
+     "w": 2892,
+     "h": 1922,
+     "src": "/media/hangzhou-01/original.jpg"
+    }
+   ],
+   "thumb": "/media/hangzhou-01/480.webp",
+   "ambientSrc": "/media/hangzhou-01/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoUAA0APtFUpEuoJKOhsAgBABoJZQAAW+gTo5IOoTK6NRQAAP7XOYygo+ClxyP7wM6kKFThiLCVco4PgWqURfsi/z1susZwTJB971IJlSvT/giTNBQkjt8vGeAwMD0/SPgvDjjusx4WuxqDl6kz8AAA",
+   "ambient": [
+    54,
+    52,
+    48
+   ],
+   "glow": [
+    193,
+    193,
+    154
+   ],
+   "topLuma": 0.923,
+   "credit": {
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20090524_Hangzhou_West_Lake_7531.jpg",
+    "title": "20090524 Hangzhou West Lake 7531.jpg"
+   }
+  },
+  "hangzhou-02": {
+   "id": "hangzhou-02",
+   "width": 3840,
+   "height": 2544,
+   "variants": [
+    {
+     "w": 480,
+     "h": 318,
+     "src": "/media/hangzhou-02/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 636,
+     "src": "/media/hangzhou-02/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1060,
+     "src": "/media/hangzhou-02/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1696,
+     "src": "/media/hangzhou-02/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2544,
+     "src": "/media/hangzhou-02/original.jpg"
+    }
+   ],
+   "thumb": "/media/hangzhou-02/480.webp",
+   "ambientSrc": "/media/hangzhou-02/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAwCdASoUAA0APtFUo0uoJKMhsAgBABoJZQC7ACHiH3ocV466r0MAAP6u+//fKpBZLDCzqQOlQpgica6nwjV+hPOMwo9TQUjho6gAAAA=",
+   "ambient": [
+    49,
+    53,
+    52
+   ],
+   "glow": [
+    160,
+    172,
+    186
+   ],
+   "topLuma": 0.722,
+   "credit": {
+    "author": "DXR",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_Lake_Pavilion_and_Water_Lilies,_Hangzhou_120529_1.jpg",
+    "title": "West Lake Pavilion and Water Lilies, Hangzhou 120529 1.jpg"
+   }
+  },
+  "hangzhou-03": {
+   "id": "hangzhou-03",
+   "width": 2272,
+   "height": 1704,
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "src": "/media/hangzhou-03/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "src": "/media/hangzhou-03/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1200,
+     "src": "/media/hangzhou-03/1600.webp"
+    },
+    {
+     "w": 2272,
+     "h": 1704,
+     "src": "/media/hangzhou-03/original.jpg"
+    }
+   ],
+   "thumb": "/media/hangzhou-03/480.webp",
+   "ambientSrc": "/media/hangzhou-03/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQBACdASoUAA8APtFUo0uoJKMhsAgBABoJQBOgBDeDt9ulg3IijhhCvZ04AP7vv5NXJBmRNq097lflLh34f5o2/rZz8pXyKo+nlhBEOpe77mPkpPgUE+ArPy5+pPVLG+lRsoexxMZjAEFZJAA=",
+   "ambient": [
+    46,
+    54,
+    56
+   ],
+   "glow": [
+    133,
+    187,
+    213
+   ],
+   "topLuma": 0.905,
+   "credit": {
+    "author": "lienyuan lee",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_%E9%9B%B7%E5%B3%B0%E5%A1%94_-_panoramio.jpg",
+    "title": "Leifeng Pagoda 雷峰塔 - panoramio.jpg"
+   }
+  },
+  "hangzhou-04": {
+   "id": "hangzhou-04",
+   "width": 3840,
+   "height": 2880,
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "src": "/media/hangzhou-04/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "src": "/media/hangzhou-04/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1200,
+     "src": "/media/hangzhou-04/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1920,
+     "src": "/media/hangzhou-04/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2880,
+     "src": "/media/hangzhou-04/original.jpg"
+    }
+   ],
+   "thumb": "/media/hangzhou-04/480.webp",
+   "ambientSrc": "/media/hangzhou-04/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASoUAA8APtFUo0uoJKMhsAgBABoJZQC7AB6FrAjC5CAMs95mAAD+4XBV87fd77Urn7KNqQzz6OLEhdwqjbFyjEYOOZ0/WBFtAQ6Qdj6xDlBwzRr8V7ZJRjRcBY9lQabO/3izphj5l7IJE0hQAAA=",
+   "ambient": [
+    50,
+    52,
+    51
+   ],
+   "glow": [
+    152,
+    181,
+    194
+   ],
+   "topLuma": 0.873,
+   "credit": {
+    "author": "David290",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_DJI_0593_(2).jpg",
+    "title": "Leifeng Pagoda DJI 0593 (2).jpg"
+   }
+  },
+  "hangzhou-05": {
+   "id": "hangzhou-05",
+   "width": 2448,
+   "height": 3264,
+   "variants": [
+    {
+     "w": 480,
+     "h": 640,
+     "src": "/media/hangzhou-05/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 1280,
+     "src": "/media/hangzhou-05/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 2133,
+     "src": "/media/hangzhou-05/1600.webp"
+    },
+    {
+     "w": 2448,
+     "h": 3264,
+     "src": "/media/hangzhou-05/original.jpg"
+    }
+   ],
+   "thumb": "/media/hangzhou-05/480.webp",
+   "ambientSrc": "/media/hangzhou-05/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAAAwBgCdASoUABsAPtFWpk2oJCOiMBgIAQAaCWwAnTKEgsvW7IALZlfmtWUFr6l0AIv/9Z76VG06D+AAAP7kaApsC4/XsjdWvHqsCYxXX0HuhOGip2n/3lq+RqC0fvY4eMq+fEOEFnFXkY9WsfR4kzbDvEV9afOor76CNB0gcKpUByhpivfxa7oNVXTgD2G/mAN3ghr4jka38DPz3NImlszUN6wJlytQFFS4wP5aUB4JbN1gYIc1J67fiVook1qMS4OrYVNLZZW/GPjGtRDAE/i715bm3ngdA3PdI1s/r4XdcJJET3wI2EgTAAA=",
+   "ambient": [
+    47,
+    60,
+    42
+   ],
+   "glow": [
+    158,
+    206,
+    121
+   ],
+   "topLuma": 0.526,
+   "credit": {
+    "author": "Peter Dowley from Dubai, United Arab Emirates",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotus_flower_at_West_Lake,_Hangzhou_(2790886703).jpg",
+    "title": "Lotus flower at West Lake, Hangzhou (2790886703).jpg"
+   }
+  },
+  "hangzhou-06": {
+   "id": "hangzhou-06",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/hangzhou-06/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/hangzhou-06/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/hangzhou-06/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/hangzhou-06/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/hangzhou-06/original.jpg"
+    }
+   ],
+   "thumb": "/media/hangzhou-06/480.webp",
+   "ambientSrc": "/media/hangzhou-06/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoUAA0APtFUo0uoJKMhsAgBABoJZQC2878Awt+4EGiceXZ/EAD7fYqfrIj83M110CDRDvNyT48Hf8q3gdivxqyX+BnuzSd+dZOB5xguP/0x/38M3Fuco6npb2dq5/XErv7CPCAA",
+   "ambient": [
+    49,
+    49,
+    49
+   ],
+   "glow": [
+    183,
+    178,
+    154
+   ],
+   "topLuma": 0.555,
+   "credit": {
+    "author": "Gerd Eichmann",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hangzhou-Westsee-04-Lotus-2012-gje.jpg",
+    "title": "Hangzhou-Westsee-04-Lotus-2012-gje.jpg"
+   }
+  },
+  "hangzhou-07": {
+   "id": "hangzhou-07",
+   "width": 1920,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 640,
+     "src": "/media/hangzhou-07/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 1280,
+     "src": "/media/hangzhou-07/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 2133,
+     "src": "/media/hangzhou-07/1600.webp"
+    },
+    {
+     "w": 1920,
+     "h": 2560,
+     "src": "/media/hangzhou-07/original.jpg"
+    }
+   ],
+   "thumb": "/media/hangzhou-07/480.webp",
+   "ambientSrc": "/media/hangzhou-07/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAADwBQCdASoUABsAPtFgqk+oJaOiKAgBABoJZACdMt18zmqAPDGEM3H8wHBXv7lXxIs+t/k55zRxoADhRtvommFGszr3dz6yZUP0TA6skpL38uZO8rs+yovAUBo+FC2qiVrQP+aLkeDNa4/9ukE0Xo0qKawvq0aRiRNCtiqpVI8Y+mcHojTU1aceCCBinCqJFM62a+l5jSJga0tQhnCeUE3nEYKQx+GPKv1AB7dUOcOb6GQOT33siIowkuYvFpkcPXHCDJW8mRt3NKPtYFpT2iAwU92NMxQdElKrd7lAAAA=",
+   "ambient": [
+    60,
+    54,
+    42
+   ],
+   "glow": [
+    195,
+    182,
+    152
+   ],
+   "topLuma": 0.594,
+   "credit": {
+    "author": "MNXANL",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:202308_West_Lake_Lotus_Root_Starch_with_Osmanthus_Topping.jpg",
+    "title": "202308 West Lake Lotus Root Starch with Osmanthus Topping.jpg"
+   }
+  },
+  "hk-01": {
+   "id": "hk-01",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/hk-01/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/hk-01/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/hk-01/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/hk-01/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/hk-01/original.jpg"
+    }
+   ],
+   "thumb": "/media/hk-01/480.webp",
+   "ambientSrc": "/media/hk-01/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoUAA0APtFUo0uoJKMhsAgBABoJZgCdAB3fgaSkgG3XVT0AAPGxcIf2Z/nAzclcDdSiq+ZhElAJ0n7sLz9r0OIxwSTY/xaPg12xDheTrfl/l6nkwGwHkWiWeL/xzb1UChfrm9lPA5Ep4bDc1g2P7ioEAAA=",
+   "ambient": [
+    53,
+    36,
+    35
+   ],
+   "glow": [
+    212,
+    142,
+    123
+   ],
+   "topLuma": 0.469,
+   "credit": {
+    "author": "lumoplank",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong,_Part_3_-_HongKong8643.jpg",
+    "title": "Hong Kong, Part 3 - HongKong8643.jpg"
+   }
+  },
+  "hk-02": {
+   "id": "hk-02",
+   "width": 2640,
+   "height": 1980,
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "src": "/media/hk-02/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "src": "/media/hk-02/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1200,
+     "src": "/media/hk-02/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1920,
+     "src": "/media/hk-02/2560.webp"
+    },
+    {
+     "w": 2640,
+     "h": 1980,
+     "src": "/media/hk-02/original.jpg"
+    }
+   ],
+   "thumb": "/media/hk-02/480.webp",
+   "ambientSrc": "/media/hk-02/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQBACdASoUAA8APtFUo0uoJKMhsAgBABoJYgCdHX/3Vbf/AeV4PESYKjYjCsAA/iaVXuauixEy2zgHpAnDrd8hG7n/s10597geo8hxNXybG1BusgrBGmlRT2U6OMBg987esUdjENsDQf9N88AOjnWbhQJqn6TWIokQAAAA",
+   "ambient": [
+    35,
+    38,
+    43
+   ],
+   "glow": [
+    170,
+    165,
+    169
+   ],
+   "topLuma": 0.39,
+   "credit": {
+    "author": "momo from Hong Kong",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_Harbour_at_Dusk_20110805.jpg",
+    "title": "HK Harbour at Dusk 20110805.jpg"
+   }
+  },
+  "hk-03": {
+   "id": "hk-03",
+   "width": 2737,
+   "height": 1825,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/hk-03/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/hk-03/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/hk-03/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/hk-03/2560.webp"
+    },
+    {
+     "w": 2737,
+     "h": 1825,
+     "src": "/media/hk-03/original.jpg"
+    }
+   ],
+   "thumb": "/media/hk-03/480.webp",
+   "ambientSrc": "/media/hk-03/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQAwCdASoUAA0APtFUo0uoJKMhsAgBABoJZQC+SBrfncAFRnTAAOGBQZq9fNCrgYQf7+csvqiYL7lAZe3RdBesOrLVhf4rOH3fFL1JqN6Dg7Ejjc1I6kzLlj1Ek/a9GMZWjNjvZ4AAAA==",
+   "ambient": [
+    45,
+    43,
+    43
+   ],
+   "glow": [
+    180,
+    170,
+    167
+   ],
+   "topLuma": 0.65,
+   "credit": {
+    "author": "Estial",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Skyscrapers.jpg",
+    "title": "Hong Kong Skyscrapers.jpg"
+   }
+  },
+  "hk-04": {
+   "id": "hk-04",
+   "width": 3840,
+   "height": 2550,
+   "variants": [
+    {
+     "w": 480,
+     "h": 319,
+     "src": "/media/hk-04/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 638,
+     "src": "/media/hk-04/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1062,
+     "src": "/media/hk-04/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1700,
+     "src": "/media/hk-04/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2550,
+     "src": "/media/hk-04/original.jpg"
+    }
+   ],
+   "thumb": "/media/hk-04/480.webp",
+   "ambientSrc": "/media/hk-04/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADQAwCdASoUAA0APtFUo0uoJKMhsAgBABoJZQDG9CFUbxX+jGlPrUAA/u9kQuQ3AKsKSBF+PsIurtsUbn/XBMmkK0iNPr4hKRanmskV/RIehT9qQVI46+pmUS95vhcAp21cDWyDLLwuTfVJhe9agk3yZRjjGSyouKM6qa08bwC/wdgAAAA=",
+   "ambient": [
+    31,
+    30,
+    28
+   ],
+   "glow": [
+    188,
+    178,
+    159
+   ],
+   "topLuma": 0.158,
+   "credit": {
+    "author": "Ralf Roletschek",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:13-08-09-hongkong-by-RalfR-026.jpg",
+    "title": "13-08-09-hongkong-by-RalfR-026.jpg"
+   }
+  },
+  "hk-05": {
+   "id": "hk-05",
+   "width": 2848,
+   "height": 2483,
+   "variants": [
+    {
+     "w": 480,
+     "h": 418,
+     "src": "/media/hk-05/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 837,
+     "src": "/media/hk-05/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1395,
+     "src": "/media/hk-05/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 2232,
+     "src": "/media/hk-05/2560.webp"
+    },
+    {
+     "w": 2848,
+     "h": 2483,
+     "src": "/media/hk-05/original.jpg"
+    }
+   ],
+   "thumb": "/media/hk-05/480.webp",
+   "ambientSrc": "/media/hk-05/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABwBACdASoUABEAPtFepE6oJSMiKAqpABoJaDcAA2CNdgdcu+ERgjtg46+SOAD+5e6XauAYrew8kX3W38CSj1cGH6nc3nlxci2HW0MNX5EMJBeRBGyDWb+ptu9OxEfFyfccr8PFlkDsSMoI8OHCuJ6+8ZD9Q9Gxmpow90HZqSw8ktp2PLKum9a3moVXnnJRkLTAEFMiF4A/3mJISMpgAA==",
+   "ambient": [
+    40,
+    26,
+    25
+   ],
+   "glow": [
+    135,
+    118,
+    121
+   ],
+   "topLuma": 0.15,
+   "credit": {
+    "author": "Wilfredor",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_night_street_2.jpg",
+    "title": "Hong Kong night street 2.jpg"
+   }
+  },
+  "hk-06": {
+   "id": "hk-06",
+   "width": 3072,
+   "height": 2304,
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "src": "/media/hk-06/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "src": "/media/hk-06/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1200,
+     "src": "/media/hk-06/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1920,
+     "src": "/media/hk-06/2560.webp"
+    },
+    {
+     "w": 3072,
+     "h": 2304,
+     "src": "/media/hk-06/original.jpg"
+    }
+   ],
+   "thumb": "/media/hk-06/480.webp",
+   "ambientSrc": "/media/hk-06/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAADwBACdASoUAA8APtFUo0uoJKMhsAgBABoJbACdMoR3AdBZCPfpgZsNiEq5kKjnbAAA/tJe0NANr0YuP5ScObut5jZvp9uTze8ZgjgwuLfPB77IJkkWXwvzrhEFjj1bar/PnkVdwTUv5uwFkaX9Lz80cKVHTR08cPGemJSxTXtql9xbYvD0ZkJpBdS9EAAA7QCT6t75F3L+M9NeX2iBWy/70SW+1/HjlvqBIK2XaA2HxmMVmTtkPNjU0JVMMKhC/jJ9OQLFBHmw+KYzkvU4p+J4TgAAAA==",
+   "ambient": [
+    45,
+    33,
+    25
+   ],
+   "glow": [
+    218,
+    201,
+    129
+   ],
+   "topLuma": 0.307,
+   "credit": {
+    "author": "Mark Pegrum",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neon_Nights_in_Kowloon,_Hong_Kong_(April_2012)_-_7547589944.png",
+    "title": "Neon Nights in Kowloon, Hong Kong (April 2012) - 7547589944.png"
+   }
+  },
+  "hk-07": {
+   "id": "hk-07",
+   "width": 3840,
+   "height": 2555,
+   "variants": [
+    {
+     "w": 480,
+     "h": 319,
+     "src": "/media/hk-07/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 639,
+     "src": "/media/hk-07/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1065,
+     "src": "/media/hk-07/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1703,
+     "src": "/media/hk-07/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2555,
+     "src": "/media/hk-07/original.jpg"
+    }
+   ],
+   "thumb": "/media/hk-07/480.webp",
+   "ambientSrc": "/media/hk-07/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoUAA0APtFWpEuoJKOhsAgBABoJZwDMHB8na/bsARjJyjBMAAD+8W0hRFz3J/YJKwl+LOqu92zxzdo2l+anYrh+glnTcGn+f9j0RcMZVr4b9V4FrgA=",
+   "ambient": [
+    25,
+    26,
+    25
+   ],
+   "glow": [
+    138,
+    142,
+    136
+   ],
+   "topLuma": 0.203,
+   "credit": {
+    "author": "Benlisquare",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cars_crossing_intersection_on_Nathan_Road_during_heavy_rain.jpg",
+    "title": "Cars crossing intersection on Nathan Road during heavy rain.jpg"
+   }
+  },
+  "hk-08": {
+   "id": "hk-08",
+   "width": 2524,
+   "height": 3786,
+   "variants": [
+    {
+     "w": 480,
+     "h": 720,
+     "src": "/media/hk-08/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 1440,
+     "src": "/media/hk-08/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 2400,
+     "src": "/media/hk-08/1600.webp"
+    },
+    {
+     "w": 2524,
+     "h": 3786,
+     "src": "/media/hk-08/original.jpg"
+    }
+   ],
+   "thumb": "/media/hk-08/480.webp",
+   "ambientSrc": "/media/hk-08/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAAAQBQCdASoUAB4APtFYpEuoJSOhsAgBABoJYwC2GAgXQDrvH3dk2MHhCmxUCUoxIbrwAPjaGX/uH1GV1qdw15/+PV2J0mDsErQrVNb/UdPgRZZ+ldy4Ooj7wwtWOya/lQNEHTYhAmYusiamitItbyEWYNQfmw/hoduFrMSredhje1VHxrWD6qWqo8b5s2YhANRm6lfm3l78dj+XfmzgqLQSHLyXMQjg20m6eahEy/llqwodHZUU4JgxDUiDhSjJcfznnvhoBgMiv8iyfqV2gfC5meJbWAEQ2aNY7W/ET5n68XDnDp8v1MAA",
+   "ambient": [
+    45,
+    43,
+    43
+   ],
+   "glow": [
+    186,
+    172,
+    160
+   ],
+   "topLuma": 0.607,
+   "credit": {
+    "author": "AngMoKio",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HongKong_market_amk.jpg",
+    "title": "HongKong market amk.jpg"
+   }
+  },
+  "hk-09": {
+   "id": "hk-09",
+   "width": 3840,
+   "height": 2550,
+   "variants": [
+    {
+     "w": 480,
+     "h": 319,
+     "src": "/media/hk-09/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 638,
+     "src": "/media/hk-09/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1062,
+     "src": "/media/hk-09/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1700,
+     "src": "/media/hk-09/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2550,
+     "src": "/media/hk-09/original.jpg"
+    }
+   ],
+   "thumb": "/media/hk-09/480.webp",
+   "ambientSrc": "/media/hk-09/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADQAwCdASoUAA0APtFWpUwoJKOiMAgBABoJYwC7AB6VSVmCp4Q4RHAA/vGCI+QmVfB2iGPnE9kFvvA0rq1ukwPa+WvuOI23fwr1ebW641/D+peEznjMVhhHlWsmwzCFoRidIx9H2AAAAA==",
+   "ambient": [
+    27,
+    27,
+    24
+   ],
+   "glow": [
+    120,
+    120,
+    109
+   ],
+   "topLuma": 0.091,
+   "credit": {
+    "author": "Ralf Roletschek",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:13-08-09-peak-by-RalfR-04.jpg",
+    "title": "13-08-09-peak-by-RalfR-04.jpg"
+   }
+  },
+  "macau-01": {
+   "id": "macau-01",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/macau-01/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/macau-01/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/macau-01/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/macau-01/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/macau-01/original.jpg"
+    }
+   ],
+   "thumb": "/media/macau-01/480.webp",
+   "ambientSrc": "/media/macau-01/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACwAwCdASoUAA0APtFWo0uoJKMhsAgBABoJQBdgA0PIpldtCDX+IAD+9pPX+dscv9rDccyZrtTE0I6kCmo+pi96w/EqvWwdEvuwdiVMTvZPeontcJLDnZ0WCqvPSmulbaNO5oMOApYzzO6vAAA=",
+   "ambient": [
+    29,
+    25,
+    22
+   ],
+   "glow": [
+    163,
+    151,
+    131
+   ],
+   "topLuma": 0.07,
+   "credit": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restos_de_la_Catedral_de_San_Pablo,_Macao,_2013-08-08,_DD_41.jpg",
+    "title": "Restos de la Catedral de San Pablo, Macao, 2013-08-08, DD 41.jpg"
+   }
+  },
+  "macau-02": {
+   "id": "macau-02",
+   "width": 3065,
+   "height": 3323,
+   "variants": [
+    {
+     "w": 480,
+     "h": 520,
+     "src": "/media/macau-02/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 1041,
+     "src": "/media/macau-02/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1735,
+     "src": "/media/macau-02/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 2775,
+     "src": "/media/macau-02/2560.webp"
+    },
+    {
+     "w": 3065,
+     "h": 3323,
+     "src": "/media/macau-02/original.jpg"
+    }
+   ],
+   "thumb": "/media/macau-02/480.webp",
+   "ambientSrc": "/media/macau-02/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAADQBQCdASoUABYAPtFYpUyoJSOiKA1RABoJbACdMoR7WNnIAi2ABDn+ANOinitgmSWoSIWFIdAAAP46QURUQsZYKx85ogbQ84we0RZ3nMTgGXPWRBl+Oo+yhfruQ1Mw9YUhP6qVxKU1jf4em8QvdXHO8F2UJ0SqAgcV8fTHyDox9wotA//E5rtN5UcRWe99deT2vBp7Wd3luG5Ap6dqzIDr2eS916Je6+hc0RADySEmDwTOKgj4E4omYAA=",
+   "ambient": [
+    31,
+    31,
+    32
+   ],
+   "glow": [
+    142,
+    129,
+    108
+   ],
+   "topLuma": 0.351,
+   "credit": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restos_de_la_Catedral_de_San_Pablo,_Macao,_2013-08-08,_DD_30.jpg",
+    "title": "Restos de la Catedral de San Pablo, Macao, 2013-08-08, DD 30.jpg"
+   }
+  },
+  "macau-03": {
+   "id": "macau-03",
+   "width": 3840,
+   "height": 2405,
+   "variants": [
+    {
+     "w": 480,
+     "h": 301,
+     "src": "/media/macau-03/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 601,
+     "src": "/media/macau-03/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1002,
+     "src": "/media/macau-03/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1603,
+     "src": "/media/macau-03/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2405,
+     "src": "/media/macau-03/original.jpg"
+    }
+   ],
+   "thumb": "/media/macau-03/480.webp",
+   "ambientSrc": "/media/macau-03/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAACQBACdASoUAA0APtFUo0uoJKMhsAgBABoJbACdMoRwAdDE7q2KbGKtiCG3eAAA/vEZruE4xibXzbYLCYzWv7i4f0BD9GoeYCxI94b4RmuVSTIqOTad2/Bd5gYMVweZuuQfUw+0cEg95XkJ6zIs70zEy4tYTPdHR8yutOfuM6SUcVHz8EQvREU50RFoL1lE/k8QPVEAAAA=",
+   "ambient": [
+    43,
+    32,
+    24
+   ],
+   "glow": [
+    215,
+    183,
+    118
+   ],
+   "topLuma": 0.139,
+   "credit": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Casa_de_Misericordia,_Macao,_2013-08-08,_DD_01.jpg",
+    "title": "Santa Casa de Misericordia, Macao, 2013-08-08, DD 01.jpg"
+   }
+  },
+  "macau-04": {
+   "id": "macau-04",
+   "width": 2000,
+   "height": 3008,
+   "variants": [
+    {
+     "w": 480,
+     "h": 722,
+     "src": "/media/macau-04/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 1444,
+     "src": "/media/macau-04/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 2406,
+     "src": "/media/macau-04/1600.webp"
+    },
+    {
+     "w": 2000,
+     "h": 3008,
+     "src": "/media/macau-04/original.jpg"
+    }
+   ],
+   "thumb": "/media/macau-04/480.webp",
+   "ambientSrc": "/media/macau-04/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAABwBQCdASoUAB4APtFUpU2oJCMiMBgIAQAaCWIAuwHdFYmqhxLkxoob6TM+h/XCRcVIN6XAAP6xq9oiEd/YV6y0Uc4XaMBMmiS1xMNfjs4B34E207+R/zDJfON2VG6rc0UGG1d2r9Xx7TiR4XDKhVl/mU0OedAnHiIwKNzbqEvRBsBU87kY1zonxGULm8PNbQJllZtoGiBuyd+SQgrLexQ2jVg+RWldxlUWoMOwAgqS8Dei8CTsAr6Pir36zOr92sKEF6dtjyPoIQvSAQKX007RzIYcSspznQsBl9PaJ3RgMFUNeoKKFeAA",
+   "ambient": [
+    52,
+    50,
+    51
+   ],
+   "glow": [
+    171,
+    176,
+    171
+   ],
+   "topLuma": 0.651,
+   "credit": {
+    "author": "Rob Young from United Kingdom",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senado_Square,_Macau_(5235016236).jpg",
+    "title": "Senado Square, Macau (5235016236).jpg"
+   }
+  },
+  "macau-05": {
+   "id": "macau-05",
+   "width": 3840,
+   "height": 2866,
+   "variants": [
+    {
+     "w": 480,
+     "h": 358,
+     "src": "/media/macau-05/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 716,
+     "src": "/media/macau-05/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1194,
+     "src": "/media/macau-05/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1911,
+     "src": "/media/macau-05/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2866,
+     "src": "/media/macau-05/original.jpg"
+    }
+   ],
+   "thumb": "/media/macau-05/480.webp",
+   "ambientSrc": "/media/macau-05/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoUAA8APtFUo0uoJKMhsAgBABoJQBb3MYxatyP1UR64OAhl7NAA/rI9ifYRVaAMJTw9kQyujE6BYb/NpS5pJOpc0Ziisu+yEXqVGJhCp+CfScCi7R6ymBigPfKvKQp7bMUwdr3rWOehvpIHX1XhL3BmGRnhjcU0978xXI7mKXsEelAHZAA=",
+   "ambient": [
+    42,
+    37,
+    35
+   ],
+   "glow": [
+    177,
+    172,
+    170
+   ],
+   "topLuma": 0.559,
+   "credit": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_A-M%C3%A1,_Macao,_2013-08-08,_DD_05.jpg",
+    "title": "Templo de A-Má, Macao, 2013-08-08, DD 05.jpg"
+   }
+  },
+  "macau-06": {
+   "id": "macau-06",
+   "width": 3616,
+   "height": 3233,
+   "variants": [
+    {
+     "w": 480,
+     "h": 429,
+     "src": "/media/macau-06/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 858,
+     "src": "/media/macau-06/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1431,
+     "src": "/media/macau-06/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 2289,
+     "src": "/media/macau-06/2560.webp"
+    },
+    {
+     "w": 3616,
+     "h": 3233,
+     "src": "/media/macau-06/original.jpg"
+    }
+   ],
+   "thumb": "/media/macau-06/480.webp",
+   "ambientSrc": "/media/macau-06/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAAAwBgCdASoUABIAPtFcpE6oJSMiKAqpABoJZgCxHzQ/b1VE2B7zyD5zMpEcYjNf5R1KGyIWzHO84vgAAP6ta9nxPuDT71GMxEse0nFsZxpX457hzhi9xJdq+oKU9I/15Kkdyohs4/FD6PZrXBbtbxFjXqstNpS83nS9vC7QM4YneMHP5S2R7DaTng5pwdmyMD1CJUltrIp+hP8oln8/7RV7lZVNf5VhA7BUyNFQ8RoOuH2A7P1LEVkz7m+CHIiBIAP3H9SM9pb5pbNcNEs72OORvngs18Qg+YAAAA==",
+   "ambient": [
+    55,
+    40,
+    34
+   ],
+   "glow": [
+    190,
+    134,
+    55
+   ],
+   "topLuma": 0.328,
+   "credit": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_A-M%C3%A1,_Macao,_2013-08-08,_DD_02.jpg",
+    "title": "Templo de A-Má, Macao, 2013-08-08, DD 02.jpg"
+   }
+  },
+  "macau-07": {
+   "id": "macau-07",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/macau-07/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/macau-07/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/macau-07/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/macau-07/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/macau-07/original.jpg"
+    }
+   ],
+   "thumb": "/media/macau-07/480.webp",
+   "ambientSrc": "/media/macau-07/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoUAA0APtFUpEuoJKOhsAgBABoJYgCdACHenkDcKKrjyVH0/QAA/vQtXNc2BAmrMVBEbcza4ElT5VIivlAvrMZcyi7DWp5Pie/wmQQjdEDCsuepVo/0OtVJbR11PPeik/8+xDOTHhbtRhiAAAA=",
+   "ambient": [
+    31,
+    22,
+    20
+   ],
+   "glow": [
+    160,
+    118,
+    70
+   ],
+   "topLuma": 0.073,
+   "credit": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lago_Nam_Van,_Macao,_2013-08-08,_DD_03.jpg",
+    "title": "Lago Nam Van, Macao, 2013-08-08, DD 03.jpg"
+   }
+  },
+  "macau-08": {
+   "id": "macau-08",
+   "width": 3840,
+   "height": 2160,
+   "variants": [
+    {
+     "w": 480,
+     "h": 270,
+     "src": "/media/macau-08/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 540,
+     "src": "/media/macau-08/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 900,
+     "src": "/media/macau-08/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1440,
+     "src": "/media/macau-08/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2160,
+     "src": "/media/macau-08/original.jpg"
+    }
+   ],
+   "thumb": "/media/macau-08/480.webp",
+   "ambientSrc": "/media/macau-08/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoUAAsAPtFUo0uoJKMhsAgBABoJbACdAB6VNckwYKilwZoAAP7ZXeW1XeXHjy16yBR4+Ah7Ht2gOKWbP1+TfWc5S+OX5FB9lRXan+ELFMQUT/SzSMkcguiULZrgAA==",
+   "ambient": [
+    15,
+    28,
+    36
+   ],
+   "glow": [
+    81,
+    130,
+    148
+   ],
+   "topLuma": 0.264,
+   "credit": {
+    "author": "Jayden Chao",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macau_Tower_and_Sai_Van_Bridge_during_Blue_Hour.jpg",
+    "title": "Macau Tower and Sai Van Bridge during Blue Hour.jpg"
+   }
+  },
+  "macau-09": {
+   "id": "macau-09",
+   "width": 1920,
+   "height": 2868,
+   "variants": [
+    {
+     "w": 480,
+     "h": 717,
+     "src": "/media/macau-09/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 1434,
+     "src": "/media/macau-09/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 2390,
+     "src": "/media/macau-09/1600.webp"
+    },
+    {
+     "w": 1920,
+     "h": 2868,
+     "src": "/media/macau-09/original.jpg"
+    }
+   ],
+   "thumb": "/media/macau-09/480.webp",
+   "ambientSrc": "/media/macau-09/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAADwBQCdASoUAB4APtFgqE+oJSOiKAgBABoJYwDDcYxGOlM7lO62pBSXFU1kiEeZf7HgoZqcW3FFAAD+/O8/gbq689GrR5OnnomCoEuzhe0CAXsQ5yG0Btd6d2SNALN2BMDCVS08a4PRM8FYUhW3uEb3vc/CWOZ1aiKECu8j0f9iCImu7jPzFH9pm2hqyILTreYBA9nwBIS3vf0ugpBKtjbhAPYPlEmj83mCVsgnsVQsSDEPhXEm1KuPI/kRnlZFpNaaeJcCziqXwAAA",
+   "ambient": [
+    53,
+    51,
+    49
+   ],
+   "glow": [
+    129,
+    180,
+    218
+   ],
+   "topLuma": 0.848,
+   "credit": {
+    "author": "Jacklee.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Senado_Square,_Macau_-_20101117.jpg",
+    "title": "Senado Square, Macau - 20101117.jpg"
+   }
+  },
+  "songshan-01": {
+   "id": "songshan-01",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/songshan-01/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/songshan-01/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/songshan-01/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/songshan-01/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/songshan-01/original.jpg"
+    }
+   ],
+   "thumb": "/media/songshan-01/480.webp",
+   "ambientSrc": "/media/songshan-01/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoUAA0APtFUo0uoJKMhsAgBABoJZQAAVRUyhLXviGhB3KAA/t16M1LlAr7c5vebsSnc32sjYhXRWDBLpVH64X4CSMP2xkGmRTf/gD1QXxF283LnH54Ra/TzH9RQKVxn7NKYMk8zA5GbTt7ggAA=",
+   "ambient": [
+    45,
+    46,
+    42
+   ],
+   "glow": [
+    129,
+    184,
+    218
+   ],
+   "topLuma": 0.714,
+   "credit": {
+    "author": "Gary Todd",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Song_Shan_16.jpg",
+    "title": "Song Shan 16.jpg"
+   }
+  },
+  "songshan-02": {
+   "id": "songshan-02",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/songshan-02/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/songshan-02/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/songshan-02/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/songshan-02/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/songshan-02/original.jpg"
+    }
+   ],
+   "thumb": "/media/songshan-02/480.webp",
+   "ambientSrc": "/media/songshan-02/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoUAA0APtFWpEuoJKOhsAgBABoJYwDG9B6JkLSjhhW46KX9aAD+3/b9XvWkUm4eYN82biO7ZhoLyxBdBV6eqB637tLm0QhCZoQl+mkkcJTrJ7ZWLjOLSAAA",
+   "ambient": [
+    53,
+    52,
+    49
+   ],
+   "glow": [
+    169,
+    173,
+    178
+   ],
+   "topLuma": 0.853,
+   "credit": {
+    "author": "Gary Todd",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Song_Shan_01_(Song_Mountain).jpg",
+    "title": "Song Shan 01 (Song Mountain).jpg"
+   }
+  },
+  "songshan-03": {
+   "id": "songshan-03",
+   "width": 3840,
+   "height": 2880,
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "src": "/media/songshan-03/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "src": "/media/songshan-03/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1200,
+     "src": "/media/songshan-03/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1920,
+     "src": "/media/songshan-03/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2880,
+     "src": "/media/songshan-03/original.jpg"
+    }
+   ],
+   "thumb": "/media/songshan-03/480.webp",
+   "ambientSrc": "/media/songshan-03/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBACdASoUAA8APtFUo0uoJKMhsAgBABoJYwCdACHeke1MpAKKaenYAAD+60smqHHZ+tcMxYjk5o2nj8X67YxM8kXuCtMtB/YoWobqjhXQUAiztEk+Bs1wadmJfPjkQDyyBW1hT98PL0U15SXxXLlKAW4k0urEV/vXEnyq75VAAA==",
+   "ambient": [
+    52,
+    50,
+    50
+   ],
+   "glow": [
+    147,
+    163,
+    200
+   ],
+   "topLuma": 0.876,
+   "credit": {
+    "author": "Woudloper",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hikers_in_Taishi_Shan_Jingqu_on_Song_Shan.jpg",
+    "title": "Hikers in Taishi Shan Jingqu on Song Shan.jpg"
+   }
+  },
+  "songshan-04": {
+   "id": "songshan-04",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/songshan-04/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/songshan-04/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/songshan-04/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/songshan-04/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/songshan-04/original.jpg"
+    }
+   ],
+   "thumb": "/media/songshan-04/480.webp",
+   "ambientSrc": "/media/songshan-04/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADQAwCdASoUAA0APtFUo0uoJKMhsAgBABoJZwDG9CP4ANiDSS/dRQAA/Zo2Sxad4idnAVtyTcCjpfLUl9i0fAd29OInyNw4+cgdTdrv+hCt2O61/Wy6ScIwIPsLnsiY78QIr9a8emHuQ7JPwykg8KwlHDH63JwlAnCIz4AA",
+   "ambient": [
+    48,
+    49,
+    48
+   ],
+   "glow": [
+    174,
+    174,
+    172
+   ],
+   "topLuma": 0.498,
+   "credit": {
+    "author": "Gary Todd",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Song_Shan_09.jpg",
+    "title": "Song Shan 09.jpg"
+   }
+  },
+  "songshan-05": {
+   "id": "songshan-05",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/songshan-05/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/songshan-05/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/songshan-05/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/songshan-05/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/songshan-05/original.jpg"
+    }
+   ],
+   "thumb": "/media/songshan-05/480.webp",
+   "ambientSrc": "/media/songshan-05/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoUAA0APtFUo0uoJKMhsAgBABoJQBdgA3FMNXLV3UaAgAD+4MtUJaXbaiejw+Y++ZIt4eXMPFrVtyKv1hyiETceuVN61vghgOsfTWDS+1DLqWoAAAA=",
+   "ambient": [
+    53,
+    50,
+    48
+   ],
+   "glow": [
+    176,
+    176,
+    171
+   ],
+   "topLuma": 0.854,
+   "credit": {
+    "author": "Gary Todd",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Song_Shan_03.jpg",
+    "title": "Song Shan 03.jpg"
+   }
+  },
+  "songshan-06": {
+   "id": "songshan-06",
+   "width": 3840,
+   "height": 2560,
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/songshan-06/480.webp"
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/songshan-06/960.webp"
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/songshan-06/1600.webp"
+    },
+    {
+     "w": 2560,
+     "h": 1707,
+     "src": "/media/songshan-06/2560.webp"
+    },
+    {
+     "w": 3840,
+     "h": 2560,
+     "src": "/media/songshan-06/original.jpg"
+    }
+   ],
+   "thumb": "/media/songshan-06/480.webp",
+   "ambientSrc": "/media/songshan-06/ambient.webp",
+   "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoUAA0APtFUo0uoJKMhsAgBABoJQBfnApVxEesiB6zswAD+oTxip5WPN024boPAtmS51pyMR0eezcGcgXlkdGGi+4kRtyk3a74MrX0sAAA=",
+   "ambient": [
+    51,
+    54,
+    48
+   ],
+   "glow": [
+    129,
+    193,
+    218
+   ],
+   "topLuma": 0.748,
+   "credit": {
+    "author": "Gary Todd",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Song_Shan_04.jpg",
+    "title": "Song Shan 04.jpg"
+   }
+  }
+ },
+ "globe": {
+  "src": {
+   "1200": "/media/globe/1200.webp",
+   "2000": "/media/globe/2000.webp"
+  },
+  "credit": {
+   "author": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+   "license": "Public domain",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Marble_-_Asia_and_Australia_(8246893143).jpg",
+   "title": "Black Marble - Asia and Australia (8246893143).jpg"
+  }
+ }
+}

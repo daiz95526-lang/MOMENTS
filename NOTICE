@@ -1,0 +1,52 @@
+MOMENTS. 此刻
+Copyright 2026 daiz95526-lang
+
+This product includes original software developed for MOMENTS. 此刻
+(https://github.com/daiz95526-lang/MOMENTS), licensed under the
+Apache License, Version 2.0.
+
+========================================================================
+SCOPE OF LICENSE & THIRD-PARTY ASSETS
+========================================================================
+
+The Apache License, Version 2.0 applies ONLY to the original software
+source code, configuration files, and documentation authored for
+MOMENTS. 此刻. Third-party media assets, fonts, and external software
+dependencies are NOT relicensed under Apache-2.0 and remain governed by
+their respective original licenses as detailed in CREDITS.md and
+THIRD_PARTY_NOTICES.md:
+
+1. Sample Photography (`public/media/*`)
+   53 sample photograph sets from Wikimedia Commons (CC0 1.0, Public
+   Domain, CC BY 2.0, CC BY 3.0, CC BY-SA 3.0, and CC BY-SA 4.0) and
+   Earth night overview imagery courtesy of NASA Goddard Space Flight
+   Center (Public Domain). Images were locally resized and WebP-encoded
+   with EXIF stripped for Demo Mode; CC BY / CC BY-SA works and their
+   derivatives remain under their respective Creative Commons licenses.
+
+2. 3D Earth Offline Satellite Textures (`public/textures/earth/*`)
+   - NASA Visible Earth Blue Marble & elevation data (Public Domain,
+     Reto Stöckli / NASA GSFC, Robert Simmon, and cmglee).
+   - Night lights and cloud textures courtesy of Solar System Scope
+     (https://www.solarsystemscope.com/textures), licensed under
+     CC BY 4.0 (locally downsampled and WebP-encoded).
+
+3. Built-in Memory Cinema Soundtracks (`public/audio/cinema/*`)
+   Original programmatic compositions dedicated under CC0 1.0 Universal.
+
+4. Bundled & Fontsource Typography (`src/styles/fonts/*`, `@fontsource/*`)
+   Inter (Copyright 2016 The Inter Project Authors), Noto Sans SC and
+   Noto Serif SC (Google Inc.), licensed under SIL Open Font License 1.1.
+
+5. External Runtime Dependencies (installed via npm, not vendored)
+   - GSAP (`gsap`): governed by the Webflow / GreenSock Standard
+     "No Charge" License (https://gsap.com/standard-license), which is
+     not an OSI-approved open-source license and prohibits use in
+     competing no-code visual animation builders.
+   - Dynamic image/metadata runtime dependencies include `sharp`
+     (`libvips`, LGPL-3.0-or-later), `heic-convert` (`libheif-js`,
+     LGPL-3.0), and `exiftool-vendored` (invokes Perl ExifTool under
+     Artistic / GPL-1.0-or-later).
+
+See CREDITS.md and THIRD_PARTY_NOTICES.md for full attribution tables
+and license texts.

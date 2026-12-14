@@ -1,0 +1,92 @@
+{
+  "tracks": [
+    {
+      "id": "builtin-urban-light",
+      "title": "霓虹微光 · Urban Light",
+      "artist": "MOMENTS Original (CC0)",
+      "themeHint": "urban_light",
+      "src": "/audio/cinema/urban-light.wav",
+      "durationMs": 40000,
+      "bpm": 108.0,
+      "beatMarkersMs": [
+        0,
+        2222,
+        4444,
+        6667,
+        8889,
+        11111,
+        13333,
+        15556,
+        17778,
+        20000,
+        22222,
+        24444,
+        26667,
+        28889,
+        31111,
+        33333,
+        35556,
+        37778,
+        40000
+      ],
+      "byteSize": 3528044,
+      "license": "CC0 1.0 Universal (MOMENTS Original Synthesis)"
+    },
+    {
+      "id": "builtin-into-nature",
+      "title": "山风与云 · Into Nature",
+      "artist": "MOMENTS Original (CC0)",
+      "themeHint": "into_nature",
+      "src": "/audio/cinema/into-nature.wav",
+      "durationMs": 46452,
+      "bpm": 62.0,
+      "beatMarkersMs": [
+        0,
+        3871,
+        7742,
+        11613,
+        15484,
+        19355,
+        23226,
+        27097,
+        30968,
+        34839,
+        38710,
+        42581,
+        46452
+      ],
+      "byteSize": 4097076,
+      "license": "CC0 1.0 Universal (MOMENTS Original Synthesis)"
+    },
+    {
+      "id": "builtin-everyday-moments",
+      "title": "日落与微风 · Everyday Moments",
+      "artist": "MOMENTS Original (CC0)",
+      "themeHint": "everyday_moments",
+      "src": "/audio/cinema/everyday-moments.wav",
+      "durationMs": 46829,
+      "bpm": 82.0,
+      "beatMarkersMs": [
+        0,
+        2927,
+        5854,
+        8780,
+        11707,
+        14634,
+        17561,
+        20488,
+        23415,
+        26341,
+        29268,
+        32195,
+        35122,
+        38049,
+        40976,
+        43902,
+        46829
+      ],
+      "byteSize": 4130384,
+      "license": "CC0 1.0 Universal (MOMENTS Original Synthesis)"
+    }
+  ]
+}
