@@ -30,6 +30,10 @@ This repository combines original **MOMENTS. 此刻** source code with clearly s
 - Copyright: Google Inc. (No Reserved Font Name declared).
 - License: **SIL Open Font License, Version 1.1** (full text reproduced in Section 3 below).
 
+### 1.5 Documentation Visuals & Hero Cover (`docs/assets/*`)
+- `docs/assets/00-launch-cover.webp` (Astra V2 Earth & Filmstrip Ring cover) is downsampled and WebP-encoded from the original 4K launch visual and uses only Public Domain / CC0 / CC BY 2.0 / CC BY 3.0 / CC BY 4.0 third-party textures and photographs (zero CC BY-SA photographs). Full per-asset attribution and modification notices are listed in [`CREDITS.md`](./CREDITS.md#6-promotional-hero-visual-docsassets00-launch-coverwebp).
+- Product interface screenshots (`docs/assets/01-home-hero.webp` – `05b-cinema-player.webp`) depict the Public Demo Edition interface (governed by the respective asset licenses in `CREDITS.md`); beginner guide screenshots (`docs/assets/guide/*.webp`) use only original MOMENTS UI and synthetic test imagery created solely for documentation.
+
 ---
 
 ## 2. External Software Dependencies (Installed via npm / pip, Not Vendored in Source)

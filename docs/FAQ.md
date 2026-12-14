@@ -1,7 +1,12 @@
 # Frequently Asked Questions — MOMENTS. 此刻
 
+> **中文常见问题与故障排查：** 请直接阅读 [零基础中文图文教程 · 常见问题与故障排查](./BEGINNER-GUIDE.zh-CN.md#常见问题与故障排查)。
+
 ### Do I need a domain name or cloud server to use MOMENTS?
-**No.** You can run MOMENTS completely locally on Windows, Linux, or macOS via Docker Compose (`https://localhost:8443`) or native Node.js (`http://127.0.0.1:4173`), with zero cloud dependencies or paid services.
+**No.** You can run MOMENTS completely locally on Windows, Linux, or macOS via native Node.js (`http://127.0.0.1:4173`, requires **Node.js `>= 22.0.0`**, recommended **Node.js 24 LTS**) or Docker Compose (`https://localhost:8443`), with zero cloud dependencies or paid services.
+
+### PowerShell blocks `npm` with an execution policy error (`npm.ps1 cannot be loaded`)
+Do **not** disable Windows' global PowerShell execution policy. Use **`npm.cmd`** instead (e.g., `npm.cmd ci`, `npm.cmd run build:api`, `npm.cmd run start:local`), which runs safely under Windows' default policy.
 
 ### What is the difference between Demo Mode and Private Archive Mode?
 - **Demo Mode (`npm run dev` / `VITE_DATA_MODE=sample`)** is a static showcase populated with 53 licensed Wikimedia Commons & NASA sample photographs. Changes are not saved to disk, and no backend API runs.

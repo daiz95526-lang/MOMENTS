@@ -2,63 +2,97 @@
 
 # MOMENTS. 此刻
 
-**A self-hosted personal space for preserving, curating, exploring, and reliving life's memories — across time, place, and cinema.**
+**Turn your photographs into a private gallery, an offline 3D Earth, a life timeline, and a personal cinema — running free on your own computer.**
 
-[English](./README.md) · [简体中文](./README.zh-CN.md)
+*把散落在手机与硬盘里的照片，变成一座属于你自己的摄影艺术馆、离线 3D 地球、人生时光长卷与私人电影放映厅。*
 
-[Live Public Demo](https://moments-public.pages.dev) · [Quick Start](#-quick-start) · [Documentation](#-documentation) · [Architecture](./docs/ARCHITECTURE.md) · [Credits & Licenses](./CREDITS.md)
+<br />
+
+> **中文观众请从这里开始：** [**简体中文主页**](./README.zh-CN.md) ｜ [**零基础 Windows 完整图文教程（不会编程也能装）**](./docs/BEGINNER-GUIDE.zh-CN.md) ｜ [**立即免费在线体验**](https://moments-public.pages.dev)
+
+<br />
+
+[Live Public Demo](https://moments-public.pages.dev) · [Visual Tour](#visual-tour) · [Quick Start](#quick-start) · [Documentation](#documentation) · [Technical Overview](#technical-overview) · [Credits & Licenses](./CREDITS.md)
 
 </div>
 
 <br />
 
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>1. Try It Right Now</strong><br />
+      <sub>No signup · No install · Free</sub><br /><br />
+      👉 <a href="https://moments-public.pages.dev"><strong>Open Live Public Demo</strong></a><br /><br />
+      Explore Home, Gallery, Timeline, 3D Earth, and Memory Cinema instantly.<br />
+      <sub><em>Uses public sample photos only — not for saving your own private photos.</em></sub>
+    </td>
+    <td width="34%" valign="top">
+      <strong>2. Create Your Own MOMENTS</strong><br />
+      <sub>Private · Runs on your own PC</sub><br /><br />
+      👉 <a href="./docs/BEGINNER-GUIDE.zh-CN.md"><strong>零基础中文图文教程 (Windows)</strong></a><br />
+      👉 <a href="#quick-start"><strong>Local Quick Start (EN)</strong></a><br /><br />
+      <strong>No cloud server, no domain name, and no paid subscription required.</strong> Your photos stay 100% on your own drive.
+    </td>
+    <td width="33%" valign="top">
+      <strong>3. Advanced Self-Hosting</strong><br />
+      <sub>Docker · Linux · Own Domain</sub><br /><br />
+      👉 <a href="./docs/DEPLOYMENT.md"><strong>Deployment Guide</strong></a><br />
+      👉 <a href="./docs/CONFIGURATION.md"><strong>Configuration Reference</strong></a><br /><br />
+      Run hardened Docker Compose with automatic HTTPS on a home NAS or Linux server.
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="./docs/assets/01-home-hero.webp" alt="MOMENTS. 此刻 — Aperture Odyssey Home Prologue" width="100%" />
+  <img src="./docs/assets/00-launch-cover.webp" alt="MOMENTS. 此刻 — Earth and Filmstrip Orbital Launch Visual" width="100%" />
 </p>
 
-<!-- Reserved slot for the upcoming official Launch Film once published:
 <p align="center">
-  <a href="LAUNCH_FILM_URL">Watch the MOMENTS. 此刻 Launch Film</a>
+  <sub>If MOMENTS resonates with you, a ⭐ <strong>Star</strong> in the top-right corner helps more people discover it (completely optional — never required to use).</sub>
 </p>
--->
-
-> **Try it now:** Visit the [Public Demo Edition](https://moments-public.pages.dev) — a static, cookie-free showcase built with licensed Wikimedia Commons photography, NASA & Solar System Scope Earth textures, and CC0 synthesized audio. It contains zero private archive data.
 
 ---
 
 ## Why MOMENTS
 
-Most photo tools optimize for storage quotas and endless grids. **MOMENTS. 此刻** is built for the quieter act of *returning* to photographs that matter — turning a personal archive into an exhibition gallery, a three-dimensional atlas of where you have been, a life timeline, and a private screening room, all running on hardware you control.
+Most photo apps are built around cloud storage quotas and endless thumbnail grids. **MOMENTS. 此刻** is built for a quieter moment: *returning* to the photographs that actually shaped your life.
 
-- **Artful Photography Presentation** — Dynamic ambient lighting sampled from each photograph, curated exhibitions, View Morph transitions, and continuous high-resolution zooming powered by PhotoSwipe 5.
-- **100% Offline 3D Earth (`Places`)** — Custom Three.js GLSL globe with progressive 2K → 8K global spatial tiles, 21K-equivalent East Asia regional HD detail, animated 4K clouds, day/night city lights, and an offline city gazetteer. Zero external map tile servers or geocoding APIs.
-- **Temporal Zoom (`Timeline`)** — Move fluidly across Life Horizon, Year, Event, and Photograph scales while honestly preserving partial or unknown capture dates instead of fabricating timestamps.
-- **Private Cinematheque (`Memory Cinema`)** — Four-act screenings driven by a hardware audio clock with six camera movements, three built-in **CC0 1.0** original ambient soundtracks, and local offline DSP beat analysis for your own uploaded MP3/WAV music.
-- **Your Archive, Strictly Private by Default** — Physical code/data separation outside the repository, lossless original storage (JPEG/PNG/WebP/HEIC), Argon2id authentication, `private_only` access control, `Cache-Control: private, no-store`, volatile in-memory Blob caching with instant cross-tab sign-out & `401` revocation, and cryptographically verified Manifest v2 backups with non-destructive isolated restores.
+- **A Private Exhibition, Not a File Folder** — Each photograph gently tints the room around it with matching ambient light, with full-frame galleries and smooth high-resolution zooming.
+- **An Offline 3D Earth of Your Footprints (`Places`)** — Spin a detailed 3D globe straight from your computer (works even offline with zero external map tracking) and jump straight from any city pin into the memories captured there.
+- **An Honest Life Timeline (`Timeline`)** — Zoom smoothly across decades, years, events, and individual frames. Old photos without exact dates are honestly preserved instead of being forced onto a fake timestamp.
+- **Your Own Private Screening Room (`Memory Cinema`)** — Turn any trip or chapter into a quiet, music-synced screening with built-in original ambient soundtracks or your own local MP3/WAV tracks.
+- **100% Yours, Free & Local by Default** — No cloud fees, no domain required, no shared default password. Your original photos are stored losslessly on your own disk, completely separate from the program code.
 
 ---
 
 ## Visual Tour
 
+<p align="center">
+  <img src="./docs/assets/01-home-hero.webp" alt="MOMENTS. 此刻 — Home Prologue" width="100%" />
+  <br />
+  <sub><strong>Home · Aperture Prologue</strong> — Full-bleed narrative entry with dynamic ambient lighting</sub>
+</p>
+
 <table>
   <tr>
     <td width="50%" valign="top">
       <img src="./docs/assets/03-places-earth.webp" alt="Places — Offline 3D Earth Discovery" width="100%" />
-      <p align="center"><strong>Places · 3D Spatial Earth</strong><br /><sub>Offline 8K global + East Asia HD globe, atmospheric GLSL shader &amp; Spatial Memory Popover</sub></p>
+      <p align="center"><strong>Places · Offline 3D Earth</strong><br /><sub>Global 8K + East Asia HD globe, animated clouds &amp; interactive city memory cards</sub></p>
     </td>
     <td width="50%" valign="top">
       <img src="./docs/assets/05-memories-cinema.webp" alt="Memories — Private Cinematheque" width="100%" />
-      <p align="center"><strong>Memories · Private Cinematheque</strong><br /><sub>Themed screening presets, curated reels &amp; hardware-clock audio sync</sub></p>
+      <p align="center"><strong>Memories · Private Cinematheque</strong><br /><sub>Three screening aspect presets, curated reels &amp; built-in ambient soundtracks</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="./docs/assets/02-explore-gallery.webp" alt="Explore — Curated Photography Gallery" width="100%" />
-      <p align="center"><strong>Explore · Curated Gallery</strong><br /><sub>Dynamic ambient color stage, curated salon, 3D spatial deck &amp; PhotoSwipe lightbox</sub></p>
+      <p align="center"><strong>Explore · Curated Gallery</strong><br /><sub>Ambient color stage, uncropped gallery wall, 3D spatial deck &amp; high-res zoom</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="./docs/assets/04-timeline-zoom.webp" alt="Timeline — Temporal Zoom" width="100%" />
-      <p align="center"><strong>Timeline · Life Atlas</strong><br /><sub>Four-level temporal zoom with honest handling of partial and undated memories</sub></p>
+      <img src="./docs/assets/04-timeline-zoom.webp" alt="Timeline — Life Atlas" width="100%" />
+      <p align="center"><strong>Timeline · Life Atlas</strong><br /><sub>Four-level temporal zoom from life overview down to individual photographs</sub></p>
     </td>
   </tr>
 </table>
@@ -66,16 +100,47 @@ Most photo tools optimize for storage quotas and endless grids. **MOMENTS. 此�
 <p align="center">
   <img src="./docs/assets/05b-cinema-player.webp" alt="Memory Cinema — Four-Act Screening Player" width="92%" />
   <br />
-  <sub><strong>Memory Cinema Screening Room</strong> — Hardware audio clock, three visual presets, beat-aligned cuts &amp; private soundtrack support</sub>
+  <sub><strong>Memory Cinema Screening Room</strong> — Music-synchronized four-act screenings with custom camera pacing</sub>
 </p>
 
 ---
 
 ## Quick Start
 
-No domain name, cloud VPS, or paid service is required to run MOMENTS locally.
+Running MOMENTS locally on your own computer requires **no domain name, no cloud VPS, and no paid service**.
 
-### 1. Docker Compose (Recommended for Self-Hosting)
+> **New to GitHub or coding (Windows users)?**  
+> Skip the commands below and follow our step-by-step illustrated guide: [**零基础 Windows 完整中文图文教程**](./docs/BEGINNER-GUIDE.zh-CN.md) (download ZIP → install Node.js 24 LTS → unzip → import your first photo → create your first memory).
+
+### Option A: Local Private Archive on Windows / Linux / macOS (No Docker Required)
+
+**Requirements:** **Node.js `>= 22.0.0`** (CI-verified & recommended: **Node.js 24 LTS**) and **npm `>= 10.0.0`**.  
+*(Download source ZIP from [`main.zip`](https://github.com/daiz95526-lang/MOMENTS/archive/refs/heads/main.zip) or clone this repository.)*
+
+```powershell
+# Windows PowerShell (npm.cmd works safely even under default PowerShell execution policy)
+npm.cmd ci
+npm.cmd run build:api
+npm.cmd run start:local
+```
+
+```bash
+# Linux / macOS
+npm ci
+npm run build:api
+npm run start:local
+```
+
+1. Open **`http://127.0.0.1:4173`** in your browser.
+2. Create your own private owner password on the first-launch initialization screen (no default password exists).
+3. Click **`+`** in the top-right bar (or visit **`/studio`**) to import your photographs and create your first memory.
+4. By default, your private archive is saved safely outside the code folder in the sibling directory **`../MOMENTS-Data`** (works on C: drive or any drive; set `MOMENTS_DATA_DIR` to customize). On subsequent launches, you only need to run `npm.cmd run start:local` (or `npm run start:local`).
+
+> **Just want to run the sample Demo locally without a backend?** Run `npm ci` then `npm run dev` → `http://127.0.0.1:5173`.
+
+### Option B: Docker Compose (Recommended for Home Servers & VPS)
+
+Requires Docker Engine / Docker Desktop with Docker Compose v2 (`>= 2.24.4` recommended for overlay files).
 
 ```bash
 git clone https://github.com/daiz95526-lang/MOMENTS.git
@@ -83,75 +148,55 @@ cd MOMENTS
 docker compose up -d --build
 ```
 
-Open **`https://localhost:8443`** (accept Caddy's local self-signed certificate on first local visit), create your own owner password on the initialization screen, and open **Studio** (`/studio`) to import your photographs.
+Open **`https://localhost:8443`** (accept Caddy's local self-signed certificate on first local visit) and complete first-time owner password setup.  
+To also run the isolated static Demo locally: `docker compose --profile demo up -d --build` → `https://localhost:8444`.
 
-> **Run the static Demo Edition locally with Docker:** `docker compose --profile demo up -d --build` → `https://localhost:8444`.
-
-### 2. Local Node.js (Windows / Linux / macOS)
-
-Requires **Node.js ≥ 20** (tested on Node 24 LTS) and **npm ≥ 10**.
-
-**Instant Demo Mode** (no backend or personal data):
-```bash
-npm ci
-npm run dev
-# Open http://127.0.0.1:5173
-```
-
-**Full Private Archive Mode** (single-command local server):
-```bash
-npm ci
-npm run build:api
-
-# Linux / macOS
-MOMENTS_DATA_DIR="$HOME/moments-archive" npm run start:local
-
-# Windows PowerShell
-$env:MOMENTS_DATA_DIR = "D:\MyMomentsArchive"; npm run start:local
-# Open http://127.0.0.1:4173
-```
-
-See the [Quick Start Guide](./docs/QUICKSTART.md) and [Deployment Guide](./docs/DEPLOYMENT.md) for domain HTTPS (`compose.domain.yaml`), host bind mounts (`compose.bind.yaml`), optional public IPv4 HTTPS (`compose.private-ip.yaml`), and Cloudflare Pages static demo deployment.
+> **Deploying to a public server?** Always complete owner password initialization in a protected environment (or via `./deploy/moments-set-password.sh` over SSH) **before** exposing port 443 publicly. See [Deployment Guide](./docs/DEPLOYMENT.md).
 
 ---
 
 ## Documentation
 
-| Guide | Description |
+| Guide | Audience & Contents |
 | --- | --- |
-| [Quick Start](./docs/QUICKSTART.md) | Fast setup via Docker Compose, Windows, or Linux (Demo & Private modes) |
-| [Deployment Guide](./docs/DEPLOYMENT.md) | Local Docker, domain HTTPS with Let's Encrypt, native servers & static demo export |
-| [Configuration Reference](./docs/CONFIGURATION.md) | All environment variables, security rails & HTTPS checklist |
-| [User Guide](./docs/USER-GUIDE.md) | Home, Explore, Timeline, 3D Earth Places, Memory Cinema, Studio & Global Controls |
-| [Data Lifecycle & Backups](./docs/DATA-AND-BACKUPS.md) | Storage layout, Docker volumes vs. bind mounts, Manifest v2 backups, isolated restore & upgrades |
-| [Technical Architecture](./docs/ARCHITECTURE.md) | Dual-mode isolation, single-source media URLs, load scheduler, WebGL Earth LOD |
-| [Known Limitations](./docs/KNOWN-LIMITATIONS.md) | Honest browser/GPU compatibility matrix and current functional boundaries |
-| [FAQ](./docs/FAQ.md) | Common questions about privacy, HEIC, offline assets & password recovery |
-| [Contributing](./CONTRIBUTING.md) · [Security](./SECURITY.md) | Development workflow, architectural guardrails & vulnerability reporting |
+| [**零基础中文图文教程 (Windows)**](./docs/BEGINNER-GUIDE.zh-CN.md) | **Start here for beginners:** download ZIP, install Node.js 24 LTS, first photo import, first memory, daily restart, backups & Chinese FAQ |
+| [**简体中文产品主页**](./README.zh-CN.md) | Full Simplified Chinese product overview & navigation |
+| [Quick Start](./docs/QUICKSTART.md) | Concise English setup for Windows, Linux/macOS & Docker Compose (Demo vs. Private modes) |
+| [Deployment Guide](./docs/DEPLOYMENT.md) | Local Docker, domain HTTPS (Let's Encrypt), bind mounts, native servers & static Cloudflare Pages export |
+| [User Guide](./docs/USER-GUIDE.md) | Walkthrough of Home, Explore, Timeline, 3D Earth Places, Memory Cinema, Studio & Global Controls |
+| [Data Lifecycle & Backups](./docs/DATA-AND-BACKUPS.md) | Storage layout, Docker volumes, Manifest v2 online backups, isolated non-destructive restore & upgrades |
+| [Configuration Reference](./docs/CONFIGURATION.md) | Environment variables, security defaults & public deployment checklist |
+| [Technical Architecture](./docs/ARCHITECTURE.md) | Dual-mode isolation, media URL contract, load scheduler & offline WebGL Earth LOD |
+| [Known Limitations](./docs/KNOWN-LIMITATIONS.md) | Honest browser/GPU compatibility matrix & current verified scope |
+| [FAQ (EN)](./docs/FAQ.md) | Frequently asked questions about privacy, HEIC, offline assets & password resets |
+| [Contributing](./CONTRIBUTING.md) · [Security](./SECURITY.md) | Development workflow, architectural guardrails & vulnerability disclosure |
 
 ---
 
-## Tech Stack
+## Technical Overview
+
+For developers and self-hosters who want to inspect what powers MOMENTS under the hood:
+
+### Architecture & Privacy Guarantees
+
+- **Strict Code / Data Physical Separation** — Backend refuses startup if `MOMENTS_DATA_DIR` sits inside the repository, preventing accidental Git commits of private photos or databases.
+- **Private-by-Default Access Control** — Zero shared default credentials. Fresh archives initialize an **Argon2id** owner password hash and opaque `HttpOnly` session cookies (`private_only` default).
+- **Zero Disk Proxy/Browser Media Caching** — Authenticated private media responds with `Cache-Control: private, no-store` and `Vary: Cookie`. Frontend uses a volatile in-memory Blob URL cache cleared immediately on logout, cross-tab sign-out, BFCache restore, or `401`.
+- **100% Offline Runtime Assets** — Custom Three.js GLSL 3D Earth (progressive 2K → 8K global tiles + East Asia 21K-equivalent HD patch + 4K clouds), offline city gazetteer, bundled fonts, and 3 original CC0 ambient soundtracks with local offline DSP beat analysis. Zero external CDNs or telemetry.
+- **Lossless Originals & Verifiable Backups** — Original files (JPEG/PNG/WebP/HEIC) are stored verbatim with SHA-256 digests; **Manifest v2** online backups create atomic SQLite snapshots and support fail-closed isolated restores (`npm run restore:verify` / `npm run restore:apply`).
+
+### Tech Stack
 
 | Layer | Technologies |
 | --- | --- |
-| **Frontend** | React 19, TypeScript 5.8, Vite 6, React Router 7, TanStack Query 5, Three.js, GSAP 3, PhotoSwipe 5, Lucide |
-| **Backend & Storage** | Node.js 24, Hono, SQLite (`better-sqlite3`, WAL + FTS5), Drizzle ORM, Sharp, ExifTool, `heic-convert`, Argon2id |
-| **Containers & Proxy** | Multi-stage Docker (CI-verified `linux/amd64`; `linux/arm64` build path included with WASM HEIC fallback, not verified in CI), Caddy 2.11 (non-root UID 1000, read-only rootfs, `cap_drop: ALL`) |
+| **Frontend** | React 19, TypeScript 5.8, Vite 6, React Router 7, TanStack Query 5, Three.js (custom GLSL), GSAP 3, PhotoSwipe 5, Lucide |
+| **Backend & Storage** | Node.js `>= 22` (CI-verified on **Node 24 LTS**), Hono, SQLite (`better-sqlite3`, WAL + FTS5), Drizzle ORM, Sharp, ExifTool, `heic-convert`, Argon2id |
+| **Containers & Proxy** | Multi-stage Docker (CI-verified `linux/amd64`; `linux/arm64` build path with WASM HEIC fallback included, not verified in CI), Caddy 2.11 (non-root UID 1000, read-only rootfs, `cap_drop: ALL`) |
 | **Verification** | Vitest 3, ESLint 10 (incl. custom AST media URL contract guard), Prettier, GitHub Actions CI |
-
----
-
-## Privacy, Security & Data Ownership
-
-- **Zero shared default passwords** — Every fresh archive initializes its own Argon2id owner credential through the browser setup gate or `npm run set-password`.
-- **Zero telemetry or external runtime CDNs** — Fonts, 3D Earth textures, city reference coordinates, and built-in CC0 soundtracks are bundled locally.
-- **Private media never cached on disk by proxies/browsers** — Authenticated responses send `Cache-Control: private, no-store` and `Vary: Cookie`; in-tab Blob URLs are cleared immediately on logout, cross-tab revocation, BFCache restore, or `401`.
-- **Lossless originals & verifiable backups** — Originals are stored verbatim with SHA-256 checksums; Manifest v2 backups snapshot SQLite online and support non-destructive isolated restore (`npm run restore:verify` / `npm run restore:apply`).
 
 ---
 
 ## License & Third-Party Attribution
 
 - **Project Software License:** Original MOMENTS. 此刻 source code is licensed under the **[Apache License, Version 2.0](./LICENSE)** (`Copyright 2026 daiz95526-lang`). See [`NOTICE`](./NOTICE) for required attribution notices.
-- **Third-Party Assets & Dependencies (Excluded from Apache-2.0):** Third-party media assets, fonts, and external libraries are **not** relicensed under Apache-2.0 and remain governed by their own licenses — including sample photography (Wikimedia Commons CC0 / Public Domain / CC BY / CC BY-SA), 3D Earth satellite textures (NASA Visible Earth Public Domain & Solar System Scope CC BY 4.0), built-in Cinema soundtracks (CC0 1.0 original synthesis), bundled fonts (SIL OFL 1.1), and runtime libraries installed via npm (notably **GSAP** under Webflow's non-OSI Standard "No Charge" License, plus dynamic LGPL-3.0 image codecs). This repository distributes source code and audited public assets only (no prebuilt Docker images or bundled dependency binaries). See [`CREDITS.md`](./CREDITS.md) and [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md) for complete attribution and compliance details.
+- **Third-Party Assets & Dependencies (Excluded from Apache-2.0):** Third-party media assets, promotional cover visual (`docs/assets/00-launch-cover.webp`), fonts, and external libraries are **not** relicensed under Apache-2.0 and remain governed by their own licenses — including sample photography (Wikimedia Commons CC0 / Public Domain / CC BY / CC BY-SA), 3D Earth satellite textures (NASA Visible Earth / Black Marble Public Domain & Solar System Scope CC BY 4.0), built-in Cinema soundtracks (CC0 1.0 original synthesis), bundled fonts (SIL OFL 1.1), and runtime npm dependencies (notably **GSAP** under Webflow's non-OSI Standard "No Charge" License, plus dynamic LGPL-3.0 image codecs). This repository distributes source code and audited public assets only (no prebuilt Docker images or bundled dependency binaries). See [`CREDITS.md`](./CREDITS.md) and [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md) for complete attribution and compliance details.

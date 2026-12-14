@@ -200,8 +200,29 @@ function shutdown() {
 process.on('SIGINT', shutdown);
 process.on('SIGTERM', shutdown);
 
+webServer.on('error', (err) => {
+  if (err && err.code === 'EADDRINUSE') {
+    console.error(
+      `[start:local] Port ${webPort} is already in use (端口 ${webPort} 已被占用).`,
+    );
+    console.error(
+      `[start:local] MOMENTS may already be running in another window. To use another port, set MOMENTS_WEB_PORT (e.g. $env:MOMENTS_WEB_PORT = "4174"; npm.cmd run start:local).`,
+    );
+  } else {
+    console.error('[start:local] Web server error:', err);
+  }
+  shuttingDown = true;
+  apiChild.kill('SIGTERM');
+  process.exit(1);
+});
+
 await waitForApiReady();
 webServer.listen(webPort, webHost, () => {
+  console.log('');
   console.log(`[start:local] MOMENTS Private Edition ready at http://${webHost}:${webPort}`);
   console.log(`[start:local] API backend bound internally at http://${apiHost}:${apiPort}`);
+  console.log(`[start:local] 请在浏览器打开 / Open in browser: http://${webHost}:${webPort}`);
+  console.log(
+    '[start:local] 请保持本终端窗口运行；按 Ctrl + C 可安全关闭服务（你的照片与回忆数据不会丢失）。',
+  );
 });

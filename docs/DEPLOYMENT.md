@@ -1,9 +1,22 @@
 # Deployment Guide — MOMENTS. 此刻
 
-MOMENTS supports two strictly isolated build editions from the same codebase:
+> **Looking for the simplest way to run MOMENTS privately on a personal Windows PC (no Docker, no server)?**  
+> Follow our [**Zero-Experience Chinese Guide (零基础 Windows 图文教程)**](./BEGINNER-GUIDE.zh-CN.md) or [Quick Start — Option 1](./QUICKSTART.md).
 
+MOMENTS supports four distinct operating scenarios built on two strictly isolated editions:
+
+- **Online Public Demo (`https://moments-public.pages.dev`)**: Publicly hosted static `VITE_DATA_MODE=sample` showcase with licensed sample photos (never stores private user data).
+- **Local Sample Demo (`npm run dev` / Docker `--profile demo`)**: Local static showcase with licensed sample photos and zero backend API.
+- **Local Private Archive (`npm run start:local` / default `compose.yaml` on `127.0.0.1`)**: Personal private archive running solely on loopback (`127.0.0.1`) on your own computer—no domain or VPS required.
+- **Public-Facing Private Deployment (`compose.domain.yaml` / `compose.private-ip.yaml` / native server behind TLS proxy)**: Private archive accessible over HTTPS from the Internet; requires strict owner initialization **before** opening public ingress.
+
+**Editions & Isolation:**
 - **Private Edition (`VITE_DATA_MODE=api`)**: Connects to the Hono + SQLite backend, enforces `private_only` Argon2id session authentication by default, never bundles sample media (`dist/media` is excluded and asserted absent at build time), and serves private photos with `Cache-Control: private, no-store`.
 - **Public Demo Edition (`VITE_DATA_MODE=sample`)**: Purely static SPA bundle containing only licensed public photography, offline 3D Earth textures, and CC0 synthesized audio. Contains zero `/api/v1` runtime code, sets zero cookies, and never touches a private archive.
+
+**Runtime Prerequisites:**
+- **Native Node.js deployments:** **Node.js `>= 22.0.0`** (CI-verified & recommended: **Node.js 24 LTS**) and **npm `>= 10.0.0`**.
+- **Docker Compose deployments:** Docker Engine / Docker Desktop and Docker Compose v2 (**`>= 2.24.4`** required when using overlay files).
 
 ---
 
@@ -59,13 +72,13 @@ Or combine with a host bind mount:
 docker compose -f compose.yaml -f compose.bind.yaml -f compose.domain.yaml --env-file .env up -d --build
 ```
 
-**First-time Owner Password on a Public Server:**
-Do **not** leave an uninitialized public server open for long. Immediately after containers report `healthy`, either:
-1. Open `https://moments.example.com` and complete the Owner Initialization Gate right away, **or**
-2. Set the password privately over SSH before exposing port 443:
+**CRITICAL — Initialize Owner Password Before Exposing to the Public Internet:**
+Never leave an uninitialized MOMENTS instance reachable on public ports `80`/`443` — otherwise the first visitor to reach the initialization gate could claim ownership of the empty instance. Always complete owner initialization in a protected environment first:
+1. Keep public port `443` firewalled (or start the local loopback config first), then set the owner password privately over SSH:
    ```bash
    ./deploy/moments-set-password.sh
    ```
+2. Verify that `https://moments.example.com` shows the locked sign-in gate (not the setup screen) before opening public access.
 
 ---
 
@@ -85,6 +98,8 @@ MOMENTS_PUBLIC_IP=203.0.113.10 \
 ---
 
 ## 4. Native Linux / Windows Server (Without Docker)
+
+**Prerequisites:** **Node.js `>= 22.0.0`** (CI-verified on **Node.js 24 LTS**) and **npm `>= 10.0.0`**.
 
 For local desktops, home labs, or Linux hosts managed by `systemd`:
 

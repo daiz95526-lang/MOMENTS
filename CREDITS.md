@@ -123,3 +123,21 @@ The three built-in ambient soundtracks in `public/audio/cinema/` are 100% origin
 ## 5. Offline Gazetteer Reference Coordinates
 
 `shared/gazetteer.ts` embeds public WGS-84 city/region reference centroids for offline location lookup without calling external geocoding APIs. The application explicitly distinguishes photo EXIF GPS, owner-confirmed coordinates, and city-level reference centroids.
+
+---
+
+## 6. Promotional Hero Visual (`docs/assets/00-launch-cover.webp`)
+
+The repository hero cover (`docs/assets/00-launch-cover.webp`, downsampled & WebP-encoded from the original 4K Astra V2 cover) is an independent visual artwork excluded from Apache-2.0 source relicensing. Every third-party source asset appearing inside this cover is strictly **CC0 / Public Domain / CC BY** (zero CC BY-SA imagery):
+
+- **Earth Night & Day Textures:**
+  - NASA Earth Observatory / Joshua Stevens, Miguel Román, NASA GSFC, Suomi NPP VIIRS — [Black Marble 2016 D1 Grayscale](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/) (`PD-USGov-NASA`, East Asia night radiance crop; no NASA endorsement implied).
+  - NASA Visible Earth — Blue Marble topography & surface mask (`PD-USGov-NASA`; no NASA endorsement implied).
+  - [Solar System Scope](https://www.solarsystemscope.com/textures/) — cloud & night textures, recolored, mapped, and relit under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Filmstrip Ring Photographs (16 images, cropped, color-graded & 3D-projected):**
+  - `hk-01`, `hk-05`, `flight-01`, `flight-02`, `songshan-01`, `songshan-02`, `songshan-05`, `guangzhou-01` (CC0 1.0)
+  - `flight-08` (Public Domain)
+  - `macau-04` (Rob Young, CC BY 2.0), `hangzhou-05` (Peter Dowley, CC BY 2.0), `hk-06` (Mark Pegrum, CC BY 2.0)
+  - `hk-04` (Ralf Roletschek, CC BY 3.0), `guangzhou-06` (Kehan Chen, CC BY 3.0), `hk-02` (momo from Hong Kong, CC BY 3.0), `hangzhou-03` (lienyuan lee, CC BY 3.0)
+  - Full Wikimedia Commons source links for all 16 photographs are listed in Section 2 above.
+- **Typography:** Programmatic Latin wordmark plus rasterized local SIL OFL 1.1 fonts (Noto Serif SC, Noto Sans SC, Source Code Pro); no font files are redistributed inside the image.
