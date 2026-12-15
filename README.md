@@ -26,6 +26,14 @@
 
 ---
 
+## Official Launch Film (36s)
+
+https://github.com/user-attachments/assets/8129884e-1d9f-473e-b875-0b34a6f884fb
+
+<sub><em>One Orbit · 《留住那天的光》 (36s, 1080p60 web stream)</em> — Licensed independently under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (separate from MOMENTS' Apache-2.0 source code). Full photography, NASA / Solar System Scope Earth imagery, and original audio attribution: <a href="./CREDITS.md#7-official-launch-film-one-orbit--留住那天的光-36s">CREDITS.md</a> · <a href="https://moments-public.pages.dev/credits.html">Public Edition Credits</a>.</sub>
+
+---
+
 ## Why MOMENTS
 
 Most photo apps are built around cloud storage quotas and endless thumbnail grids. **MOMENTS. 此刻** is built for a quieter moment: *returning* to the photographs that actually shaped your life.
@@ -171,4 +179,4 @@ For developers and self-hosters who want to inspect what powers MOMENTS under th
 ## License & Third-Party Attribution
 
 - **Project Software License:** Original MOMENTS. 此刻 source code is licensed under the **[Apache License, Version 2.0](./LICENSE)** (`Copyright 2026 daiz95526-lang`). See [`NOTICE`](./NOTICE) for required attribution notices.
-- **Third-Party Assets & Dependencies (Excluded from Apache-2.0):** Third-party media assets, promotional cover visual (`docs/assets/00-launch-cover.webp`), fonts, and external libraries are **not** relicensed under Apache-2.0 and remain governed by their own licenses — including sample photography (Wikimedia Commons CC0 / Public Domain / CC BY / CC BY-SA), 3D Earth satellite textures (NASA Visible Earth / Black Marble Public Domain & Solar System Scope CC BY 4.0), built-in Cinema soundtracks (CC0 1.0 original synthesis), bundled fonts (SIL OFL 1.1), and runtime npm dependencies (notably **GSAP** under Webflow's non-OSI Standard "No Charge" License, plus dynamic LGPL-3.0 image codecs). This repository distributes source code and audited public assets only (no prebuilt Docker images or bundled dependency binaries). See [`CREDITS.md`](./CREDITS.md) and [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md) for complete attribution and compliance details.
+- **Third-Party Assets, Launch Film & Dependencies (Excluded from Apache-2.0):** Third-party media assets, promotional cover visual (`docs/assets/00-launch-cover.webp`), the 36s Official Launch Film (licensed independently under **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**), fonts, and external libraries are **not** relicensed under Apache-2.0 and remain governed by their own licenses — including sample photography (Wikimedia Commons CC0 / Public Domain / CC BY / CC BY-SA), 3D Earth satellite textures (NASA Visible Earth / Black Marble Public Domain & Solar System Scope CC BY 4.0), built-in Cinema soundtracks (CC0 1.0 original synthesis), bundled fonts (SIL OFL 1.1), and runtime npm dependencies (notably **GSAP** under Webflow's non-OSI Standard "No Charge" License, plus dynamic LGPL-3.0 image codecs). This repository distributes source code and audited public assets only (no prebuilt Docker images or bundled dependency binaries). See [`CREDITS.md`](./CREDITS.md) and [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md) for complete attribution and compliance details.

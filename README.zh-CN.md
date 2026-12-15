@@ -26,6 +26,14 @@
 
 ---
 
+## 官方宣传片（36 秒）
+
+https://github.com/user-attachments/assets/8129884e-1d9f-473e-b875-0b34a6f884fb
+
+<sub><em>《留住那天的光》· One Orbit（36 秒，1080p60 网页版）</em> — 本宣传片作为独立影音作品以 <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> 许可发布（与采用 Apache-2.0 的项目源码相互独立）。完整摄影素材、NASA / Solar System Scope 地球纹理与原创配乐署名见 <a href="./CREDITS.md#7-official-launch-film-one-orbit--留住那天的光-36s">CREDITS.md</a> 及 <a href="https://moments-public.pages.dev/credits.html">Public Edition 署名页</a>。</sub>
+
+---
+
 ## MOMENTS 是什么，和普通相册有什么不同？
 
 大多数云相册和网盘围绕「容量焦虑」与「密密麻麻的缩略图网格」设计。**MOMENTS. 此刻** 想做的则是另一件事：**当你多年后重新打开生命里真正重要的照片，它们值得一座安静、体面、完全属于你自己的空间。**
@@ -165,4 +173,4 @@ docker compose up -d --build
 ## 许可证与第三方素材署名
 
 - **本项目源码许可证：** MOMENTS. 此刻 原创源代码采用 **[Apache License, Version 2.0](./LICENSE)** 许可（`Copyright 2026 daiz95526-lang`），附带标准 [`NOTICE`](./NOTICE) 声明文件。
-- **第三方素材与软件依赖（不归入 Apache-2.0）：** 第三方媒体资产、主视觉封面（`docs/assets/00-launch-cover.webp`）、字体与外部运行依赖均严格保留各自原始许可证，**不会**被重新授权为 Apache-2.0——包括公开示意摄影（Wikimedia Commons CC0 / Public Domain / CC BY / CC BY-SA）、三维地球卫星纹理（NASA Visible Earth / Black Marble Public Domain & Solar System Scope CC BY 4.0）、内置放映厅原创合成音轨（CC0 1.0 Universal）、字体子集（SIL OFL 1.1）及通过 npm 安装的运行期软件依赖（特别包含非 OSI 的 **GSAP** Webflow Standard "No Charge" 许可与动态 LGPL-3.0 图像编解码库）。本仓库仅分发源码及经许可审计的公开资产，不发布预构建 Docker 镜像或捆绑第三方依赖的二进制安装包。完整可追溯清单详见 [`CREDITS.md`](./CREDITS.md) 与 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)。
+- **第三方素材、宣传片与软件依赖（不归入 Apache-2.0）：** 第三方媒体资产、主视觉封面（`docs/assets/00-launch-cover.webp`）、36 秒官方宣传片（作为独立影音作品采用 **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)** 许可）、字体与外部运行依赖均严格保留各自原始许可证，**不会**被重新授权为 Apache-2.0——包括公开示意摄影（Wikimedia Commons CC0 / Public Domain / CC BY / CC BY-SA）、三维地球卫星纹理（NASA Visible Earth / Black Marble Public Domain & Solar System Scope CC BY 4.0）、内置放映厅原创合成音轨（CC0 1.0 Universal）、字体子集（SIL OFL 1.1）及通过 npm 安装的运行期软件依赖（特别包含非 OSI 的 **GSAP** Webflow Standard "No Charge" 许可与动态 LGPL-3.0 图像编解码库）。本仓库仅分发源码及经许可审计的公开资产，不发布预构建 Docker 镜像或捆绑第三方依赖的二进制安装包。完整可追溯清单详见 [`CREDITS.md`](./CREDITS.md) 与 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)。

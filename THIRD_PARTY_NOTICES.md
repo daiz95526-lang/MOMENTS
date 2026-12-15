@@ -30,8 +30,9 @@ This repository combines original **MOMENTS. 此刻** source code with clearly s
 - Copyright: Google Inc. (No Reserved Font Name declared).
 - License: **SIL Open Font License, Version 1.1** (full text reproduced in Section 3 below).
 
-### 1.5 Documentation Visuals & Hero Cover (`docs/assets/*`)
+### 1.5 Documentation Visuals, Hero Cover & Official Launch Film (`docs/assets/*` & Hosted Video)
 - `docs/assets/00-launch-cover.webp` (Astra V2 Earth & Filmstrip Ring cover) is downsampled and WebP-encoded from the original 4K launch visual and uses only Public Domain / CC0 / CC BY 2.0 / CC BY 3.0 / CC BY 4.0 third-party textures and photographs (zero CC BY-SA photographs). Full per-asset attribution and modification notices are listed in [`CREDITS.md`](./CREDITS.md#6-promotional-hero-visual-docsassets00-launch-coverwebp).
+- **Official 36s Launch Film (*One Orbit* / 《留住那天的光》):** Hosted externally from Git history to avoid repository bloat and licensed independently as a complete audiovisual adaptation under **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)** (strictly separated from MOMENTS' **Apache-2.0** software source code). This fulfills the ShareAlike obligations of the CC BY-SA 3.0 / 4.0 sample photographs appearing inside the Public Edition UI captures; full attribution for all 20 listed photographs, Public Edition UI thumbnails, NASA Black Marble / Blue Marble, Solar System Scope (CC BY 4.0), and the original synthesized *One Orbit* audio is maintained in [`CREDITS.md`](./CREDITS.md#7-official-launch-film-one-orbit--留住那天的光-36s).
 - Product interface screenshots (`docs/assets/01-home-hero.webp` – `05b-cinema-player.webp`) depict the Public Demo Edition interface (governed by the respective asset licenses in `CREDITS.md`); beginner guide screenshots (`docs/assets/guide/*.webp`) use only original MOMENTS UI and synthetic test imagery created solely for documentation.
 
 ---

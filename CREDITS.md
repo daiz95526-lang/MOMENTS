@@ -141,3 +141,20 @@ The repository hero cover (`docs/assets/00-launch-cover.webp`, downsampled & Web
   - `hk-04` (Ralf Roletschek, CC BY 3.0), `guangzhou-06` (Kehan Chen, CC BY 3.0), `hk-02` (momo from Hong Kong, CC BY 3.0), `hangzhou-03` (lienyuan lee, CC BY 3.0)
   - Full Wikimedia Commons source links for all 16 photographs are listed in Section 2 above.
 - **Typography:** Programmatic Latin wordmark plus rasterized local SIL OFL 1.1 fonts (Noto Serif SC, Noto Sans SC, Source Code Pro); no font files are redistributed inside the image.
+
+---
+
+## 7. Official Launch Film (*One Orbit* · 《留住那天的光》, 36s)
+
+The 36-second official MOMENTS. 此刻 launch film (and its lightweight web-encoded GitHub presentation copy derived verbatim from `MOMENTS_Launch_Film_Final_1080p60.mp4` without altering shots, duration, or audio content) is an **independent promotional media work strictly excluded from the repository's Apache-2.0 software license**.
+
+- **Launch Film License:** Licensed as a complete audiovisual adaptation under **[Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)** (`Copyright 2026 daiz95526-lang`), satisfying the ShareAlike obligations of the CC BY-SA 3.0 / 4.0 sample photographs appearing inside the Public Edition UI screen captures (CC BY-SA 3.0 works are adapted compatibly under CC BY-SA 4.0). This license does not affect MOMENTS' original software source code (Apache-2.0) and does not grant rights to third-party trademarks or likenesses.
+- **Included Photography (cropped, color-graded, 3D-projected, or captured inside the Public Edition UI):**
+  - **Filmstrip & Full-Frame / Split-Screen (16 photographs — CC0 / Public Domain / CC BY 2.0 / CC BY 3.0):** `hk-01`, `hk-05`, `flight-01`, `flight-02`, `songshan-01`, `songshan-02`, `songshan-05`, `guangzhou-01` (CC0 1.0); `flight-08` (Public Domain); `macau-04` (Rob Young, CC BY 2.0), `hangzhou-05` (Peter Dowley, CC BY 2.0), `hk-06` (Mark Pegrum, CC BY 2.0); `hk-04` (Ralf Roletschek, CC BY 3.0), `guangzhou-06` (Kehan Chen, CC BY 3.0), `hk-02` (momo from Hong Kong, CC BY 3.0), `hangzhou-03` (lienyuan lee, CC BY 3.0).
+  - **Public Edition UI Screen Captures (including CC BY-SA 3.0 / 4.0 photographs):** `macau-01` (Diego Delso, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), `hangzhou-01` (Jakub Hałun, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), `daily-01` (Abdulrohmatt, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), `hk-03` (Estial, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), plus gallery thumbnails from the audited Public Demo set listed in Section 2 above and on [`https://moments-public.pages.dev/credits.html`](https://moments-public.pages.dev/credits.html).
+- **Earth Satellite Imagery:**
+  - NASA Earth Observatory / Joshua Stevens, Miguel Román, NASA GSFC, Suomi NPP VIIRS — [Black Marble 2016 D1 Grayscale](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/) (500 m grid, East Asia crop for night radiance & bloom; Public Domain, no NASA endorsement implied).
+  - NASA Visible Earth — Blue Marble topography, East Asia HD detail & land/sea surface mask (Public Domain, no NASA endorsement implied).
+  - [Solar System Scope](https://www.solarsystemscope.com/textures/) — cloud & night textures, transcoded, recolored, mapped, and relit under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Original Soundtrack (*One Orbit*):** 100% programmatically synthesized original score and foley (no commercial music, third-party samples, or external audio libraries); included in the released film under CC BY-SA 4.0.
+- **Typography:** Programmatic Latin wordmark plus rasterized local SIL OFL 1.1 fonts (Noto Serif SC, Noto Sans SC, Source Code Pro); no font software files are bundled or redistributed.
