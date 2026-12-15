@@ -70,7 +70,7 @@
 
 ### 第 2 步：安装运行环境（Node.js 24 LTS）
 
-MOMENTS 需要 **Node.js** 来在你的电脑上运行本地服务（要求 Node.js `>= 22.0.0`，**强烈推荐经完整实测的 Node.js 24 LTS**）。
+MOMENTS 需要 **Node.js** 来在你的电脑上运行本地服务（完整工程依赖要求 Node.js `^22.13.0 || >=24.0.0`，**强烈推荐经完整实测的 Node.js 24 LTS**）。
 
 1. 打开 Node.js 官方下载页：👉 **[https://nodejs.org/zh-cn/download](https://nodejs.org/zh-cn/download)**
 2. 选择 **Node.js 24 LTS（长期支持版）**，点击下载 **Windows 安装程序（`.msi`，64 位 / x64）**。
@@ -86,7 +86,7 @@ MOMENTS 需要 **Node.js** 来在你的电脑上运行本地服务（要求 Node
   ```bat
   node -v
   ```
-- 如果看到类似 **`v24.x.x`**（只要版本号以 `v24.` 或 `v22.` 开头，推荐 `v24.`），就说明安装成功了！可以关闭这个窗口。
+- 如果看到类似 **`v24.x.x`**（推荐 `v24.`；若使用 Node 22 需 `v22.13.0` 及以上），就说明安装成功了！可以关闭这个窗口。
 - **如果提示 `'node' 不是内部或外部命令`**：请关闭刚刚的窗口，**重启一下电脑**或重新打开新终端再试；如果还不行，重新运行一次 Node.js 安装包。
 
 ---
@@ -144,7 +144,7 @@ npm.cmd ci --no-audit --no-fund
 
 > **为什么这样写？**
 > - 使用 **`npm.cmd`**（而不是 `npm`）可以安全绕开 Windows PowerShell 默认的「禁止运行脚本」限制，**不需要你修改或降低系统安全策略**。
-> - 加上 `--no-audit --no-fund` 可以隐藏与本地使用无关的赞助/审计提示，避免误导新手去执行会破坏版本锁定的 `npm audit fix --force`。
+> - 加上 `--no-audit --no-fund` **仅用于简化终端输出**（隐藏赞助提示与开发测试工具链的审计摘要，并非修复漏洞），避免误导新手去执行会破坏版本锁定的 `npm audit fix --force`。如需独立核查实际运行所需的生产依赖安全性，可运行 `npm.cmd audit --omit=dev`。
 
 **你会看到什么：**
 - 第一次安装需要下载 MOMENTS 运行所需的组件（大约 260 多个小包），通常需要等待 **30 秒～3 分钟**（取决于你的网速）。
@@ -397,8 +397,8 @@ npm.cmd run start:local
   如果之前中断过残留半成品，先删掉项目里的 `node_modules` 文件夹再重新执行上面命令。
 
 ### 4. 安装或构建失败（`better-sqlite3` / `node-gyp` / Node 版本不匹配报错）
-- **原因：** 最常见原因是电脑上安装了旧版 Node.js（如 Node 18 或 Node 20），而 MOMENTS 依赖要求 **Node.js `>= 22.0.0`**。
-- **解决：** 在终端运行 `node -v` 检查版本。如果不是 `v24.x.x`（或 `v22.x.x`），请前往 [nodejs.org](https://nodejs.org/zh-cn/download) 升级安装 **Node.js 24 LTS（x64）**，重启终端后重新运行 `npm.cmd ci` 和 `npm.cmd run build:api`。
+- **原因：** 最常见原因是电脑上安装了不满足要求的旧版或过渡版 Node.js（如 Node 18、Node 20、Node 22.0–22.12 或 Node 23），而 MOMENTS 完整依赖要求 **Node.js `^22.13.0 || >=24.0.0`**。
+- **解决：** 在终端运行 `node -v` 检查版本。如果不是 `v24.x.x`（或 `v22.13.0` 及以上），请前往 [nodejs.org](https://nodejs.org/zh-cn/download) 升级安装 **Node.js 24 LTS（x64）**，重启终端后重新运行 `npm.cmd ci --no-audit --no-fund` 和 `npm.cmd run build:api`。
 
 ### 5. 报错 `Could not read package.json` 或 `Missing script: "start:local"`
 - **原因：** 终端打开的位置不对（停在了上层目录或用户主目录，而不是包含 `package.json` 的文件夹）。

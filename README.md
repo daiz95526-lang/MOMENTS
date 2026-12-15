@@ -86,7 +86,7 @@ Running MOMENTS locally on your own computer requires **no domain name, no cloud
 
 ### Option A: Local Private Archive on Windows / Linux / macOS (No Docker Required)
 
-**Requirements:** **Node.js `>= 22.0.0`** (CI-verified & recommended: **Node.js 24 LTS**) and **npm `>= 10.0.0`**.  
+**Requirements:** **Node.js `^22.13.0 || >=24.0.0`** (CI-verified & recommended: **Node.js 24 LTS**) and **npm `>= 10.0.0`**.  
 *(Download source ZIP from [`main.zip`](https://github.com/daiz95526-lang/MOMENTS/archive/refs/heads/main.zip) or clone this repository.)*
 
 ```powershell
@@ -162,7 +162,7 @@ For developers and self-hosters who want to inspect what powers MOMENTS under th
 | Layer | Technologies |
 | --- | --- |
 | **Frontend** | React 19, TypeScript 5.8, Vite 6, React Router 7, TanStack Query 5, Three.js (custom GLSL), GSAP 3, PhotoSwipe 5, Lucide |
-| **Backend & Storage** | Node.js `>= 22` (CI-verified on **Node 24 LTS**), Hono, SQLite (`better-sqlite3`, WAL + FTS5), Drizzle ORM, Sharp, ExifTool, `heic-convert`, Argon2id |
+| **Backend & Storage** | Node.js `^22.13.0 \|\| >=24.0.0` (CI-verified on **Node 24 LTS**), Hono, SQLite (`better-sqlite3`, WAL + FTS5), Drizzle ORM, Sharp, ExifTool, `heic-convert`, Argon2id |
 | **Containers & Proxy** | Multi-stage Docker (CI-verified `linux/amd64`; `linux/arm64` build path with WASM HEIC fallback included, not verified in CI), Caddy 2.11 (non-root UID 1000, read-only rootfs, `cap_drop: ALL`) |
 | **Verification** | Vitest 3, ESLint 10 (incl. custom AST media URL contract guard), Prettier, GitHub Actions CI |
 

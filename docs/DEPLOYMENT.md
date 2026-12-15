@@ -15,7 +15,7 @@ MOMENTS supports four distinct operating scenarios built on two strictly isolate
 - **Public Demo Edition (`VITE_DATA_MODE=sample`)**: Purely static SPA bundle containing only licensed public photography, offline 3D Earth textures, and CC0 synthesized audio. Contains zero `/api/v1` runtime code, sets zero cookies, and never touches a private archive.
 
 **Runtime Prerequisites:**
-- **Native Node.js deployments:** **Node.js `>= 22.0.0`** (CI-verified & recommended: **Node.js 24 LTS**) and **npm `>= 10.0.0`**.
+- **Native Node.js deployments:** **Node.js `^22.13.0 || >=24.0.0`** (CI-verified & recommended: **Node.js 24 LTS**) and **npm `>= 10.0.0`**.
 - **Docker Compose deployments:** Docker Engine / Docker Desktop and Docker Compose v2 (**`>= 2.24.4`** required when using overlay files).
 
 ---
@@ -99,7 +99,7 @@ MOMENTS_PUBLIC_IP=203.0.113.10 \
 
 ## 4. Native Linux / Windows Server (Without Docker)
 
-**Prerequisites:** **Node.js `>= 22.0.0`** (CI-verified on **Node.js 24 LTS**) and **npm `>= 10.0.0`**.
+**Prerequisites:** **Node.js `^22.13.0 || >=24.0.0`** (CI-verified on **Node.js 24 LTS**) and **npm `>= 10.0.0`**.
 
 For local desktops, home labs, or Linux hosts managed by `systemd`:
 

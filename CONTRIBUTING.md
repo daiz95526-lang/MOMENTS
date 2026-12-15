@@ -5,7 +5,7 @@ Thank you for your interest in contributing to **MOMENTS. 此刻**.
 ## Development Setup
 
 Requirements:
-- Node.js `>= 22.0.0` (CI-verified on **Node 24 LTS**; ESLint 10 dev tooling requires `^20.19.0 || ^22.13.0 || >=24`)
+- Node.js `^22.13.0 || >=24.0.0` (CI-verified & recommended: **Node 24 LTS**)
 - npm `>= 10.0.0`
 
 ```bash

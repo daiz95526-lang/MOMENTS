@@ -86,7 +86,7 @@
 > **如果你没有编程经验、不确定怎么解压和打开终端：**  
 > 请直接阅读一步一图的 [**零基础 Windows 完整中文图文教程**](./docs/BEGINNER-GUIDE.zh-CN.md)（含下载 ZIP、安装 Node.js 24 LTS、导入照片、创建回忆、日常重启与常见问题排查）。
 
-如果你已经熟悉终端操作（环境要求：**Node.js `>= 22.0.0`**，**推荐经实测的 Node.js 24 LTS**；**npm `>= 10.0.0`**）：
+如果你已经熟悉终端操作（环境要求：**Node.js `^22.13.0 || >=24.0.0`**，**推荐经实测的 Node.js 24 LTS**；**npm `>= 10.0.0`**）：
 
 1. 下载最新源码压缩包 [**`main.zip`**](https://github.com/daiz95526-lang/MOMENTS/archive/refs/heads/main.zip) 并解压（或使用 `git clone`）。
 2. 在包含 `package.json` 的项目根目录打开 PowerShell，依次运行：
@@ -156,7 +156,7 @@ docker compose up -d --build
 | 层级 | 核心技术 |
 | --- | --- |
 | **前端** | React 19、TypeScript 5.8、Vite 6、React Router 7、TanStack Query 5、Three.js（自定义 GLSL）、GSAP 3、PhotoSwipe 5、Lucide |
-| **后端与存储** | Node.js `>= 22`（CI 实测 **Node 24 LTS**）、Hono、SQLite（`better-sqlite3`，WAL + FTS5）、Drizzle ORM、Sharp、ExifTool、`heic-convert`、Argon2id |
+| **后端与存储** | Node.js `^22.13.0 \|\| >=24.0.0`（CI 实测 **Node 24 LTS**）、Hono、SQLite（`better-sqlite3`，WAL + FTS5）、Drizzle ORM、Sharp、ExifTool、`heic-convert`、Argon2id |
 | **容器与代理** | 多阶段 Docker（CI 实测 `linux/amd64`；含 `linux/arm64` 构建路径及 WASM HEIC 回退，未在 CI 实测）、Caddy 2.11（非 root UID 1000、只读根文件系统、`cap_drop: ALL`） |
 | **工程门禁** | Vitest 3、ESLint 10（含自定义 AST 媒体 URL 契约规则）、Prettier、GitHub Actions CI |
 

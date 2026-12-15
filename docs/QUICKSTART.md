@@ -19,7 +19,7 @@ Get **MOMENTS. 此刻** running in minutes—no domain name, cloud server, or pa
 
 ## Option 1: Windows Local Run (No Docker Required — Recommended for Desktop Users)
 
-**Prerequisites:** **Node.js `>= 22.0.0`** (CI-verified & recommended: **Node.js 24 LTS**) and **npm `>= 10.0.0`**.  
+**Prerequisites:** **Node.js `^22.13.0 || >=24.0.0`** (CI-verified & recommended: **Node.js 24 LTS**) and **npm `>= 10.0.0`**.  
 Download the latest source ZIP ([`main.zip`](https://github.com/daiz95526-lang/MOMENTS/archive/refs/heads/main.zip)) or clone the repo, then open PowerShell in the folder containing `package.json`:
 
 > **Tip:** Using `npm.cmd` in Windows PowerShell works safely even under Windows' default `Restricted` execution policy without modifying global system policies.
@@ -93,7 +93,7 @@ docker compose up -d --build
 
 ## Option 3: Linux / macOS Local Run
 
-**Prerequisites:** **Node.js `>= 22.0.0`** (CI-verified on **Node.js 24 LTS**; note macOS is not verified in automated CI) and **npm `>= 10.0.0`**.
+**Prerequisites:** **Node.js `^22.13.0 || >=24.0.0`** (CI-verified on **Node.js 24 LTS**; note macOS is not verified in automated CI) and **npm `>= 10.0.0`**.
 
 ```bash
 npm ci
